@@ -1069,8 +1069,7 @@ function renderDebateCouncilChart() {
     
     const labels = Object.keys(councilCounts);
     const data = Object.values(councilCounts);
-    // Bleu cerulean = CN, Bleu foncé = CE, Violet = AF
-    const colors = ['#2D6A8F', '#003399', '#8B5CF6'];
+    const colors = ['#638B75', '#28483B', '#B68653'];
     
     const ctx = document.getElementById('debateCouncilChart').getContext('2d');
     debateCouncilChartInstance = new Chart(ctx, {

@@ -1,8 +1,10 @@
 :root {
-    --primary: #2D6A8F;
-    --primary-dark: #1E4F6D;
-    --secondary: #003399;
-    --background: #f5f5f5;
+    --primary-rgb: 57, 99, 79;
+    --primary: rgb(var(--primary-rgb));
+    --primary-dark: #28483B;
+    --secondary: #31594B;
+    --accent: #E6F0E9;
+    --background: #F5F7F3;
     --surface: #ffffff;
     --text: #212121;
     --text-secondary: #757575;
@@ -228,7 +230,7 @@ main {
 .search-box input:focus {
     outline: none;
     border-color: var(--primary);
-    box-shadow: 0 0 0 3px rgba(45, 106, 143, 0.1);
+    box-shadow: 0 0 0 3px rgba(var(--primary-rgb), 0.1);
 }
 
 .btn-clear {
@@ -499,13 +501,13 @@ main {
 }
 
 .badge-type {
-    background: #e3f2fd;
-    color: #1565c0;
+    background: var(--accent);
+    color: var(--primary-dark);
 }
 
 .badge-council {
-    background: #fce4ec;
-    color: #c2185b;
+    background: #F0EBDD;
+    color: #614F36;
 }
 
 .badge-mention {
@@ -648,7 +650,7 @@ footer p {
 }
 
 footer a {
-    color: #90caf9;
+    color: #B8D9C5;
 }
 
 footer a:hover {
@@ -681,7 +683,7 @@ footer a:hover {
 }
 
 .btn-sort:hover {
-    background: #002277;
+    background: var(--primary-dark);
 }
 
 /* Highlight search */
@@ -699,7 +701,7 @@ mark.highlight {
 }
 
 mark.highlight-search {
-    background: #b3e5fc;
+    background: #D0E7D8;
     padding: 0.1rem 0.25rem;
     border-radius: 3px;
     font-weight: 600;
@@ -1148,7 +1150,7 @@ a.author-row {
 }
 
 .btn-expand:hover {
-    background: #e3f2fd;
+    background: var(--accent);
     border-color: var(--primary);
 }
 
@@ -1160,11 +1162,6 @@ a.author-row {
 
 .debate-card .card-id:hover {
     text-decoration: underline;
-}
-
-.badge-council {
-    background: #e8eaf6;
-    color: #3949ab;
 }
 
 .badge-date {
@@ -1206,7 +1203,7 @@ a.author-row {
 }
 
 .speaker-link:hover {
-    color: #1565c0;
+    color: var(--primary-dark);
     text-decoration: underline;
 }
 
@@ -1620,7 +1617,7 @@ a.author-row {
     padding: 1rem;
     background: var(--background);
     border-radius: 10px;
-    border-left: 4px solid #2196F3;
+    border-left: 4px solid var(--primary);
 }
 
 .session-detail h4 {
@@ -1651,7 +1648,7 @@ a.author-row {
 }
 
 .session-detail-item .session-count {
-    background: #2196F3;
+    background: var(--primary);
     color: white;
     padding: 0.25rem 0.5rem;
     border-radius: 12px;

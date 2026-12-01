@@ -85,13 +85,16 @@ const pulsePlugin = {
         const pulseRadius = 8 + Math.sin(time * 3) * 4;
         const pulseOpacity = 0.3 + Math.sin(time * 3) * 0.2;
         const ctx = chart.ctx;
+        ctx.save();
+        ctx.fillStyle = chart.data.datasets[0].borderColor;
+        ctx.globalAlpha = pulseOpacity;
         for (const point of points) {
             ctx.beginPath();
             ctx.arc(point.x, point.y, pulseRadius, 0, Math.PI * 2);
-            ctx.fillStyle = `rgba(45, 106, 143, ${pulseOpacity})`;
             ctx.fill();
             ctx.closePath();
         }
+        ctx.restore();
         requestAnimationFrame(() => {
             if (chart.ctx) chart.draw();
         });
@@ -115,6 +118,8 @@ function renderYearChart(items, sessions, years, buildObjectsUrl) {
         ? `${text.sessionTitle} · ${selectedYear}`
         : text.annualTitle;
 
+    const primaryRgb = getComputedStyle(document.documentElement).getPropertyValue('--primary-rgb').trim();
+    const primaryColor = `rgb(${primaryRgb})`;
     const ctx = document.getElementById('yearChart').getContext('2d');
     yearChartInstance = new Chart(ctx, {
         type: 'line',
@@ -123,8 +128,8 @@ function renderYearChart(items, sessions, years, buildObjectsUrl) {
             datasets: [{
                 label: text.dataset,
                 data: points.map(point => point.count),
-                borderColor: '#2196F3',
-                backgroundColor: 'rgba(45, 106, 143, 0.1)',
+                borderColor: primaryColor,
+                backgroundColor: `rgba(${primaryRgb}, 0.1)`,
                 segment: {
                     borderColor: outsideSessionSegmentColor,
                     backgroundColor: outsideSessionSegmentColor
@@ -132,7 +137,7 @@ function renderYearChart(items, sessions, years, buildObjectsUrl) {
                 fill: true,
                 tension: 0.3,
                 pointRadius: 6,
-                pointBackgroundColor: '#2D6A8F',
+                pointBackgroundColor: primaryColor,
                 pointBorderColor: '#fff',
                 pointBorderWidth: 2,
                 pointHoverRadius: 10,
