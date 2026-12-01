@@ -1,0 +1,51 @@
+[
+  {
+    "id": "social",
+    "label_fr": "Assurances sociales",
+    "label_de": "Sozialversicherungen",
+    "words": "assurances?\\s+sociales?|Sozialversicherungen?|assicurazion[ei]\\s+social[ei]|assurance[- ]invalidité|Invalidenversicherung|assicurazione\\s+per\\s+l['’]invalidità|allocations?\\s+pour\\s+perte\\s+de\\s+gain|Erwerbsersatz(?:ordnung)?|indennità\\s+di\\s+perdita\\s+di\\s+guadagno|assurances?[- ]accidents?|Unfallversicherungen?|assicurazione\\s+contro\\s+gli\\s+infortuni|assurances?[- ]chômage|Arbeitslosenversicherung|assicurazione\\s+contro\\s+la\\s+disoccupazione|assurances?\\s+militaires?|Militärversicherung|assicurazione\\s+militare|allocations?\\s+familiales?|Familienzulagen?|assegn[io]\\s+familiar[ei]",
+    "acronyms": "AI|IV|APG|EO|IPG"
+  },
+  {
+    "id": "pensions",
+    "label_fr": "Rentes & prévoyance",
+    "label_de": "Renten & Vorsorge",
+    "words": "assurance[- ]vieillesse\\s+et\\s+survivants|Alters[- ]\\s*und\\s+Hinterlassenenversicherung|assicurazione\\s+per\\s+la\\s+vecchiaia\\s+e\\s+per\\s+i\\s+superstiti|rentes?|Renten?|pension[ei]|rendit[ae]|(?:2\\s*(?:e|ème|eme)|deuxième|second)\\s+pilier|(?:2\\.\\s*|zweite[nr]?\\s+)Säule|(?:2[°ºo]?\\s*|secondo\\s+)pilastro|prévoyance\\s+professionnelle|beruflich(?:e|en|er)\\s+Vorsorge|previdenza\\s+professionale",
+    "acronyms": "AVS|AHV"
+  },
+  {
+    "id": "health",
+    "label_fr": "Assurance maladie",
+    "label_de": "Krankenversicherung",
+    "words": "assurances?[- ]maladies?|Krankenversicherungen?|Krankenkassen?|assicurazion[ei]\\s+malatti[ae]|assicurazione\\s+contro\\s+le\\s+malattie",
+    "acronyms": "LAMal|KVG"
+  },
+  {
+    "id": "products",
+    "label_fr": "Médicaments & dispositifs médicaux",
+    "label_de": "Arzneimittel & Medizinprodukte",
+    "words": "Swissmedic|dispositifs?\\s+médica(?:l|ux)|Medizinprodukt(?:e|en|s)?|dispositiv[oi]\\s+medic[oi]|médicaments?|Arzneimittel[n]?|Medikament(?:e|en|s)?|farmac[oi]|medicament[oi]",
+    "acronyms": ""
+  },
+  {
+    "id": "prevention",
+    "label_fr": "Tabac & alcool",
+    "label_de": "Tabak & Alkohol",
+    "words": "tabac|Tabak(?:produkte[n]?)?|tabacco|alcools?|Alkohol(?:konsum)?|alcol(?:e|i)?|alcoolici",
+    "acronyms": ""
+  },
+  {
+    "id": "solidarity",
+    "label_fr": "Prestations complémentaires & pauvreté",
+    "label_de": "Ergänzungsleistungen & Armut",
+    "words": "prestations?\\s+complémentaires?|Ergänzungsleistungen?|prestazion[ei]\\s+complementar[ei]|pauvreté|Armut|povertà",
+    "acronyms": ""
+  },
+  {
+    "id": "institutions",
+    "label_fr": "Offices & fonds de compensation",
+    "label_de": "Ämter & Ausgleichsfonds",
+    "words": "Compenswiss|fonds\\s+de\\s+compensation|Ausgleichsfonds|fond[oi]\\s+di\\s+compensazione|centrale\\s+de\\s+compensation|Zentrale[nr]?\\s+Ausgleichsstelle|Ufficio\\s+centrale\\s+di\\s+compensazione|office\\s+fédéral\\s+des\\s+assurances\\s+sociales|Bundesamt\\s+für\\s+Sozialversicherungen|Ufficio\\s+federale\\s+delle\\s+assicurazioni\\s+sociali|office\\s+fédéral\\s+de\\s+la\\s+santé\\s+publique|Bundesamt\\s+für\\s+Gesundheit|Ufficio\\s+federale\\s+della\\s+sanità\\s+pubblica",
+    "acronyms": "OFAS|BSV|UFAS|OFSP|BAG|UFSP"
+  }
+]
