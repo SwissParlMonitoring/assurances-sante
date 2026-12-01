@@ -230,8 +230,7 @@ async function init() {
         setupObjectFilterListeners();
         renderAllObjectCharts();
         
-        const debatesResponse = await fetch('debates_data.json');
-        const debatesJson = await debatesResponse.json();
+        const debatesJson = await loadDebatesData();
         debatesData = debatesJson.items || [];
         debatesData.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
         filteredDebatesData = [...debatesData];

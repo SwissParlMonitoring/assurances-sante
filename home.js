@@ -1,6 +1,5 @@
 // Configuration
 const DATA_URL = 'objects_data.json';
-const DEBATES_URL = 'debates_data.json';
 const SESSIONS_URL = 'sessions.json';
 const isDE = (window.LANG === 'de');
 
@@ -169,11 +168,8 @@ async function init() {
         
         // Load debates data
         try {
-            const debatesResponse = await fetch(DEBATES_URL);
-            if (debatesResponse.ok) {
-                const debatesJson = await debatesResponse.json();
-                displayDebatesSummary(debatesJson, currentSession);
-            }
+            const debatesJson = await loadDebatesData();
+            displayDebatesSummary(debatesJson, currentSession);
         } catch (e) {
             console.warn('Debates data not available yet:', e.message);
         }

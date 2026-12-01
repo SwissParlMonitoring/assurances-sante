@@ -124,12 +124,11 @@ function getPartyDisplay(item) {
 async function init() {
     try {
         await loadThematicCategories();
-        const [debatesResponse, objectsResponse] = await Promise.all([
-            fetch('debates_data.json'),
+        const [data, objectsResponse] = await Promise.all([
+            loadDebatesData(),
             fetch('objects_data.json')
         ]);
         
-        const data = await debatesResponse.json();
         const objectsJson = await objectsResponse.json();
         
         allData = data.items || [];

@@ -29,7 +29,19 @@ invisible(lapply(packages, library, character.only = TRUE))
 # PARAMÈTRES
 # ============================================================================
 
-FICHIER_DEBATS_JSON <- "debates_data.json"
+FICHIER_DEBATS_JSON <- "debates_data.json.gz"
+
+lire_debats_json <- function(simplifyVector = TRUE) {
+  connexion <- gzfile(FICHIER_DEBATS_JSON, "rt", encoding = "UTF-8")
+  on.exit(close(connexion))
+  jsonlite::fromJSON(connexion, simplifyVector = simplifyVector)
+}
+
+ecrire_debats_json <- function(donnees) {
+  connexion <- gzfile(FICHIER_DEBATS_JSON, "wb")
+  on.exit(close(connexion))
+  writeLines(jsonlite::toJSON(donnees, auto_unbox = TRUE), connexion, useBytes = TRUE)
+}
 sessions_df <- jsonlite::fromJSON("sessions.json")$sessions
 sessions_df$start <- as.Date(sessions_df$start)
 sessions_df$end <- as.Date(sessions_df$end)
@@ -41,7 +53,7 @@ sessions_disponibles <- sessions_df[
     sessions_df$start <= today,
 ]
 historique <- !file.exists(FICHIER_DEBATS_JSON) ||
-  length(jsonlite::fromJSON(FICHIER_DEBATS_JSON)$items) == 0
+  length(lire_debats_json()$items) == 0
 if (historique) {
   SESSIONS_DEBATS <- sessions_disponibles$code
 } else {
@@ -116,7 +128,7 @@ if (!is.null(Debats_Tous) && nrow(Debats_Tous) > 0) {
 # En mode CI: fusionner avec les données existantes
 if (!historique) {
   cat("Fusion avec les données existantes...\n")
-  ancien_json <- jsonlite::fromJSON(FICHIER_DEBATS_JSON)
+  ancien_json <- lire_debats_json()
   
   if (!is.null(ancien_json$items) && length(ancien_json$items) > 0) {
     anciens_debats <- as_tibble(ancien_json$items)
@@ -135,72 +147,58 @@ cat("Récupération des infos sur les objets parlementaires...\n")
 subject_ids <- unique(Debats_Tous[["IdSubject"]])
 cat("  ->", length(subject_ids), "sujets uniques à enrichir\n")
 
-SubjectBusiness_All <- NULL
-for (sid in subject_ids) {
-  sb <- tryCatch({
-    result_fr <- get_data(table = "SubjectBusiness", Language = "FR", IdSubject = as.integer(sid))
-    title_fr <- if(nrow(result_fr) > 0 && "Title" %in% names(result_fr)) result_fr$Title[1] else NA_character_
-    
-    result_de <- get_data(table = "SubjectBusiness", Language = "DE", IdSubject = as.integer(sid))
-    title_de <- if(nrow(result_de) > 0 && "Title" %in% names(result_de)) result_de$Title[1] else NA_character_
-    
-    result_it <- get_data(table = "SubjectBusiness", Language = "IT", IdSubject = as.integer(sid))
-    title_it <- if(nrow(result_it) > 0 && "Title" %in% names(result_it)) result_it$Title[1] else NA_character_
-    
-    base_result <- if(nrow(result_fr) > 0) result_fr else result_de
-    
-    dept <- NA_character_
-    if(nrow(base_result) > 0 && !is.na(base_result$BusinessNumber[1])) {
-      business_info <- tryCatch({
-        get_data(table = "Business", ID = base_result$BusinessNumber[1], Language = "DE")
-      }, error = function(e) NULL)
-      if(!is.null(business_info) && nrow(business_info) > 0 && "ResponsibleDepartmentAbbreviation" %in% names(business_info)) {
-        dept <- business_info$ResponsibleDepartmentAbbreviation[1]
+subject_ids <- unique(na.omit(as.integer(subject_ids)))
+SubjectBusiness_All <- tibble(
+  IdSubject = character(), BusinessNumber = integer(), BusinessShortNumber = character(),
+  TitleFR = character(), TitleDE = character(), TitleIT = character(), Department = character()
+)
+
+if (length(subject_ids)) {
+  get_subjects <- function(langue) {
+    resultats <- get_data(table = "SubjectBusiness", Language = langue,
+                          IdSubject = subject_ids, silent = TRUE)
+    if (is.null(resultats) || nrow(resultats) == 0) return(NULL)
+
+    resultats |>
+      transmute(IdSubject = as.character(IdSubject), BusinessNumber, BusinessShortNumber,
+                Title, Langue = langue) |>
+      distinct(IdSubject, .keep_all = TRUE)
+  }
+
+  sujets <- bind_rows(lapply(c("FR", "DE", "IT"), get_subjects))
+  if (nrow(sujets)) {
+    SubjectBusiness_All <- sujets |>
+      distinct(IdSubject, .keep_all = TRUE) |>
+      select(IdSubject, BusinessNumber, BusinessShortNumber)
+
+    for (langue in c("FR", "DE", "IT")) {
+      titres <- sujets |>
+        filter(Langue == langue) |>
+        select(IdSubject, Title)
+      names(titres)[2] <- paste0("Title", langue)
+      SubjectBusiness_All <- left_join(SubjectBusiness_All, titres, by = "IdSubject")
+    }
+
+    business_ids <- unique(na.omit(SubjectBusiness_All$BusinessNumber))
+    departements <- tibble(BusinessNumber = integer(), Department = character())
+    if (length(business_ids)) {
+      objets <- get_data(table = "Business", ID = business_ids, Language = "DE", silent = TRUE)
+      if (!is.null(objets) && nrow(objets) > 0) {
+        departements <- objets |>
+          transmute(BusinessNumber = ID, Department = ResponsibleDepartmentAbbreviation) |>
+          distinct(BusinessNumber, .keep_all = TRUE)
       }
     }
-    
-    if(nrow(base_result) > 0) {
-      tibble(
-        IdSubject = base_result$IdSubject[1],
-        BusinessNumber = base_result$BusinessNumber[1],
-        BusinessShortNumber = base_result$BusinessShortNumber[1],
-        TitleFR = title_fr,
-        TitleDE = title_de,
-        TitleIT = title_it,
-        Department = dept
-      )
-    } else {
-      NULL
-    }
-  }, error = function(e) {
-    cat("    Erreur pour sujet", sid, ":", conditionMessage(e), "\n")
-    NULL
-  })
-  if (!is.null(sb)) {
-    SubjectBusiness_All <- bind_rows(SubjectBusiness_All, sb)
+    SubjectBusiness_All <- left_join(SubjectBusiness_All, departements, by = "BusinessNumber")
   }
-  Sys.sleep(0.1)
 }
 
-cat("  ->", if(!is.null(SubjectBusiness_All)) nrow(SubjectBusiness_All) else 0, "sujets avec infos business\n")
-
-if (!is.null(SubjectBusiness_All) && nrow(SubjectBusiness_All) > 0) {
-  SubjectBusiness_All <- SubjectBusiness_All |>
-    mutate(IdSubject = as.character(IdSubject))
-  
+cat("  ->", nrow(SubjectBusiness_All), "sujets avec infos business\n")
+if (nrow(Debats_Tous)) {
   Debats_Tous <- Debats_Tous |>
+    mutate(IdSubject = as.character(IdSubject)) |>
     left_join(SubjectBusiness_All, by = "IdSubject")
   cat("  -> Infos objets ajoutées pour", sum(!is.na(Debats_Tous$BusinessShortNumber)), "débats\n")
-} else {
-  Debats_Tous <- Debats_Tous |>
-    mutate(
-      BusinessNumber = NA_integer_,
-      BusinessShortNumber = NA_character_,
-      TitleFR = NA_character_,
-      TitleDE = NA_character_,
-      TitleIT = NA_character_,
-      Department = NA_character_
-    )
 }
 
 cat("\n")
@@ -255,7 +253,7 @@ if (!is.null(Debats_Tous) && nrow(Debats_Tous) > 0) {
   Debats_JSON <- Debats_JSON_Nouveaux
   
   if (file.exists(FICHIER_DEBATS_JSON)) {
-    ancien_json <- jsonlite::fromJSON(FICHIER_DEBATS_JSON)
+    ancien_json <- lire_debats_json()
     if (!is.null(ancien_json$items) && length(ancien_json$items) > 0) {
       ids_existants <- ancien_json$items$id
       
@@ -309,7 +307,7 @@ if (!is.null(Debats_Tous) && nrow(Debats_Tous) > 0) {
   
   vrais_nouveaux_ids <- new_ids_df$id
   
-  jsonlite::write_json(
+  ecrire_debats_json(
     list(
       meta = list(
         sessions = paste(SESSIONS_DEBATS, collapse = ", "),
@@ -318,10 +316,7 @@ if (!is.null(Debats_Tous) && nrow(Debats_Tous) > 0) {
       ),
       new_ids = vrais_nouveaux_ids,
       items = Debats_JSON
-    ),
-    FICHIER_DEBATS_JSON,
-    auto_unbox = TRUE,
-    pretty = TRUE
+    )
   )
   cat("  ->", FICHIER_DEBATS_JSON, "\n")
   
@@ -348,10 +343,10 @@ if (!is.null(Debats_Tous) && nrow(Debats_Tous) > 0) {
   
   if (!historique) {
     cat("Mise à jour de meta.updated...\n")
-    ancien_json <- jsonlite::fromJSON(FICHIER_DEBATS_JSON, simplifyVector = FALSE)
+    ancien_json <- lire_debats_json(simplifyVector = FALSE)
     ancien_json$meta$sessions <- paste(SESSIONS_DEBATS, collapse = ", ")
     ancien_json$meta$updated <- as.character(Sys.time())
-    jsonlite::write_json(ancien_json, FICHIER_DEBATS_JSON, auto_unbox = TRUE, pretty = TRUE)
+    ecrire_debats_json(ancien_json)
     cat("  -> meta.updated mis à jour dans", FICHIER_DEBATS_JSON, "\n")
   }
 }
