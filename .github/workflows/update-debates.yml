@@ -14,7 +14,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: "pages"
+  group: "debates-data"
   cancel-in-progress: false
 
 env:
@@ -100,44 +100,38 @@ jobs:
           git diff --quiet --cached || git commit -m "Update debates data - $(date +'%Y-%m-%d')"
           git push
 
-  build-pages:
+  deploy-pages:
     needs: update-debates
+    concurrency:
+      group: pages
+      cancel-in-progress: false
     runs-on: ubuntu-latest
-    outputs:
-      artifact_name: ${{ steps.artifact.outputs.name }}
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
           ref: main
-          
+
       - name: Pull latest changes
         run: git pull origin main
-        
+
       - name: Setup Pages
         uses: actions/configure-pages@v4
-        
-      - name: Name Pages artifact
-        id: artifact
-        run: printf 'name=github-pages-%s-%s\n' "$GITHUB_RUN_ID" "$GITHUB_RUN_ATTEMPT" >> "$GITHUB_OUTPUT"
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: '.'
-          name: ${{ steps.artifact.outputs.name }}
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
 
-  deploy-pages:
-    needs: build-pages
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
       - name: Wait for Pages artifact
         env:
           GH_TOKEN: ${{ github.token }}
-          ARTIFACT_NAME: ${{ needs.build-pages.outputs.artifact_name }}
+          ARTIFACT_NAME: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
         run: |
           for delay in 0 2 4 8 16 30; do
             sleep "$delay"
@@ -155,4 +149,4 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v4
         with:
-          artifact_name: ${{ needs.build-pages.outputs.artifact_name }}
+          artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
