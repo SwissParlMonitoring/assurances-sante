@@ -52,7 +52,8 @@ sessions_disponibles <- sessions_df[
     substr(sessions_df$code, 1, 2) %in% c("50", "51", "52") &
     sessions_df$start <= today,
 ]
-historique <- !file.exists(FICHIER_DEBATS_JSON) ||
+historique <- Sys.getenv("REBUILD_HISTORY") == "true" ||
+  !file.exists(FICHIER_DEBATS_JSON) ||
   length(lire_debats_json()$items) == 0
 if (historique) {
   SESSIONS_DEBATS <- sessions_disponibles$code
@@ -87,7 +88,7 @@ rechercher_debats <- function(session_id, langue, motif) {
         filter(!is.na(Text)) |>
         mutate(Text = strip_html(Text)) |>
         filter(str_detect(Text, .env$motif)) |>
-        mutate(Langue = .env$langue) |>
+        mutate(Langue = as.character(LanguageOfText)) |>
         select(
           ID, IdSession, IdSubject, SortOrder, MeetingDate, MeetingCouncilAbbreviation,
           SpeakerFullName, SpeakerFunction, ParlGroupAbbreviation, CantonAbbreviation,
