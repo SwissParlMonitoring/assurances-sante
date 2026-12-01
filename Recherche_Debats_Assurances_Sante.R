@@ -32,7 +32,7 @@ invisible(lapply(packages, library, character.only = TRUE))
 FICHIER_DEBATS_JSON <- "debates_data.json.gz"
 
 lire_debats_json <- function(simplifyVector = TRUE) {
-  connexion <- gzfile(FICHIER_DEBATS_JSON, "rt", encoding = "UTF-8")
+  connexion <- gzfile(FICHIER_DEBATS_JSON, "rb")
   on.exit(close(connexion))
   jsonlite::fromJSON(connexion, simplifyVector = simplifyVector)
 }
