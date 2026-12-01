@@ -45,6 +45,7 @@ JOURS_NOUVEAUTE <- 4  # Durée d'affichage des marques vertes
 faux_positifs <- c()
 
 source("keywords.R")
+source("parliament.R")
 
 # ============================================================================
 # FONCTIONS UTILITAIRES
@@ -241,7 +242,7 @@ rechercher_objets <- function(sid, langue) {
   resultats
 }
 
-Geschaefte_Sessions <- bind_rows(lapply(SessionID, function(sid) {
+Geschaefte_Sessions <- bind_rows(collecter_sessions(SessionID, function(sid) {
   bind_rows(lapply(langues, function(langue) rechercher_objets(sid, langue)))
 }))
 
@@ -261,13 +262,13 @@ IDs_Session_All <- unique(Geschaefte_Sessions$ID)
 
 tryCatch({
   cat("  Récupération des commissions...")
-  Commissions_Table <- get_data(table = "Committee", Language = "FR", silent = TRUE)
+  Commissions_Table <- get_data(table = "Committee", Language = "FR")
   Comm_Nums <- unique(Commissions_Table$CommitteeNumber)
   cat(" ", length(Comm_Nums), "commissions\n")
   
   cat("  Récupération des BusinessRole par CommitteeNumber...")
   Roles_Commissions <- get_data(table = "BusinessRole", CommitteeNumber = Comm_Nums, 
-                                 Role = 7, Language = "FR", silent = TRUE)
+                                 Role = 7, Language = "FR")
   cat(" ", nrow(Roles_Commissions), "entrées\n")
   
   if (nrow(Roles_Commissions) > 0) {
@@ -291,7 +292,7 @@ tryCatch({
     if (length(Commission_IDs) > 0) {
       Geschaefte_Commissions <- bind_rows(lapply(langues, function(langue) {
         cat("  Récupération Business", langue, "...\n")
-        resultats <- get_data(table = "Business", ID = Commission_IDs, Language = langue, silent = TRUE)
+        resultats <- get_data(table = "Business", ID = Commission_IDs, Language = langue)
         if (is.null(resultats) || nrow(resultats) == 0) return(NULL)
 
         resultats |>

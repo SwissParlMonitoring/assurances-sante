@@ -68,6 +68,7 @@ FICHIER_NEW_IDS_DEBATS <- "new_ids_debates_tracking.json"
 JOURS_NOUVEAUTE <- 4
 
 source("keywords.R")
+source("parliament.R")
 
 # ============================================================================
 # RECHERCHE DES DÉBATS
@@ -106,18 +107,14 @@ rechercher_debats <- function(session_id, langue, motif) {
   debats
 }
 
-Debats_Tous <- tibble()
-
-for (session_id in SESSIONS_DEBATS) {
+Debats_Tous <- bind_rows(collecter_sessions(SESSIONS_DEBATS, function(session_id) {
   cat("Session", session_id, ":\n")
-
-  session_debats <- bind_rows(
+  bind_rows(
     rechercher_debats(session_id, "DE", pattern_assurances),
     rechercher_debats(session_id, "FR", pattern_assurances),
     rechercher_debats(session_id, "IT", pattern_assurances)
   )
-  Debats_Tous <- bind_rows(Debats_Tous, session_debats)
-}
+}))
 
 # Dédoublonner par ID
 if (!is.null(Debats_Tous) && nrow(Debats_Tous) > 0) {
@@ -156,7 +153,7 @@ SubjectBusiness_All <- tibble(
 if (length(subject_ids)) {
   get_subjects <- function(langue) {
     resultats <- get_data(table = "SubjectBusiness", Language = langue,
-                          IdSubject = subject_ids, silent = TRUE)
+                          IdSubject = subject_ids)
     if (is.null(resultats) || nrow(resultats) == 0) return(NULL)
 
     resultats |>
@@ -182,7 +179,7 @@ if (length(subject_ids)) {
     business_ids <- unique(na.omit(SubjectBusiness_All$BusinessNumber))
     departements <- tibble(BusinessNumber = integer(), Department = character())
     if (length(business_ids)) {
-      objets <- get_data(table = "Business", ID = business_ids, Language = "DE", silent = TRUE)
+      objets <- get_data(table = "Business", ID = business_ids, Language = "DE")
       if (!is.null(objets) && nrow(objets) > 0) {
         departements <- objets |>
           transmute(BusinessNumber = ID, Department = ResponsibleDepartmentAbbreviation) |>
