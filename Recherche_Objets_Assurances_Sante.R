@@ -389,19 +389,21 @@ cat("Objets à mettre à jour:", length(IDs_A_Mettre_A_Jour), "\n\n")
 # RÉCUPÉRATION DES DÉTAILS COMPLETS (nouveaux + màj)
 # ============================================================================
 
-IDs_A_Traiter <- c(Nouveaux_IDs, IDs_A_Mettre_A_Jour)
+IDs_A_Traiter <- union(Nouveaux_IDs, IDs_A_Mettre_A_Jour)
 
 if (length(IDs_A_Traiter) > 0) {
   
   cat("Récupération des détails pour", length(IDs_A_Traiter), "objets...\n")
   
   Daten_DE <- get_data(table = "Business", ID = IDs_A_Traiter, Language = "DE") |>
+      distinct(ID, .keep_all = TRUE) |>
     select(ID, BusinessShortNumber, BusinessTypeAbbreviation, Title, 
            SubmittedBy, BusinessStatusText, SubmissionDate, SubmissionCouncilAbbreviation,
            ResponsibleDepartmentAbbreviation, ResponsibleDepartmentName,
            SubmittedText, ReasonText, FederalCouncilResponseText, TagNames)
   
   Daten_FR <- get_data(table = "Business", ID = IDs_A_Traiter, Language = "FR") |>
+      distinct(ID, .keep_all = TRUE) |>
     select(ID, Title, BusinessStatusText, SubmittedText, ReasonText, FederalCouncilResponseText, TagNames)
   
   names(Daten_FR) <- c("ID", "Titre_FR", "Statut_FR", "SubmittedText_FR", "ReasonText_FR", "FederalCouncilResponseText_FR", "TagNames_FR")
@@ -409,6 +411,7 @@ if (length(IDs_A_Traiter) > 0) {
   # Récupérer les titres et tags italiens
   Daten_IT <- tryCatch({
     get_data(table = "Business", ID = IDs_A_Traiter, Language = "IT") |>
+      distinct(ID, .keep_all = TRUE) |>
       select(ID, Title, TagNames, SubmittedText) |>
       rename(Titre_IT = Title, TagNames_IT = TagNames, Texte_IT = SubmittedText)
   }, error = function(e) {
@@ -735,7 +738,7 @@ if (length(Nouveaux_IDs) > 0 || length(IDs_A_Mettre_A_Jour) > 0) {
 }
 
 if (!is.null(Changements_Pertinents) && nrow(Changements_Pertinents) > 0) {
-  dossier_nouveautes <- file.path(script_dir, "Nouveautés")
+  dossier_nouveautes <- "Nouveautés"
   if (!dir.exists(dossier_nouveautes)) {
     dir.create(dossier_nouveautes)
   }
@@ -780,8 +783,7 @@ if (!is.null(Resultats) && nrow(Resultats) > 0) {
   
   cat("Génération du résumé de session...\n")
   
-  sessions_file <- file.path(script_dir, "sessions.json")
-  sessions_data <- jsonlite::fromJSON(sessions_file)$sessions
+  sessions_data <- jsonlite::fromJSON("sessions.json")$sessions
   sessions_data$start <- as.Date(sessions_data$start)
   sessions_data$end <- as.Date(sessions_data$end)
   
@@ -1086,7 +1088,7 @@ if (!is.null(Resultats) && nrow(Resultats) > 0) {
       updated = format(Sys.time(), "%Y-%m-%dT%H:%M:%S"),
       total_count = nrow(Resultats),
       source = "Swiss Parliament API",
-      legislature = Legislatur,
+      legislature = Legislaturen,
       new_ids = vrais_nouveaux_ids
     ),
     session_summary = session_summary,
