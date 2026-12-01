@@ -166,10 +166,22 @@ async function init() {
             }
         }
         
+        if (!objectsJson.meta?.updated) {
+            document.getElementById('objectsList').textContent = isDE
+                ? 'Der Erstimport der Vorstösse läuft.'
+                : 'Le premier import des objets est en cours.';
+        }
+
         // Load debates data
         try {
             const debatesJson = await loadDebatesData();
-            displayDebatesSummary(debatesJson, currentSession);
+            if (debatesJson.meta?.updated) {
+                displayDebatesSummary(debatesJson, currentSession);
+            } else {
+                document.getElementById('debatesSummary').textContent = isDE
+                    ? 'Der Erstimport der Debatten läuft.'
+                    : 'Le premier import des débats est en cours.';
+            }
         } catch (e) {
             console.warn('Debates data not available yet:', e.message);
         }
