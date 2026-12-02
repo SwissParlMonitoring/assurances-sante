@@ -58,6 +58,40 @@ lire_donnees_parlement <- function(...) {
 
 na0 <- function(x) if_else(is.na(x), "", x)
 
+pattern_ai_tech <- local({
+  separateur <- "[\\s\\p{Pd}/&+]+"
+  liaison <- paste0(
+    separateur, "(?:(?i:and|et|und|e|on|sur|zu|über|su|for|pour|für|per|(?:in|at)(?:\\s+the)?)",
+    separateur, ")?"
+  )
+  contexte <- "(?i:cloud(?:\\s+(?:computing|services?|souverain))?|summit)"
+  qualificatif_summit <- "(?i:action|safety|global|international|for\\s+good)"
+
+  regex(paste0(
+    "(?<![\\p{L}\\p{N}])(?:", contexte, liaison, "AI|AI", liaison, contexte,
+    "|AI", separateur, qualificatif_summit, separateur, "(?i:summit)",
+    ")(?![\\p{L}\\p{N}])"
+  ))
+})
+
+pattern_ai_references_tech <- regex(paste0(
+  "(?<![\\p{L}\\p{N}])(?:(?i:frontier\\s+)AI(?i:\\s+models?)|AI(?i:\\s+safety\\s+report))",
+  "(?![\\p{L}\\p{N}])"
+))
+
+neutraliser_ai_tech_objet <- function(texte) {
+  concernes <- which(str_detect(texte, pattern_ai_tech))
+  texte[concernes] <- texte[concernes] |>
+    str_replace_all(pattern_ai_tech, " ") |>
+    str_replace_all(pattern_ai_references_tech, " ")
+  texte
+}
+
+detecter_mots_cles_objet <- function(texte) {
+  # Neutraliser seulement les occurrences technologiques du sigle AI.
+  str_detect(neutraliser_ai_tech_objet(texte), pattern_assurances)
+}
+
 est_titre_manquant <- function(titre) {
   if (is.na(titre) || titre == "") return(TRUE)
   return(tolower(trimws(titre)) %in% c("titre suit", "titel folgt", "titolo segue"))
@@ -237,7 +271,7 @@ rechercher_objets <- function(sid, langue) {
     resultats <- resultats |>
       filter(BusinessType %in% Geschaeftstyp) |>
       concatener_textes() |>
-      filter(str_detect(Text, pattern_assurances)) |>
+      filter(detecter_mots_cles_objet(Text)) |>
       mutate(SessionID = sid, Langue_Detection = langue) |>
       select(SessionID, ID, BusinessShortNumber, Title, BusinessTypeAbbreviation,
              SubmissionDate, BusinessStatusText, Langue_Detection)
@@ -303,7 +337,7 @@ tryCatch({
         resultats |>
           filter(BusinessType %in% Geschaeftstyp) |>
           concatener_textes() |>
-          filter(str_detect(Text, pattern_assurances)) |>
+          filter(detecter_mots_cles_objet(Text)) |>
           mutate(SessionID = NA_integer_, Langue_Detection = langue) |>
           select(SessionID, ID, BusinessShortNumber, Title, BusinessTypeAbbreviation,
                  SubmissionDate, BusinessStatusText, Langue_Detection)
@@ -524,8 +558,8 @@ if (length(IDs_A_Traiter) > 0) {
         na0(FederalCouncilResponseText_FR),
         sep = " "
       ) |> strip_html(),
-      Mention_Elu = str_detect(Texte_Question, pattern_assurances),
-      Mention_CF = str_detect(Texte_Reponse, pattern_assurances),
+      Mention_Elu = detecter_mots_cles_objet(Texte_Question),
+      Mention_CF = detecter_mots_cles_objet(Texte_Reponse),
       Mention = case_when(
         Mention_Elu & Mention_CF ~ "Élu & Conseil fédéral",
         Mention_Elu ~ "Élu",
