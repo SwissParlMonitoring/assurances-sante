@@ -48,6 +48,10 @@ faux_positifs <- c()
 source("keywords.R")
 source("parliament.R")
 
+lire_donnees_parlement <- function(...) {
+  collecter_avec_reessai(function() swissparl::get_data(...))
+}
+
 # ============================================================================
 # FONCTIONS UTILITAIRES
 # ============================================================================
@@ -194,7 +198,7 @@ cat("Récupération des sessions des législatures", paste(Legislaturen, collaps
 Sessionen <- NULL
 for (Legislatur in Legislaturen) {
   cat("  Législature", Legislatur, "...")
-  sess_tmp <- get_data(
+  sess_tmp <- lire_donnees_parlement(
     table = "Session",
     Language = "DE",
     LegislativePeriodNumber = Legislatur
@@ -227,7 +231,7 @@ langues <- c("DE", "FR", "IT")
 
 rechercher_objets <- function(sid, langue) {
   cat("  Session", sid, "/", langue, "...")
-  resultats <- get_data(table = "Business", SubmissionSession = sid, Language = langue)
+  resultats <- lire_donnees_parlement(table = "Business", SubmissionSession = sid, Language = langue)
 
   if (!is.null(resultats) && nrow(resultats) > 0) {
     resultats <- resultats |>
@@ -263,12 +267,12 @@ IDs_Session_All <- unique(Geschaefte_Sessions$ID)
 
 tryCatch({
   cat("  Récupération des commissions...")
-  Commissions_Table <- get_data(table = "Committee", Language = "FR")
+  Commissions_Table <- lire_donnees_parlement(table = "Committee", Language = "FR")
   Comm_Nums <- unique(Commissions_Table$CommitteeNumber)
   cat(" ", length(Comm_Nums), "commissions\n")
   
   cat("  Récupération des BusinessRole par CommitteeNumber...")
-  Roles_Commissions <- get_data(table = "BusinessRole", CommitteeNumber = Comm_Nums, 
+  Roles_Commissions <- lire_donnees_parlement(table = "BusinessRole", CommitteeNumber = Comm_Nums, 
                                  Role = 7, Language = "FR")
   cat(" ", nrow(Roles_Commissions), "entrées\n")
   
@@ -293,7 +297,7 @@ tryCatch({
     if (length(Commission_IDs) > 0) {
       Geschaefte_Commissions <- bind_rows(lapply(langues, function(langue) {
         cat("  Récupération Business", langue, "...\n")
-        resultats <- get_data(table = "Business", ID = Commission_IDs, Language = langue)
+        resultats <- lire_donnees_parlement(table = "Business", ID = Commission_IDs, Language = langue)
         if (is.null(resultats) || nrow(resultats) == 0) return(NULL)
 
         resultats |>
@@ -397,14 +401,14 @@ if (length(IDs_A_Traiter) > 0) {
   
   cat("Récupération des détails pour", length(IDs_A_Traiter), "objets...\n")
   
-  Daten_DE <- get_data(table = "Business", ID = IDs_A_Traiter, Language = "DE") |>
+  Daten_DE <- lire_donnees_parlement(table = "Business", ID = IDs_A_Traiter, Language = "DE") |>
       distinct(ID, .keep_all = TRUE) |>
     select(ID, BusinessShortNumber, BusinessTypeAbbreviation, Title, 
            SubmittedBy, BusinessStatusText, SubmissionDate, SubmissionCouncilAbbreviation,
            ResponsibleDepartmentAbbreviation, ResponsibleDepartmentName,
            SubmittedText, ReasonText, FederalCouncilResponseText, TagNames)
   
-  Daten_FR <- get_data(table = "Business", ID = IDs_A_Traiter, Language = "FR") |>
+  Daten_FR <- lire_donnees_parlement(table = "Business", ID = IDs_A_Traiter, Language = "FR") |>
       distinct(ID, .keep_all = TRUE) |>
     select(ID, Title, BusinessStatusText, SubmittedText, ReasonText, FederalCouncilResponseText, TagNames)
   
@@ -412,7 +416,7 @@ if (length(IDs_A_Traiter) > 0) {
   
   # Récupérer les titres et tags italiens
   Daten_IT <- tryCatch({
-    get_data(table = "Business", ID = IDs_A_Traiter, Language = "IT") |>
+    lire_donnees_parlement(table = "Business", ID = IDs_A_Traiter, Language = "IT") |>
       distinct(ID, .keep_all = TRUE) |>
       select(ID, Title, TagNames, SubmittedText) |>
       rename(Titre_IT = Title, TagNames_IT = TagNames, Texte_IT = SubmittedText)
@@ -424,7 +428,7 @@ if (length(IDs_A_Traiter) > 0) {
   cat("Récupération des partis des auteurs...\n")
   
   Auteurs <- tryCatch({
-    get_data(table = "BusinessRole", BusinessNumber = IDs_A_Traiter, Role = 7, Language = "FR") |>
+    lire_donnees_parlement(table = "BusinessRole", BusinessNumber = IDs_A_Traiter, Role = 7, Language = "FR") |>
       filter(!is.na(MemberCouncilNumber)) |>
       select(BusinessNumber, MemberCouncilNumber) |>
       distinct()
@@ -438,7 +442,7 @@ if (length(IDs_A_Traiter) > 0) {
     cat("  ->", length(MemberCouncilIds), "auteurs trouvés\n")
     
     Partis <- tryCatch({
-      get_data(table = "MemberCouncil", ID = MemberCouncilIds, Language = "FR") |>
+      lire_donnees_parlement(table = "MemberCouncil", ID = MemberCouncilIds, Language = "FR") |>
         select(ID, PartyAbbreviation) |>
         rename(MemberCouncilNumber = ID, Parti = PartyAbbreviation)
     }, error = function(e) {
@@ -470,7 +474,7 @@ if (length(IDs_A_Traiter) > 0) {
     cat("Récupération des commissions pour", length(IDs_Sans_Auteur), "objets sans auteur...\n")
     
     Roles_Commission <- tryCatch({
-      get_data(table = "BusinessRole", BusinessNumber = IDs_Sans_Auteur, Language = "FR") |>
+      lire_donnees_parlement(table = "BusinessRole", BusinessNumber = IDs_Sans_Auteur, Language = "FR") |>
         filter(!is.na(CommitteeNumber)) |>
         select(BusinessNumber, CommitteeNumber) |>
         distinct()
@@ -478,7 +482,7 @@ if (length(IDs_A_Traiter) > 0) {
     
     if (!is.null(Roles_Commission) && nrow(Roles_Commission) > 0) {
       Commissions <- tryCatch({
-        get_data(table = "Committee", CommitteeNumber = unique(Roles_Commission$CommitteeNumber), Language = "FR") |>
+        lire_donnees_parlement(table = "Committee", CommitteeNumber = unique(Roles_Commission$CommitteeNumber), Language = "FR") |>
           select(CommitteeNumber, Abbreviation1) |>
           filter(!is.na(Abbreviation1)) |>
           distinct()
