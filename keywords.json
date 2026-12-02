@@ -21,6 +21,20 @@
     "acronyms": "LAMal|KVG"
   },
   {
+    "id": "nursing",
+    "label_fr": "Soins infirmiers",
+    "label_de": "Pflege",
+    "words": "soins?\\s+infirmi(?:ers?|ères?)|Krankenpflege|Pflegeleistung(?:en)?|Pflegefach(?:person(?:en)?|kraft|kr(?:ä|ae)fte|frau(?:en)?|mann|männer)|Pflegeinitiative|Pflegefinanzierung|pflegerisch(?:e|en|er)\\s+(?:Versorgung|Leistung(?:en)?)|(?:cur[ae]|assistenz[ae]|prestazion[ei])\\s+infermieristic(?:a|he)|personale\\s+infermieristico",
+    "acronyms": ""
+  },
+  {
+    "id": "uniform-financing",
+    "label_fr": "Financement uniforme des prestations",
+    "label_de": "Einheitliche Finanzierung der Leistungen",
+    "words": "financement\\s+uniforme\\s+des?\\s+(?:prestations?|soins)|einheitlich(?:e|en|er)\\s+Finanzierung\\s+(?:(?:der|von)\\s+)?(?:ambulant(?:e|en|er)\\s+und\\s+station(?:ä|ae)r(?:e|en|er)\\s+)?Leistungen|finanziamento\\s+uniforme\\s+(?:delle?\\s+)?(?:prestazion[ei]|cur[ae])",
+    "acronyms": "EFAS"
+  },
+  {
     "id": "products",
     "label_fr": "Médicaments & dispositifs médicaux",
     "label_de": "Arzneimittel & Medizinprodukte",

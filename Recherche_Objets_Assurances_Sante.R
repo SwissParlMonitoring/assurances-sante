@@ -40,6 +40,7 @@ FICHIER_EXCEL <- "Objets_Assurances_Sante.xlsx"
 FICHIER_JSON <- "objects_data.json"
 FICHIER_NEW_IDS <- "new_ids_tracking.json"  # Suivi des nouveautés avec dates
 JOURS_NOUVEAUTE <- 4  # Durée d'affichage des marques vertes
+reprise_historique <- Sys.getenv("REBUILD_HISTORY") == "true"
 
 # Objets à exclure (faux positifs)
 faux_positifs <- c()
@@ -209,7 +210,7 @@ for (Legislatur in Legislaturen) {
 
 date_limite <- Sys.Date() - months(MOIS_MISE_A_JOUR)
 
-if (!is.null(Donnees_Existantes)) {
+if (!is.null(Donnees_Existantes) && !reprise_historique) {
   Sessions_A_Chercher <- Sessionen |>
     filter(EndDate >= date_limite | is.na(EndDate))
   cat("Mode incrémental: sessions depuis", format(date_limite, "%d.%m.%Y"), "\n")
@@ -275,7 +276,7 @@ tryCatch({
     Commission_IDs <- unique(Roles_Commissions$BusinessNumber)
     Commission_IDs <- Commission_IDs[Commission_IDs >= 20150000]
     
-    if (!is.null(Donnees_Existantes)) {
+    if (!is.null(Donnees_Existantes) && !reprise_historique) {
       min_id <- as.integer(paste0(format(Sys.Date() - months(MOIS_MISE_A_JOUR), "%Y"), "0000"))
       Commission_IDs <- Commission_IDs[Commission_IDs >= min_id]
       cat("  Mode incrémental: objets depuis ID >=", min_id, "->", length(Commission_IDs), "candidats\n")
@@ -346,11 +347,12 @@ if (nrow(Tous_Geschaefte) == 0 || !"BusinessShortNumber" %in% names(Tous_Geschae
 }
 
 Nouveaux_IDs <- setdiff(Geschaefte_Uniques$ID, IDs_Existants)
-IDs_A_Mettre_A_Jour <- intersect(Geschaefte_Uniques$ID, IDs_Existants)
+IDs_A_Mettre_A_Jour <- c()
 
 IDs_Recalcul_Interne <- c()
 
-if (!is.null(Donnees_Existantes)) {
+if (!is.null(Donnees_Existantes) && !reprise_historique) {
+  IDs_A_Mettre_A_Jour <- intersect(Geschaefte_Uniques$ID, IDs_Existants)
   if ("Mention" %in% names(Donnees_Existantes)) {
     IDs_Recalcul_Interne <- c(IDs_Recalcul_Interne, 
       Donnees_Existantes |> filter(Mention == "À recalculer") |> pull(ID))
@@ -1083,7 +1085,8 @@ if (!is.null(Resultats) && nrow(Resultats) > 0) {
   cat("\n============================================\n")
   cat("RÉSUMÉ\n")
   cat("============================================\n")
-  cat("Mode:", ifelse(is.null(Donnees_Existantes), "Recherche complète", "Mise à jour incrémentale"), "\n")
+  cat("Mode:", ifelse(is.null(Donnees_Existantes) || reprise_historique,
+                     "Recherche complète", "Mise à jour incrémentale"), "\n")
   cat("Législature:", Legislatur, "\n")
   cat("Sessions analysées:", length(SessionID), "\n")
   cat("Total interventions:", nrow(Resultats), "\n")
