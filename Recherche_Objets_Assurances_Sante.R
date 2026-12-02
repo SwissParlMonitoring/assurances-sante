@@ -557,7 +557,7 @@ if (length(IDs_A_Traiter) > 0) {
   Nouveaux_Resultats <- Nouveaux_Resultats |>
     mutate(
       Date_dépôt = as.character(Date_dépôt),
-      Date_MAJ = if_else(ID %in% Nouveaux_IDs, as.character(Sys.Date()), NA_character_),
+      Date_MAJ = NA_character_,
       Date_MAJ_Langs = NA_character_,
       Type = ifelse(Type == "A", "Fra.", Type)
     )
@@ -1048,36 +1048,13 @@ if (!is.null(Resultats) && nrow(Resultats) > 0) {
       TRUE ~ party
     ))
   
-  # Charger le suivi existant des new_ids
-  new_ids_tracking <- if (file.exists(FICHIER_NEW_IDS)) {
-    jsonlite::fromJSON(FICHIER_NEW_IDS)
-  } else {
-    list()
-  }
-  
-  if (is.list(new_ids_tracking) && length(new_ids_tracking) > 0) {
-    new_ids_df <- tibble(
-      id = names(new_ids_tracking),
-      date_added = as.Date(unlist(new_ids_tracking))
-    )
-  } else {
-    new_ids_df <- tibble(id = character(0), date_added = as.Date(character(0)))
-  }
-  
+  # Les nouveautés sont déterminées par la date du dépôt au Parlement.
   date_limite_nouveaute <- Sys.Date() - JOURS_NOUVEAUTE
-  new_ids_df <- new_ids_df |>
-    filter(date_added >= date_limite_nouveaute)
+  new_ids_df <- Resultats |>
+    transmute(id = Numéro, date_depot = as.Date(Date_dépôt)) |>
+    filter(date_depot >= date_limite_nouveaute)
   
-  if (length(Nouveaux_IDs) > 0) {
-    nouveaux_short_ids <- Resultats |> filter(ID %in% Nouveaux_IDs) |> pull(Numéro)
-    for (nid in nouveaux_short_ids) {
-      if (!nid %in% new_ids_df$id) {
-        new_ids_df <- bind_rows(new_ids_df, tibble(id = nid, date_added = Sys.Date()))
-      }
-    }
-  }
-  
-  new_ids_list <- setNames(as.list(as.character(new_ids_df$date_added)), new_ids_df$id)
+  new_ids_list <- setNames(as.list(as.character(new_ids_df$date_depot)), new_ids_df$id)
   jsonlite::write_json(new_ids_list, FICHIER_NEW_IDS, auto_unbox = TRUE, pretty = TRUE)
   cat("  -> Nouveautés actives:", nrow(new_ids_df), "(", JOURS_NOUVEAUTE, "jours)\n")
   
