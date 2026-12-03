@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-12-03T14:17:48",
-    "total_count": 6983,
+    "updated": "2026-12-03T20:52:28",
+    "total_count": 6986,
     "source": "Swiss Parliament API",
     "legislature": [50, 51, 52],
-    "new_ids": ["26.4759", "26.4761", "26.8187", "26.8189", "26.8145", "26.4748", "26.8104", "26.8105", "26.8124", "26.8128", "26.8129", "26.8152", "26.8175", "26.1065", "26.4738", "26.4739", "26.8080", "26.8087"]
+    "new_ids": ["26.4765", "26.4759", "26.4761", "26.8187", "26.8189", "26.4748", "26.8104", "26.8105", "26.8124", "26.8128", "26.8129", "26.8145", "26.8152", "26.8175", "26.1065", "26.4738", "26.4739", "26.8080", "26.8087"]
   },
   "session_summary": {
     "session_id": "2026-automne",
@@ -44,8 +44,26 @@
   },
   "items": [
     {
+      "shortId": "26.4765",
+      "title": "RHT : transparence et égalité de traitement entre les branches économiques",
+      "title_de": "Titel folgt",
+      "title_it": "titolo segue",
+      "author": "Pahud Yvan",
+      "party": "UDC",
+      "type": "Ip.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-03",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264765",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264765",
+      "mention": "Élu",
+      "text": "<p>&nbsp;<\/p><p>&nbsp;<\/p><p>&nbsp;<\/p><p>L’indemnité en cas de réduction de l’horaire de travail (RHT) permet de préserver les emplois, de maintenir les compétences au sein des entreprises et d’éviter des licenciements en cas de difficultés économiques temporaires.<\/p><p>Les adaptations du dispositif des RHT sont notamment intervenues dans un contexte de difficultés rencontrées par l’industrie suisse d’exportation.<\/p><p>D’autres branches économiques, à l’instar de la construction, peuvent également être confrontées à des pertes de travail résultant de circonstances exceptionnelles.<\/p><p>Dans ce contexte, il importe de disposer d’une vision transparente de l’utilisation de cet instrument de l’assurance-chômage. Il s’agit ainsi de s’assurer d’une application équitable des dispositions légales entre les différentes branches économiques et entre les cantons chargés de la mise en œuvre du dispositif des RHT, sur la base notamment de directives du SECO.<\/p><p>&nbsp;<\/p><p><strong>Le Conseil fédéral est dès lors invité à répondre aux questions suivantes :<\/strong><\/p><p>1.&nbsp; Quels ont été, pour chacune des années 2019 à 2026, les montants des indemnités RHT versées, ventilés par canton et par branche économique, notamment pour l’industrie manufacturière et la construction ?<\/p><p>2.&nbsp; Quels sont, par branche économique et par canton, le nombre de préavis de RHT déposés, la proportion de préavis ayant fait l’objet d’une opposition de l’autorité cantonale et les principaux motifs de refus d’indemnisation ?<\/p><p>3.&nbsp; Quels critères permettent aux autorités de distinguer les circonstances économiques exceptionnelles des risques normaux d’exploitation, notamment dans l’industrie d’exportation et dans le secteur de la construction ?<\/p><p>4.&nbsp; Comment le Conseil fédéral explique-t-il les éventuelles différences de pratique administrative entre les branches économiques et entre les cantons ?<\/p><p>5.&nbsp; Quelles mesures le SECO prend-il pour garantir une application uniforme des dispositions relatives aux RHT et prévenir d’éventuelles inégalités de traitement entre entreprises confrontées à des situations comparables ?<\/p><p>6.&nbsp; Le Conseil fédéral envisage-t-il de publier périodiquement un tableau de bord de l’utilisation des RHT, comprenant les montants versés, les effectifs concernés, les taux de recours et les taux de refus par branche économique et par canton, dans le respect du secret des affaires et de la protection des données ?<\/p>"
+    },
+    {
       "shortId": "26.4759",
       "title": "Assurer l’égalité de traitement des patients dans l’accès aux médicaments \"off label\"",
+      "title_de": "Titel folgt",
+      "title_it": "Titolo segue",
       "author": "Hurni Baptiste",
       "party": "PS",
       "type": "Mo.",
@@ -59,7 +77,9 @@
     },
     {
       "shortId": "26.4761",
+      "title": "Titre suit",
       "title_de": "BVG-Mindestzinssatz: Entscheid entgegen der Empfehlung der BVG-Kommission",
+      "title_it": "Titolo segue",
       "author": "de Courten Thomas",
       "party": "UDC",
       "type": "Ip.",
@@ -73,7 +93,9 @@
     },
     {
       "shortId": "26.8187",
+      "title": "Titre suit",
       "title_de": "Speiseplan 2050: Nur noch ein bis zwei Gläser Wein pro Monat?",
+      "title_it": "Titolo segue",
       "author": "Rechsteiner Thomas",
       "party": "Le Centre",
       "type": "Fra.",
@@ -83,11 +105,13 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268187",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268187",
       "mention": "Élu",
-      "text_de": "<p>Gemäss Vorstellungen des Bundesrates soll die Schweiz den Speiseplan bis 2050 komplett umstellen: Mehr pflanzliche, dafür weniger tierische Lebensmittel, keine Fruchtsäfte und fast keinen Alkohol mehr.<\/p><ol><li>Ist es Aufgabe des Bundes, den mündigen Bürgerinnen und Bürgern vorzuschreiben, was auf den Teller und ins Glas kommt?<\/li><li>Sind die Studienverfasser und der Bundesrat bereit, mit dem guten Beispiel voranzugehen und nur noch ein bis zwei Gläser Wein pro Monat (nicht pro Tag oder Woche!) zu trinken?<\/li><\/ol>"
+      "text_de": "<p>Gemäss Vorstellungen des Bundesrates soll die Schweiz den Speiseplan bis 2050 komplett umstellen: Mehr pflanzliche, dafür weniger tierische Lebensmittel, keine Fruchtsäfte und fast keinen Alkohol mehr.<br>1. Ist es Aufgabe des Bundes, den mündigen Bürgerinnen und Bürgern vorzuschreiben, was auf den Teller und ins Glas kommt?<br>2. Sind die Studienverfasser und der Bundesrat bereit, mit dem guten Beispiel voranzugehen und nur noch ein bis zwei Gläser Wein pro Monat (nicht pro Tag oder Woche!) zu trinken?<\/p>"
     },
     {
       "shortId": "26.8189",
+      "title": "Titre suit",
       "title_de": "Warum werden die differenzierten WZW-Kriterien nicht aus dem KDP 2 herausgelöst?",
+      "title_it": "Titolo segue",
       "author": "Rechsteiner Thomas",
       "party": "Le Centre",
       "type": "Fra.",
@@ -97,26 +121,7 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268189",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268189",
       "mention": "Élu",
-      "text_de": "<p>Die Gesundheitskommissionen beider Räte wollen gemäss Medienmitteilungen (<a href=\"https://che01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.parlament.ch%2Fpress-releases%2FPages%2Fmm-sgk-n-2026-08-21.aspx%3Flang%3D1031&amp;data=05%7C02%7Cthomas.rechsteiner%40parl.ch%7C85c4a16197074b6c788408df5131f595%7C0cf3ddc638a5480885f1cae22925a1b0%7C0%7C0%7C639318947150377646%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=pmRqvmnSlMKsplA0mA5fIEhAl3jWKYQBZcWO2o6KZgQ%3D&amp;reserved=0\">SGK-N: 21.8.26<\/a>&nbsp;und&nbsp;<a href=\"https://che01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.parlament.ch%2Fpress-releases%2FPages%2Fmm-sgk-s-2026-09-02.aspx%3Flang%3D1031&amp;data=05%7C02%7Cthomas.rechsteiner%40parl.ch%7C85c4a16197074b6c788408df5131f595%7C0cf3ddc638a5480885f1cae22925a1b0%7C0%7C0%7C639318947150401255%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=9rVk2U6f8rKwDchNwx9tigumIpr34iNzzuQIeBpJIUs%3D&amp;reserved=0\">SGK-S: 2.9.26<\/a>)&nbsp;die differenzierte WZW-Prüfung bei preisgünstigen Generika und anderen nicht mehr patentgeschützten Arzneimitteln rasch umzusetzen, um die Versorgungssicherheit zu stärken. Dies ist bisher nicht geschehen. Was spricht dagegen, die differenzierte WZW-Prüfung aus dem KDP 2 herauszulösen und vorgezogen in Kraft zu setzen?<\/p>"
-    },
-    {
-      "shortId": "26.8145",
-      "title": "Les rabais sur les médicaments doivent bénéficier d’abord aux payeurs de primes",
-      "title_de": "Arztneimittelrabatte zuerst an die Prämienzahlenden weitergeben",
-      "author": "Gugger Niklaus-Samuel",
-      "party": "EVP",
-      "type": "Fra.",
-      "status": "Eingereicht / Déposé",
-      "council": "NR",
-      "date": "2026-12-02",
-      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268145",
-      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268145",
-      "mention": "Titre uniquement",
-      "text": "<p>- Le Conseil fédéral est-il disposé à suspendre l’introduction de nouveaux modèles d’impact budgétaire jusqu’à ce qu’il soit établi en toute transparence et vérifiable efficacement que l’obligation inscrite dans la loi de faire bénéficier les payeurs de primes des rabais et des avantages est effectivement respectée&nbsp;?<\/p><p>- Comment justifie-t-il l’introduction de modèles supplémentaires alors que le respect de cette obligation n’est pas garantie&nbsp;?<\/p>",
-      "text_de": "<p>- Ist der Bundesrat bereit, die Einführung neuer Kostenfolgemodelle zu sistieren, bis transparent ausgewiesen und wirksam kontrolliert werden kann, dass die bereits heute gesetzlich vorgeschriebene Weitergabe von Rabatten und Vergünstigungen tatsächlich erfolgt?<\/p><p>- Und wie rechtfertigt der Bundesrat zusätzliche Rückzahlungsmodelle, solange der Vollzug der bestehenden Weitergabepflicht nicht gewährleistet ist?<\/p>",
-      "tags": "Santé",
-      "tags_de": "Gesundheit",
-      "tags_it": "Salute"
+      "text_de": "<p>Die Gesundheitskommissionen beider Räte wollen gemäss Medienmitteilungen (<a href=\"https://che01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.parlament.ch%2Fpress-releases%2FPages%2Fmm-sgk-n-2026-08-21.aspx%3Flang%3D1031&amp;data=05%7C02%7Cthomas.rechsteiner%40parl.ch%7C85c4a16197074b6c788408df5131f595%7C0cf3ddc638a5480885f1cae22925a1b0%7C0%7C0%7C639318947150377646%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=pmRqvmnSlMKsplA0mA5fIEhAl3jWKYQBZcWO2o6KZgQ%3D&amp;reserved=0\">SGK-N: 21.8.26<\/a>&nbsp;und&nbsp;<a href=\"https://che01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.parlament.ch%2Fpress-releases%2FPages%2Fmm-sgk-s-2026-09-02.aspx%3Flang%3D1031&amp;data=05%7C02%7Cthomas.rechsteiner%40parl.ch%7C85c4a16197074b6c788408df5131f595%7C0cf3ddc638a5480885f1cae22925a1b0%7C0%7C0%7C639318947150401255%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=9rVk2U6f8rKwDchNwx9tigumIpr34iNzzuQIeBpJIUs%3D&amp;reserved=0\">SGK-S: 2.9.26<\/a>)&nbsp;die differenzierte WZW-Prüfung bei preisgünstigen Generika und anderen nicht mehr patentgeschützten Arzneimitteln rasch umzusetzen, um die Versorgungssicherheit zu stärken. Dies ist bisher nicht geschehen.&nbsp;<br>Was spricht dagegen, die differenzierte WZW-Prüfung aus dem KDP 2 herauszulösen und vorgezogen in Kraft zu setzen?<\/p>"
     },
     {
       "shortId": "26.4748",
@@ -233,6 +238,25 @@
       "tags_it": "Questioni sociali|Migrazione"
     },
     {
+      "shortId": "26.8145",
+      "title": "Les rabais sur les médicaments doivent bénéficier d’abord aux payeurs de primes",
+      "title_de": "Arztneimittelrabatte zuerst an die Prämienzahlenden weitergeben",
+      "author": "Gugger Niklaus-Samuel",
+      "party": "EVP",
+      "type": "Fra.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-02",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268145",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268145",
+      "mention": "Titre uniquement",
+      "text": "<p>- Le Conseil fédéral est-il disposé à suspendre l’introduction de nouveaux modèles d’impact budgétaire jusqu’à ce qu’il soit établi en toute transparence et vérifiable efficacement que l’obligation inscrite dans la loi de faire bénéficier les payeurs de primes des rabais et des avantages est effectivement respectée&nbsp;?<\/p><p>- Comment justifie-t-il l’introduction de modèles supplémentaires alors que le respect de cette obligation n’est pas garantie&nbsp;?<\/p>",
+      "text_de": "<p>- Ist der Bundesrat bereit, die Einführung neuer Kostenfolgemodelle zu sistieren, bis transparent ausgewiesen und wirksam kontrolliert werden kann, dass die bereits heute gesetzlich vorgeschriebene Weitergabe von Rabatten und Vergünstigungen tatsächlich erfolgt?<\/p><p>- Und wie rechtfertigt der Bundesrat zusätzliche Rückzahlungsmodelle, solange der Vollzug der bestehenden Weitergabepflicht nicht gewährleistet ist?<\/p>",
+      "tags": "Santé",
+      "tags_de": "Gesundheit",
+      "tags_it": "Salute"
+    },
+    {
       "shortId": "26.8152",
       "title": "Obligation de prise en charge des médicaments off label au titre des art. 71a à 71c OAMal : tout à n’importe quel prix ?",
       "title_de": "Titel folgt",
@@ -253,7 +277,7 @@
     {
       "shortId": "26.8175",
       "title": "Pénurie de médecin et limitation d'installation. Une clarification est nécessaire",
-      "title_de": "Titel folgt",
+      "title_de": "Ärztemangel und Niederlassungsbeschränkungen – eine Klarstellung ist erforderlich",
       "author": "Crottaz Brigitte",
       "party": "PS",
       "type": "Fra.",
@@ -264,6 +288,7 @@
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268175",
       "mention": "Élu",
       "text": "<p>L'art. 37 al.1bis LAMal permet d'exempter certains fournisseurs de prestations de l’exigence d’avoir travaillé 3 ans dans un établissement suisse de formation postgrade si l’offre de soins est insuffisante sur leur territoire. Cette exception n'est valable que pour 4 domaines, dont celui de médecin praticien comme seul titre postgrade.<br>Cette définition empêche-t-elle un médecin praticien qui détient un second titre postgrade QU'IL N'EXERCE PAS de s'installer dans une région en pénurie avérée ?<\/p>",
+      "text_de": "<p>Artikel&nbsp;37 Absatz&nbsp;1bis des Bundesgesetzes über die Krankenversicherung erlaubt, bestimmte Leistungserbringer von der Anforderung, während mindestens drei Jahren an einer anerkannten schweizerischen Weiterbildungsstätte gearbeitet zu haben, auszunehmen, wenn auf dem Kantonsgebiet eine Unterversorgung besteht. Diese Ausnahme gilt nur für vier Bereiche, darunter den Bereich praktischer Arzt oder praktische Ärztin als einziger Weiterbildungstitel.<br>Verhindert diese Definition, dass sich ein praktischer Arzt mit einem zweiten Weiterbildungstitel in einer Region mit nachgewiesenem Ärztemangel niederlassen kann, obwohl er im zweiten Fachgebiet nicht tätig ist?<\/p>",
       "tags": "Emploi et travail|Santé",
       "tags_de": "Beschäftigung und Arbeit|Gesundheit",
       "tags_it": "Occupazione e lavoro|Salute"
@@ -328,7 +353,7 @@
     {
       "shortId": "26.8080",
       "title": "Médicament innovant Suisse - Retard de mise sur le marché en Suisse",
-      "title_de": "Titel folgt",
+      "title_de": "Innovatives Schweizer Arzneimittel – verzögerte Markteinführung in der Schweiz",
       "author": "Sormanni Daniel",
       "party": "MCG",
       "type": "Fra.",
@@ -339,6 +364,7 @@
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268080",
       "mention": "Élu",
       "text": "<p>Cette nouvelle molécule du nom de \"Wilserdy\", n'est pas mise sur le marché suisse<br>1. Est-il possible de développer avec Roche une analyse politico-financière anticipant d’éventuels impacts et permettant un paiement fractionné de cette nouvelle molécule avec des intérêts non prohibitifs&nbsp;?<br>2. Est-il possible d’évoquer une accélération d’une révision de l’ordonnance OAMAL avec obligation pour les assurances de contracter une réassurance concernant ces médicaments innovants off label&nbsp;?&nbsp;<\/p>",
+      "text_de": "<p>Der neue Wirkstoff namens «Wilserdly» ist auf dem Schweizer Markt nicht verfügbar.<br>1. Wäre es möglich, gemeinsam mit Roche eine finanzpolitische Analyse zu erarbeiten, um mögliche Auswirkungen abzuschätzen und für den neuen Wirkstoff eine Ratenzahlung zu tragbaren Zinssätzen zu ermöglichen?<br>2. Wäre es möglich, eine beschleunigte Revision der Verordnung über die Krankenversicherung in Betracht zu ziehen, mit der die Versicherungen verpflichtet werden, für solche innovativen Off-Label-Arzneimittel eine Rückversicherung abzuschliessen?&nbsp;<\/p>",
       "tags": "Santé",
       "tags_de": "Gesundheit",
       "tags_it": "Salute"
@@ -346,7 +372,7 @@
     {
       "shortId": "26.8087",
       "title": "Investissements numériques des assureurs maladie. Quelle part est financée par l’assurance de base ?",
-      "title_de": "Titel folgt",
+      "title_de": "Investitionen der Krankenversicherer in die Digitalisierung: Welcher Anteil wird durch die Grundversicherung finanziert?",
       "author": "Bläsi Thomas",
       "party": "UDC",
       "type": "Fra.",
@@ -357,9 +383,24 @@
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268087",
       "mention": "Élu",
       "text": "<p>Lors d’un congrès, le Groupe Mutuel a évoqué 100 millions de francs pour sa numérisation.&nbsp;<br>- Le Conseil fédéral peut-il confirmer ce montant et chiffrer, par caisse et au total, la part des investissements numériques et d’IA financée par l’AOS ?&nbsp;<br>- Comment l’OFSP vérifie-t-il que ces coûts sont justifiés, que l’AOS ne finance pas les complémentaires et que les montants indus reviennent aux assurés ?&nbsp;<br>- Où en est le code d’indication pour recouvrer les restitutions dues par l’industrie ?<\/p>",
+      "text_de": "<p>Anlässlich eines Kongresses sprach die Groupe Mutuel von Investitionen in Höhe von 100&nbsp;Millionen&nbsp;Franken in die Digitalisierung.&nbsp;<br>– Kann der Bundesrat diesen Betrag bestätigen und beziffern, welcher Anteil der Investitionen in die Digitalisierung und in KI insgesamt sowie aufgeschlüsselt nach Krankenkasse durch die obligatorische Krankenpflegeversicherung&nbsp;(OKP) finanziert wird?&nbsp;<br>– Wie überprüft das Bundesamt für Gesundheit, ob diese Kosten gerechtfertigt sind, ob die OKP nicht Kosten der Zusatzversicherungen trägt und ob den Versicherten nicht geschuldete Beträge rückerstattet werden?&nbsp;<br>– Was ist der aktuelle Stand beim Indikationscode, der zur Einforderung von Rückerstattungen bei der Pharmaindustrie dient?<\/p>",
       "tags": "Médias et communication|Santé",
       "tags_de": "Medien und Kommunikation|Gesundheit",
       "tags_it": "Media e comunicazione|Salute"
+    },
+    {
+      "shortId": "26.2087",
+      "title": "Gares CFF sans fumée de tabac ni vapeur de cigarette électronique",
+      "title_de": "Rauch- und dampffreie SBB-Bahnhöfe",
+      "title_it": "Stazioni FFS senza fumo né sigarette elettroniche",
+      "author": "Gonzalo Villarino",
+      "type": "Pet.",
+      "status": "Zugewiesen an die behandelnde Kommission / Attribué à la commission compétente",
+      "department": "Parl",
+      "date": "2026-11-28",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20262087",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20262087",
+      "mention": "Titre uniquement"
     },
     {
       "shortId": "26.093",
@@ -377,6 +418,20 @@
       "tags": "Questions sociales|Droit pénal|Protection sociale",
       "tags_de": "Soziale Fragen|Strafrecht|Sozialer Schutz",
       "tags_it": "Questioni sociali|Diritto penale|Protezione sociale"
+    },
+    {
+      "shortId": "26.2088",
+      "title": "Bénéficiaires de rentes de l’assurance-accidents obligatoire : indemnités de renchérissement, demandes de révision et décisions destinées aux personnes assurées résidant à l’étranger",
+      "title_de": "Rentenbezügerinnen und Rentenbezüger in der obligatorischen Unfallversicherung: Teuerungszulagen, Revisionsbegehren und Verfügungen an Versicherte im Ausland ",
+      "title_it": "Beneficiari di rendite dell'assicurazione obbligatoria contro gli infortuni: indennità di rincaro, domande di revisione e decisioni indirizzate agli assicurati all'estero",
+      "author": "Susanne Sitzer",
+      "type": "Pet.",
+      "status": "Zugewiesen an die behandelnde Kommission / Attribué à la commission compétente",
+      "department": "Parl",
+      "date": "2026-11-25",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20262088",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20262088",
+      "mention": "Titre uniquement"
     },
     {
       "shortId": "26.4723",
@@ -2266,10 +2321,12 @@
       "author": "Binder-Keller Marianne",
       "party": "Le Centre",
       "type": "Ip.",
-      "status": "In Ständerat geplant / Planifié au Conseil des Etats",
+      "status": "Erledigt / Liquidé",
       "council": "SR",
       "department": "WBF",
       "date": "2026-10-01",
+      "date_maj": "2026-12-03",
+      "statut_change_date": "2026-12-03",
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264450",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264450",
       "mention": "Conseil fédéral",
@@ -4878,10 +4935,12 @@
       "author": "Maillard Pierre-Yves",
       "party": "PS",
       "type": "Ip.",
-      "status": "In Ständerat geplant / Planifié au Conseil des Etats",
+      "status": "Erledigt / Liquidé",
       "council": "SR",
       "department": "WBF",
       "date": "2026-09-15",
+      "date_maj": "2026-12-03",
+      "statut_change_date": "2026-12-03",
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264120",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264120",
       "mention": "Conseil fédéral",
