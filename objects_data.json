@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-12-02T16:34:11",
-    "total_count": 6978,
+    "updated": "2026-12-03T14:17:48",
+    "total_count": 6983,
     "source": "Swiss Parliament API",
     "legislature": [50, 51, 52],
-    "new_ids": ["26.4748", "26.8104", "26.8105", "26.8124", "26.8128", "26.8129", "26.8152", "26.8175", "26.1065", "26.4738", "26.4739", "26.8080", "26.8087"]
+    "new_ids": ["26.4759", "26.4761", "26.8187", "26.8189", "26.8145", "26.4748", "26.8104", "26.8105", "26.8124", "26.8128", "26.8129", "26.8152", "26.8175", "26.1065", "26.4738", "26.4739", "26.8080", "26.8087"]
   },
   "session_summary": {
     "session_id": "2026-automne",
@@ -44,6 +44,81 @@
   },
   "items": [
     {
+      "shortId": "26.4759",
+      "title": "Assurer l’égalité de traitement des patients dans l’accès aux médicaments \"off label\"",
+      "author": "Hurni Baptiste",
+      "party": "PS",
+      "type": "Mo.",
+      "status": "Eingereicht / Déposé",
+      "council": "SR",
+      "date": "2026-12-03",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264759",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264759",
+      "mention": "Élu",
+      "text": "<p>Le Conseil fédéral est chargé de modifier les bases légales ou de préciser la pratique afin que les médicaments «&nbsp;off label&nbsp;» (art. 71a à 71d, en particulier 71c OAMAL) soient remboursés de manière uniforme par les différents assureurs actifs dans le domaine de l’AOS.&nbsp;<\/p><p>&nbsp;<\/p><p>Le remboursement des médicaments «&nbsp;off label&nbsp;» doit être similaire pour des patients avec des situations médicales similaires.<\/p>"
+    },
+    {
+      "shortId": "26.4761",
+      "title_de": "BVG-Mindestzinssatz: Entscheid entgegen der Empfehlung der BVG-Kommission",
+      "author": "de Courten Thomas",
+      "party": "UDC",
+      "type": "Ip.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-03",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264761",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264761",
+      "mention": "Élu",
+      "text_de": "<p>Der Bundesrat wird gebeten, folgende Fragen zu beantworten:<\/p><ol><li>Abwägung: Wie begründet der Bundesrat die Abweichung von der Empfehlung der BVG-Kommission für 2027 über den Verweis auf das aktualisierte Formelergebnis hinaus? Welche weiteren Beurteilungskriterien hat er anders gewichtet als die Kommission, und weshalb rechtfertigt dies einen Mindestzinssatz von 2 statt der von BVG-Kommission vorgeschlagenen 1,75 Prozent?<\/li><li>Tragfähigkeit: Wie beurteilt der Bundesrat die Tragfähigkeit eines Mindestzinssatzes von 2 Prozent, falls sich die Finanzmärkte 2027 ungünstiger entwickeln? Auf welche Ertrags- und Risikoanalysen stützt er sich?<\/li><li>Finanzielle Auswirkungen: Wie hoch schätzt der Bundesrat den zusätzlichen Finanzierungsbedarf, den ein Mindestzinssatz von 2 statt 1,75 Prozent für die Vorsorgeeinrichtungen insgesamt verursacht? Inwieweit kann dessen Deckung den Aufbau oder Erhalt der Wertschwankungsreserven und damit die finanzielle Solidität beeinträchtigen? Welche Analysen lagen dem Bundesrat dazu bei seinem Entscheid vor?<\/li><li>Vielfalt der Vorsorgeeinrichtungen: Wie trägt der Bundesrat der Situation von Vorsorgeeinrichtungen mit einem hohen Anteil obligatorischer Altersguthaben und einer risikoarmen Anlagestruktur Rechnung, die den Mindestzinssatz von 2 Prozent nur schwer oder unter Inkaufnahme höherer Anlagerisiken erfüllen können? Welche Vorkehrungen hält der Bundesrat für erforderlich, um die Vielfalt der Vorsorgelösungen und die Wahlmöglichkeiten der angeschlossenen Arbeitgeber zu erhalten?<\/li><\/ol>"
+    },
+    {
+      "shortId": "26.8187",
+      "title_de": "Speiseplan 2050: Nur noch ein bis zwei Gläser Wein pro Monat?",
+      "author": "Rechsteiner Thomas",
+      "party": "Le Centre",
+      "type": "Fra.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-03",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268187",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268187",
+      "mention": "Élu",
+      "text_de": "<p>Gemäss Vorstellungen des Bundesrates soll die Schweiz den Speiseplan bis 2050 komplett umstellen: Mehr pflanzliche, dafür weniger tierische Lebensmittel, keine Fruchtsäfte und fast keinen Alkohol mehr.<\/p><ol><li>Ist es Aufgabe des Bundes, den mündigen Bürgerinnen und Bürgern vorzuschreiben, was auf den Teller und ins Glas kommt?<\/li><li>Sind die Studienverfasser und der Bundesrat bereit, mit dem guten Beispiel voranzugehen und nur noch ein bis zwei Gläser Wein pro Monat (nicht pro Tag oder Woche!) zu trinken?<\/li><\/ol>"
+    },
+    {
+      "shortId": "26.8189",
+      "title_de": "Warum werden die differenzierten WZW-Kriterien nicht aus dem KDP 2 herausgelöst?",
+      "author": "Rechsteiner Thomas",
+      "party": "Le Centre",
+      "type": "Fra.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-03",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268189",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268189",
+      "mention": "Élu",
+      "text_de": "<p>Die Gesundheitskommissionen beider Räte wollen gemäss Medienmitteilungen (<a href=\"https://che01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.parlament.ch%2Fpress-releases%2FPages%2Fmm-sgk-n-2026-08-21.aspx%3Flang%3D1031&amp;data=05%7C02%7Cthomas.rechsteiner%40parl.ch%7C85c4a16197074b6c788408df5131f595%7C0cf3ddc638a5480885f1cae22925a1b0%7C0%7C0%7C639318947150377646%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=pmRqvmnSlMKsplA0mA5fIEhAl3jWKYQBZcWO2o6KZgQ%3D&amp;reserved=0\">SGK-N: 21.8.26<\/a>&nbsp;und&nbsp;<a href=\"https://che01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.parlament.ch%2Fpress-releases%2FPages%2Fmm-sgk-s-2026-09-02.aspx%3Flang%3D1031&amp;data=05%7C02%7Cthomas.rechsteiner%40parl.ch%7C85c4a16197074b6c788408df5131f595%7C0cf3ddc638a5480885f1cae22925a1b0%7C0%7C0%7C639318947150401255%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=9rVk2U6f8rKwDchNwx9tigumIpr34iNzzuQIeBpJIUs%3D&amp;reserved=0\">SGK-S: 2.9.26<\/a>)&nbsp;die differenzierte WZW-Prüfung bei preisgünstigen Generika und anderen nicht mehr patentgeschützten Arzneimitteln rasch umzusetzen, um die Versorgungssicherheit zu stärken. Dies ist bisher nicht geschehen. Was spricht dagegen, die differenzierte WZW-Prüfung aus dem KDP 2 herauszulösen und vorgezogen in Kraft zu setzen?<\/p>"
+    },
+    {
+      "shortId": "26.8145",
+      "title": "Les rabais sur les médicaments doivent bénéficier d’abord aux payeurs de primes",
+      "title_de": "Arztneimittelrabatte zuerst an die Prämienzahlenden weitergeben",
+      "author": "Gugger Niklaus-Samuel",
+      "party": "EVP",
+      "type": "Fra.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-02",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268145",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268145",
+      "mention": "Titre uniquement",
+      "text": "<p>- Le Conseil fédéral est-il disposé à suspendre l’introduction de nouveaux modèles d’impact budgétaire jusqu’à ce qu’il soit établi en toute transparence et vérifiable efficacement que l’obligation inscrite dans la loi de faire bénéficier les payeurs de primes des rabais et des avantages est effectivement respectée&nbsp;?<\/p><p>- Comment justifie-t-il l’introduction de modèles supplémentaires alors que le respect de cette obligation n’est pas garantie&nbsp;?<\/p>",
+      "text_de": "<p>- Ist der Bundesrat bereit, die Einführung neuer Kostenfolgemodelle zu sistieren, bis transparent ausgewiesen und wirksam kontrolliert werden kann, dass die bereits heute gesetzlich vorgeschriebene Weitergabe von Rabatten und Vergünstigungen tatsächlich erfolgt?<\/p><p>- Und wie rechtfertigt der Bundesrat zusätzliche Rückzahlungsmodelle, solange der Vollzug der bestehenden Weitergabepflicht nicht gewährleistet ist?<\/p>",
+      "tags": "Santé",
+      "tags_de": "Gesundheit",
+      "tags_it": "Salute"
+    },
+    {
       "shortId": "26.4748",
       "title": "Titre suit",
       "title_de": "Titel folgt",
@@ -57,11 +132,14 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264748",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264748",
       "mention": "Titre uniquement",
-      "text_it": "<p>Il Consiglio federale è incaricato di esaminare, nell’ambito delle misure volte a garantire la solidità finanziaria dell’AVS dopo il rifiuto popolare dell’aumento dell’IVA per finanziare la 13a mensilità, anche le seguenti possibilità:<\/p><ol style=\"list-style-type:decimal;\"><li>Aumentare il periodo minimo di contribuzione necessario per avere diritto a una rendita AVS, portandolo dall’attuale uno a tre (o eventualmente cinque) anni;<\/li><li>Valutare l’opportunità e la fattibilità, per lo meno in prospettiva futura, di vincolare il versamento della 13a AVS alla residenza in Svizzera.&nbsp;<\/li><\/ol>"
+      "text_it": "<p>Il Consiglio federale è incaricato di esaminare, nell’ambito delle misure volte a garantire la solidità finanziaria dell’AVS dopo il rifiuto popolare dell’aumento dell’IVA per finanziare la 13a mensilità, anche le seguenti possibilità:<\/p><ol style=\"list-style-type:decimal;\"><li>Aumentare il periodo minimo di contribuzione necessario per avere diritto a una rendita AVS, portandolo dall’attuale uno a tre (o eventualmente cinque) anni;<\/li><li>Valutare l’opportunità e la fattibilità, per lo meno in prospettiva futura, di vincolare il versamento della 13a AVS alla residenza in Svizzera.&nbsp;<\/li><\/ol>",
+      "tags": "Protection sociale",
+      "tags_de": "Sozialer Schutz",
+      "tags_it": "Protezione sociale"
     },
     {
       "shortId": "26.8104",
-      "title": "Titre suit",
+      "title": "Politique de la nation la plus favorisée. Beaucoup de bruit pour rien ?",
       "title_de": "Most-Favored-Nation-Politik: Viel Getöse um nichts?",
       "author": "Gysi Barbara",
       "party": "PS",
@@ -72,11 +150,15 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268104",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268104",
       "mention": "Élu",
-      "text_de": "<p>Gemäss &nbsp;Vokinger/Hediger (Jusletter 26.10.2026) erfasst das US-Preismodell GLOBE deutlich weniger Medikamente als geplant. Bei GENEROUS sind die Konditionen, betroffene Arzneimittel und die Teilnahme der Bundesstaaten noch offen. Die Auswirkungen auf die Schweizer Medikamentenpreise dürften geringer ausfallen als befürchtet.&nbsp;<br>Wie beurteilt der Bundesrat die Dringlichkeit für Preiserhöhungen bei Medikamenten solange keine belastbaren Erkenntnisse zu den Auswirkungen der US-Preispolitik vorliegen?<\/p>"
+      "text": "<p>Selon Vokinger/Hediger (Jusletter du 26&nbsp;octobre 2026), le modèle américain de tarification GLOBE concerne beaucoup moins de médicaments que prévu. Pour ce qui est du modèle GENEROUS, les conditions, les médicaments concernés et la participation des États fédéraux restent encore à définir. Les répercussions sur les prix des médicaments en Suisse devraient être moins importantes que ce que l’on craignait.&nbsp;<br>Dans quelle mesure est-il urgent, selon le Conseil fédéral, d’augmenter les prix des médicaments, alors qu’aucune donnée fiable n’est disponible concernant les répercussions de la politique tarifaire américaine&nbsp;?<\/p>",
+      "text_de": "<p>Gemäss &nbsp;Vokinger/Hediger (Jusletter 26.10.2026) erfasst das US-Preismodell GLOBE deutlich weniger Medikamente als geplant. Bei GENEROUS sind die Konditionen, betroffene Arzneimittel und die Teilnahme der Bundesstaaten noch offen. Die Auswirkungen auf die Schweizer Medikamentenpreise dürften geringer ausfallen als befürchtet.&nbsp;<br>Wie beurteilt der Bundesrat die Dringlichkeit für Preiserhöhungen bei Medikamenten solange keine belastbaren Erkenntnisse zu den Auswirkungen der US-Preispolitik vorliegen?<\/p>",
+      "tags": "Économie|Santé",
+      "tags_de": "Wirtschaft|Gesundheit",
+      "tags_it": "Economia|Salute"
     },
     {
       "shortId": "26.8105",
-      "title": "Titre suit",
+      "title": "Perception de prestations de l’AC après des mesures de réadaptation de l’AI ",
       "title_de": "ALV-Bezug nach IV-Eingliederungsmassnahmen ",
       "author": "Gysi Barbara",
       "party": "PS",
@@ -87,11 +169,15 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268105",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268105",
       "mention": "Élu",
-      "text_de": "<p>Bei wie vielen Bezügerinnen und Bezügern von Taggeldern der Arbeitslosenversicherung (ALV) basiert die Berechnung des versicherten Verdienstes auf einem zuvor im Rahmen einer Eingliederungsmassnahme der Invalidenversicherung bezogenen Taggeldes?&nbsp;<\/p>"
+      "text": "<p>Pour combien de bénéficiaires d’indemnités journalières de l’assurance-chômage (AC) le calcul du gain assuré repose-t-il sur une indemnité journalière perçue auparavant dans le cadre d’une mesure de réadaptation de l’assurance-invalidité (AI)&nbsp;?&nbsp;<\/p>",
+      "text_de": "<p>Bei wie vielen Bezügerinnen und Bezügern von Taggeldern der Arbeitslosenversicherung (ALV) basiert die Berechnung des versicherten Verdienstes auf einem zuvor im Rahmen einer Eingliederungsmassnahme der Invalidenversicherung bezogenen Taggeldes?&nbsp;<\/p>",
+      "tags": "Emploi et travail|Protection sociale",
+      "tags_de": "Beschäftigung und Arbeit|Sozialer Schutz",
+      "tags_it": "Occupazione e lavoro|Protezione sociale"
     },
     {
       "shortId": "26.8124",
-      "title": "Titre suit",
+      "title": "Changer de caisse-maladie en cas d’arriérés",
       "title_de": "Krankenkassenwechsel bei Ausständen",
       "author": "Schläfli Nina",
       "party": "PS",
@@ -102,11 +188,15 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268124",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268124",
       "mention": "Élu",
-      "text_de": "<p>Nach Art. 64a Abs. 6 KVG können säumige Versicherte die Krankenkasse erst wechseln, wenn alle Ausstände vollständig bezahlt sind.&nbsp;<br>Ist der Bundesrat bereit, zu prüfen, ob ein Wechsel in eine günstigere Grundversicherung ermöglicht werden kann, wenn die versicherte Person mit der bisherigen Krankenversicherung eine schriftliche Abzahlungsvereinbarung über alle Ausstände abschliesst und einhält?<\/p>"
+      "text": "<p>Conformément à l’art.&nbsp;64a, al.&nbsp;6, de la loi fédérale sur l’assurance-maladie, un assuré en retard de paiement ne peut pas changer de caisse-maladie tant que ses arriérés ne sont pas payés intégralement.&nbsp;<br>Le Conseil fédéral est-il disposé à examiner la possibilité d’autoriser l’assuré à passer à une assurance de base moins coûteuse s’il a conclu avec son assureur une convention de paiement écrite de tous ses arriérés et qu’il la respecte&nbsp;?<\/p>",
+      "text_de": "<p>Nach Art. 64a Abs. 6 KVG können säumige Versicherte die Krankenkasse erst wechseln, wenn alle Ausstände vollständig bezahlt sind.&nbsp;<br>Ist der Bundesrat bereit, zu prüfen, ob ein Wechsel in eine günstigere Grundversicherung ermöglicht werden kann, wenn die versicherte Person mit der bisherigen Krankenversicherung eine schriftliche Abzahlungsvereinbarung über alle Ausstände abschliesst und einhält?<\/p>",
+      "tags": "Santé",
+      "tags_de": "Gesundheit",
+      "tags_it": "Salute"
     },
     {
       "shortId": "26.8128",
-      "title": "Titre suit",
+      "title": "Indemnités journalières de l’AI et prestations complémentaires",
       "title_de": "IV-Taggelder und Ergänzungsleistungen im Zusammenspiel",
       "author": "Lohr Christian",
       "party": "Le Centre",
@@ -117,11 +207,15 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268128",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268128",
       "mention": "Élu",
-      "text_de": "<p>Gemäss der Statistik der Invalidenversicherung (IV) gab es im Jahr 2025 insgesamt 37'344 Bezügerinnen und Bezüger von IV-Taggeldern.&nbsp;<br>Wie viele dieser Personen bezogen im selben Jahr gleichzeitig Ergänzungsleistungen?<\/p><p>&nbsp;<\/p>"
+      "text": "<p>Selon la statistique de l’assurance-invalidité (AI), 37&nbsp;344&nbsp;personnes ont bénéficié d’indemnités journalières de l’AI en 2025.&nbsp;<br>Combien d’entre elles ont touché simultanément des prestations complémentaires cette même année&nbsp;?<\/p><p>&nbsp;<\/p>",
+      "text_de": "<p>Gemäss der Statistik der Invalidenversicherung (IV) gab es im Jahr 2025 insgesamt 37'344 Bezügerinnen und Bezüger von IV-Taggeldern.&nbsp;<br>Wie viele dieser Personen bezogen im selben Jahr gleichzeitig Ergänzungsleistungen?<\/p><p>&nbsp;<\/p>",
+      "tags": "Protection sociale",
+      "tags_de": "Sozialer Schutz",
+      "tags_it": "Protezione sociale"
     },
     {
       "shortId": "26.8129",
-      "title": "Titre suit",
+      "title": "Conseil national pour les questions de pauvreté",
       "title_de": "Nationaler Rat für Armutsfragen",
       "author": "Schläpfer Therese",
       "party": "UDC",
@@ -132,7 +226,11 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268129",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268129",
       "mention": "Élu",
-      "text_de": "<p>- Wie hoch ist das jährliche Budget und der Anteil des Bundes?<br>- Welche Stiftungen und Organisationen leisten Beiträge?<br>- Werden die Mitglieder entlöhnt, eingeteilt nach Gehaltsklasse?&nbsp;<br>- Wird es öffentliche Rechenschaftsberichte über das Wirken geben?<br>- Was qualifiziert jemanden für eine Aufnahme in den Rat?<br>- Hat der Rat Mitglieder, welche aus eigener Kraft den Weg aus der Armut geschafft haben und Ratschläge dazu erteilen können?<br>- Hat der Rat ehemalige 'Sans Papier' Mitglieder?<\/p><p>&nbsp;<\/p>"
+      "text": "<p>- À combien s’élèvent le budget annuel et la contribution de la Confédération&nbsp;?<br>- Quelles sont les fondations et les organisations contributrices&nbsp;?<br>- Les membres du conseil sont-ils rémunérés selon des classes de salaire&nbsp;?&nbsp;<br>- Le conseil publiera-t-il des rapports d’activité&nbsp;?<br>- Quelles sont les qualifications requises pour l’intégrer&nbsp;?<br>- Le conseil compte-t-il des membres qui sont sortis de la pauvreté par leurs propres moyens et qui sont en mesure de prodiguer des conseils sur le sujet&nbsp;?<br>- Compte-t-il parmi ses membres d’anciens sans-papiers&nbsp;?<\/p><p>&nbsp;<\/p>",
+      "text_de": "<p>- Wie hoch ist das jährliche Budget und der Anteil des Bundes?<br>- Welche Stiftungen und Organisationen leisten Beiträge?<br>- Werden die Mitglieder entlöhnt, eingeteilt nach Gehaltsklasse?&nbsp;<br>- Wird es öffentliche Rechenschaftsberichte über das Wirken geben?<br>- Was qualifiziert jemanden für eine Aufnahme in den Rat?<br>- Hat der Rat Mitglieder, welche aus eigener Kraft den Weg aus der Armut geschafft haben und Ratschläge dazu erteilen können?<br>- Hat der Rat ehemalige 'Sans Papier' Mitglieder?<\/p><p>&nbsp;<\/p>",
+      "tags": "Questions sociales|Politique migratoire",
+      "tags_de": "Soziale Fragen|Migration",
+      "tags_it": "Questioni sociali|Migrazione"
     },
     {
       "shortId": "26.8152",
@@ -147,7 +245,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268152",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268152",
       "mention": "Titre uniquement",
-      "text": "<p>Les demandes d'exceptions off label ne cessent d’augmenter (80&nbsp;000 par an).&nbsp;<br>- Le Conseil fédéral confirme-t-il que les assureurs-maladie ne sont pas autorisés à rembourser, à la charge de l’AOS, n’importe quel prix exigé par la pharma&nbsp;?&nbsp;<br>- Comment incite-t-il les entreprises à déposer rapidement des demandes d’autorisation de mise sur le marché et d’admission dans la liste des spécialités à des prix économiques, afin que la prise en charge dans des cas particuliers soit limitée aux cas exceptionnels?<\/p>"
+      "text": "<p>Les demandes d'exceptions off label ne cessent d’augmenter (80&nbsp;000 par an).&nbsp;<br>- Le Conseil fédéral confirme-t-il que les assureurs-maladie ne sont pas autorisés à rembourser, à la charge de l’AOS, n’importe quel prix exigé par la pharma&nbsp;?&nbsp;<br>- Comment incite-t-il les entreprises à déposer rapidement des demandes d’autorisation de mise sur le marché et d’admission dans la liste des spécialités à des prix économiques, afin que la prise en charge dans des cas particuliers soit limitée aux cas exceptionnels?<\/p>",
+      "tags": "Santé",
+      "tags_de": "Gesundheit",
+      "tags_it": "Salute"
     },
     {
       "shortId": "26.8175",
@@ -162,7 +263,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268175",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268175",
       "mention": "Élu",
-      "text": "<p>L'art. 37 al.1bis LAMal permet d'exempter certains fournisseurs de prestations de l’exigence d’avoir travaillé 3 ans dans un établissement suisse de formation postgrade si l’offre de soins est insuffisante sur leur territoire. Cette exception n'est valable que pour 4 domaines, dont celui de médecin praticien comme seul titre postgrade.<br>Cette définition empêche-t-elle un médecin praticien qui détient un second titre postgrade QU'IL N'EXERCE PAS de s'installer dans une région en pénurie avérée ?<\/p>"
+      "text": "<p>L'art. 37 al.1bis LAMal permet d'exempter certains fournisseurs de prestations de l’exigence d’avoir travaillé 3 ans dans un établissement suisse de formation postgrade si l’offre de soins est insuffisante sur leur territoire. Cette exception n'est valable que pour 4 domaines, dont celui de médecin praticien comme seul titre postgrade.<br>Cette définition empêche-t-elle un médecin praticien qui détient un second titre postgrade QU'IL N'EXERCE PAS de s'installer dans une région en pénurie avérée ?<\/p>",
+      "tags": "Emploi et travail|Santé",
+      "tags_de": "Beschäftigung und Arbeit|Gesundheit",
+      "tags_it": "Occupazione e lavoro|Salute"
     },
     {
       "shortId": "26.1065",
