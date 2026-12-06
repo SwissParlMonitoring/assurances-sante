@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-12-06T02:03:22",
-    "total_count": 6988,
+    "updated": "2026-12-06T19:46:19",
+    "total_count": 6989,
     "source": "Swiss Parliament API",
     "legislature": [50, 51, 52],
-    "new_ids": ["26.4759", "26.4761", "26.4765", "26.8187", "26.8189", "26.4748", "26.8104", "26.8105", "26.8124", "26.8128", "26.8129", "26.8145", "26.8152", "26.8175"]
+    "new_ids": ["26.091", "26.4759", "26.4761", "26.4765", "26.8187", "26.8189", "26.4748", "26.8104", "26.8105", "26.8124", "26.8128", "26.8129", "26.8145", "26.8152", "26.8175"]
   },
   "session_summary": {
     "session_id": "2026-automne",
@@ -88,6 +88,20 @@
       "tags": "Politique d'Etat|Emploi et travail",
       "tags_de": "Staatspolitik|Beschäftigung und Arbeit",
       "tags_it": "Politica nazionale|Occupazione e lavoro"
+    },
+    {
+      "shortId": "26.091",
+      "title": "Loi fédérale sur l’assurance-maladie (Adaptation de la franchise). Modification",
+      "title_de": "Bundesgesetz über die Krankenversicherung (Anpassung der Franchise). Änderung",
+      "title_it": "Legge federale sull’assicurazione malattie (Adeguamento della franchigia). Modifica",
+      "party": "Commissions",
+      "type": "BRG",
+      "status": "Eingereicht / Déposé",
+      "department": "EDI",
+      "date": "2026-12-04",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20260091",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20260091",
+      "mention": "Titre uniquement"
     },
     {
       "shortId": "26.4759",
