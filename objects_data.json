@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-12-08T07:01:41",
-    "total_count": 6999,
+    "updated": "2026-12-08T22:54:41",
+    "total_count": 7001,
     "source": "Swiss Parliament API",
     "legislature": [50, 51, 52],
-    "new_ids": ["26.4767", "26.8193", "26.8194", "26.8203", "26.091"]
+    "new_ids": ["26.8213", "26.8238", "26.4767", "26.8193", "26.8194", "26.8203", "26.091"]
   },
   "session_summary": {
     "session_id": "2026-automne",
@@ -300,6 +300,36 @@
       "tags_it": "Politica nazionale|Occupazione e lavoro"
     },
     {
+      "shortId": "26.8213",
+      "title": "Pourquoi ne pas lier la retraite au nombre d'enfants ?",
+      "title_de": "Titel folgt",
+      "author": "Roduit Benjamin",
+      "party": "Le Centre",
+      "type": "Fra.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-08",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268213",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268213",
+      "mention": "Élu",
+      "text": "<p>Selon certains calculs, un enfant coûte jusqu’à un million de francs jusqu’à l’âge de 20 ans (coûts effectifs augmentés de la perte de salaire liée à la garde). Un couple sans enfant peut s’offrir un niveau de vie bien plus élevé pendant cette période.<br>Dès lors, dans le cadre de la prochaine réforme de l'AVS, le Conseil fédéral est-il prêt à analyser un modèle de prise en compte du nombre d'enfants dans le calcul de la rente ?&nbsp;<\/p>"
+    },
+    {
+      "shortId": "26.8238",
+      "title": "Titre suit",
+      "title_de": "Finanzierung der 13. AHV Rente via Tourismusabgabe für ausländische Gäste?",
+      "author": "Fehr Düsel Nina",
+      "party": "UDC",
+      "type": "Fra.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-08",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268238",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268238",
+      "mention": "Élu",
+      "text_de": "<p>Das Loch in der AHV-Kasse ist nach wie vor da. Richtigerweise wurde die Mehrwertsteuererhöhung durch die Bevölkerung abgelehnt. Nun sind Ideen gefragt. Nebst Einsparungen bei der Entwicklungshilfe, Auslandhilfe und Verwaltung braucht es zusätzliche Vorschläge. Die Einführung einer nationalen Tourismusabgabe von bspw. 5 CHF pro Übernachtung ausländischer Gäste mit vollständiger Zweckbindung an die AHV wäre prüfenswert. Dies machen auch andere Länder.<br><br>Was hält der Bundesrat von diesem Vorschlag?<\/p>"
+    },
+    {
       "shortId": "26.4767",
       "title": "Titre suit",
       "title_de": "Wohneigentümer:innen 55+ in Existenzängsten: Was unternimmt der Bundesrat? ",
@@ -313,7 +343,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264767",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264767",
       "mention": "Élu",
-      "text_de": "<p>Gemäss SNB und Hochschule Luzern haben 1.2 Mio. Haushalte eine Hypothek in der Schweiz. Die Generation 55+ stellt dabei die grösste Gruppe und gerät aufgrund des Amortisations- und Tragbarkeitsdruck ihrer Hypotheken bei Finanzinstituten seit der Einführung der FINMA-Bestimmungen (Aufsichtsmitteilung 02/2025) unter erheblichen Druck. &nbsp;<\/p><p>&nbsp;<\/p><p>Gemäss Studie des Hypothekarvermittlers „MoneyPark“ können rund 85% der Eigentümer:innen die neue Tragbarkeitsvoraussetzungen nicht allein aus Renteneinkommen sicherstellen. Auch bei der Amortisation durch Vermögen verbleiben immer noch erschreckend hohe 52% ohne vollständige Erfüllung der FINMA-Vorgaben. Damit sind rund 650‘000 Eigenheim-Besitzer:innen von existenzieller Not durch einen Immobilienverkauf im Alter betroffen. Eine Aufstockung für den altersbedingten Unterhalt der Liegenschaft ist kaum möglich, der Zugang zum freien Hypothekenmarkt ist verwehrt, weshalb sie auf Gedeih und Verderb ihrem bisherigen Finanzinstitut ausgeliefert sind –&nbsp;mit entsprechend negativen Kostenfolgen, da sie vom freien Wettbewerb ausgeschlossen sind. Dabei wäre besonders diese Altersgruppe auf einen Ausgleich zur seit Jahren sinkenden Ersatzquote angewiesen.&nbsp;<\/p><p><br>Gemäss BWO-Erhebung lag der Durchschnittshypothekarzins in den letzten 10 Jahren bei 1.43% und in den letzten 20 Jahren bei rund 2.19%. Statistisch verbleibt ein Eigenheim 20-30 Jahre beim gleichen Besitzer und wird dann weitergegeben, womit eine Beobachtungszeit von 20 Jahren zur Beurteilung des aktuellen Risiko-Profils genügend wäre. Der von der FINMA vorgeschriebene „kalkulatorische Zinssatz von 5%“ wurde von der Schweizerischen Bankiervereinigung als Stresstest-Grösse mit Referenzierung auf die „gesamte Lebensdauer der Immobilie“ festgesetzt und von der FINMA unverändert übernommen. Es ist offensichtlich, dass sich hier die Bankenlobby einen Markt verzehrenden Vorteil verschafft hat, denn weder die tatsächliche Haltedauer noch die Tatsache, dass Renteneinkommen viel sicherer als Erwerbseinkommen sind, wurden berücksichtigt.&nbsp;<\/p><p>&nbsp;<\/p><ul><li>Wieso wurde der Stresstest der SBVg telquel übernommen und nicht eine Erhebung der Grundlagen durch den Bund erarbeitet?&nbsp;<\/li><li>Ist der Bundesrat gewillt, darauf hinzuwirken, dass in der Weisung eine differenzierte Berücksichtigung von Renten- und Erwerbseinkommen erfolgt (z.B. 3%, resp. 2%)?&nbsp;<\/li><li>Wie beurteilt der Bundesrat die durch die FINMA verursachte Marktverzerrung?<\/li><\/ul>"
+      "text_de": "<p>Gemäss SNB und Hochschule Luzern haben 1.2 Mio. Haushalte eine Hypothek in der Schweiz. Die Generation 55+ stellt dabei die grösste Gruppe und gerät aufgrund des Amortisations- und Tragbarkeitsdruck ihrer Hypotheken bei Finanzinstituten seit der Einführung der FINMA-Bestimmungen (Aufsichtsmitteilung 02/2025) unter erheblichen Druck. &nbsp;<\/p><p>&nbsp;<\/p><p>Gemäss Studie des Hypothekarvermittlers „MoneyPark“ können rund 85% der Eigentümer:innen die neue Tragbarkeitsvoraussetzungen nicht allein aus Renteneinkommen sicherstellen. Auch bei der Amortisation durch Vermögen verbleiben immer noch erschreckend hohe 52% ohne vollständige Erfüllung der FINMA-Vorgaben. Damit sind rund 650‘000 Eigenheim-Besitzer:innen von existenzieller Not durch einen Immobilienverkauf im Alter betroffen. Eine Aufstockung für den altersbedingten Unterhalt der Liegenschaft ist kaum möglich, der Zugang zum freien Hypothekenmarkt ist verwehrt, weshalb sie auf Gedeih und Verderb ihrem bisherigen Finanzinstitut ausgeliefert sind –&nbsp;mit entsprechend negativen Kostenfolgen, da sie vom freien Wettbewerb ausgeschlossen sind. Dabei wäre besonders diese Altersgruppe auf einen Ausgleich zur seit Jahren sinkenden Ersatzquote angewiesen.&nbsp;<\/p><p><br>Gemäss BWO-Erhebung lag der Durchschnittshypothekarzins in den letzten 10 Jahren bei 1.43% und in den letzten 20 Jahren bei rund 2.19%. Statistisch verbleibt ein Eigenheim 20-30 Jahre beim gleichen Besitzer und wird dann weitergegeben, womit eine Beobachtungszeit von 20 Jahren zur Beurteilung des aktuellen Risiko-Profils genügend wäre. Der von der FINMA vorgeschriebene „kalkulatorische Zinssatz von 5%“ wurde von der Schweizerischen Bankiervereinigung als Stresstest-Grösse mit Referenzierung auf die „gesamte Lebensdauer der Immobilie“ festgesetzt und von der FINMA unverändert übernommen. Es ist offensichtlich, dass sich hier die Bankenlobby einen Markt verzehrenden Vorteil verschafft hat, denn weder die tatsächliche Haltedauer noch die Tatsache, dass Renteneinkommen viel sicherer als Erwerbseinkommen sind, wurden berücksichtigt.&nbsp;<\/p><p>&nbsp;<\/p><ul><li>Wieso wurde der Stresstest der SBVg telquel übernommen und nicht eine Erhebung der Grundlagen durch den Bund erarbeitet?&nbsp;<\/li><li>Ist der Bundesrat gewillt, darauf hinzuwirken, dass in der Weisung eine differenzierte Berücksichtigung von Renten- und Erwerbseinkommen erfolgt (z.B. 3%, resp. 2%)?&nbsp;<\/li><li>Wie beurteilt der Bundesrat die durch die FINMA verursachte Marktverzerrung?<\/li><\/ul>",
+      "tags": "Finances|Questions sociales|Aménagement du territoire et logement",
+      "tags_de": "Finanzwesen|Soziale Fragen|Raumplanung und Wohnungswesen",
+      "tags_it": "Finanze|Questioni sociali|Pianificazione territoriale e alloggi"
     },
     {
       "shortId": "26.8193",
@@ -328,7 +361,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268193",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268193",
       "mention": "Élu",
-      "text_de": "<p>Ist der Bundesrat bereit, seine Meinung bezüglich der offenen Motionen 25.4298, 25.4277 und 25.4295 zu ändern, und die Tabaksteuern auf allen Tabak- und Nikotinprodukten (insbesondere E-Zigaretten bzw. E-Liquids, Tabakbeutel etc.) zugunsten der AHV zu erhöhen bzw. den Steuern auf Zigaretten anzugleichen?<\/p>"
+      "text_de": "<p>Ist der Bundesrat bereit, seine Meinung bezüglich der offenen Motionen 25.4298, 25.4277 und 25.4295 zu ändern, und die Tabaksteuern auf allen Tabak- und Nikotinprodukten (insbesondere E-Zigaretten bzw. E-Liquids, Tabakbeutel etc.) zugunsten der AHV zu erhöhen bzw. den Steuern auf Zigaretten anzugleichen?<\/p>",
+      "tags": "Fiscalité|Protection sociale|Santé",
+      "tags_de": "Steuer|Sozialer Schutz|Gesundheit",
+      "tags_it": "Imposte|Protezione sociale|Salute"
     },
     {
       "shortId": "26.8194",
@@ -343,7 +379,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268194",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268194",
       "mention": "Élu",
-      "text_de": "<p>Massiver Rückgang von Geburten, im Jahr 2022 von bis zu 13,7% zum Beispiel in der Stadt Zürich.<br>- Was ist laut BAG die Begründung für den massiven Geburtenrückgang?<br>- Welche wissenschaftlichen Untersuchungen wurden dazu angestellt, wo kann man diese Studien nachlesen?<br>- Zahlreiche Studien in Tierversuchen (z.B. bei Ratten), belegen, dass Covid-19 mRNA-Impfsubstanzen eine stark rezessive Wirkung auf die Fertilität dieser Tiere hatte. Sieht das BAG einen Zusammenhang für den Geburtenrückgang Bevölkerung?<\/p>"
+      "text_de": "<p>Massiver Rückgang von Geburten, im Jahr 2022 von bis zu 13,7% zum Beispiel in der Stadt Zürich.<br>- Was ist laut BAG die Begründung für den massiven Geburtenrückgang?<br>- Welche wissenschaftlichen Untersuchungen wurden dazu angestellt, wo kann man diese Studien nachlesen?<br>- Zahlreiche Studien in Tierversuchen (z.B. bei Ratten), belegen, dass Covid-19 mRNA-Impfsubstanzen eine stark rezessive Wirkung auf die Fertilität dieser Tiere hatte. Sieht das BAG einen Zusammenhang für den Geburtenrückgang Bevölkerung?<\/p>",
+      "tags": "Santé",
+      "tags_de": "Gesundheit",
+      "tags_it": "Salute"
     },
     {
       "shortId": "26.8203",
@@ -358,7 +397,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268203",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268203",
       "mention": "Élu",
-      "text_de": "<p>Gemäss dem Arzneimittel-Bericht 2026 der Krankenversicherung Helsana sind die Abnehmspritzen der grösste Kostentreiber bei den Medikamenten und jeder Zweite bricht die Behandlung ab.<br>1. Ist der Bundesrat bereit, die Abnehmspritzen wieder aus der Grundversicherung zu entfernen?<br>2. Falls nein, könnten zumindest höhere Anforderungen an den Body-Mass-Index gestellt werden?<br>3. Kann der Bundesrat versichern, dass die wohl bald zugelassenen GLP-1 Tabletten nicht in die Grundversicherung aufgenommen werden?<\/p>"
+      "text_de": "<p>Gemäss dem Arzneimittel-Bericht 2026 der Krankenversicherung Helsana sind die Abnehmspritzen der grösste Kostentreiber bei den Medikamenten und jeder Zweite bricht die Behandlung ab.<br>1. Ist der Bundesrat bereit, die Abnehmspritzen wieder aus der Grundversicherung zu entfernen?<br>2. Falls nein, könnten zumindest höhere Anforderungen an den Body-Mass-Index gestellt werden?<br>3. Kann der Bundesrat versichern, dass die wohl bald zugelassenen GLP-1 Tabletten nicht in die Grundversicherung aufgenommen werden?<\/p>",
+      "tags": "Santé",
+      "tags_de": "Gesundheit",
+      "tags_it": "Salute"
     },
     {
       "shortId": "26.091",
@@ -372,7 +414,10 @@
       "date": "2026-12-04",
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20260091",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20260091",
-      "mention": "Titre uniquement"
+      "mention": "Titre uniquement",
+      "tags": "Santé",
+      "tags_de": "Gesundheit",
+      "tags_it": "Salute"
     },
     {
       "shortId": "26.4759",
@@ -6658,10 +6703,12 @@
       "author": "Zopfi Mathias",
       "party": "VERT-E-S",
       "type": "Ip.",
-      "status": "In Ständerat geplant / Planifié au Conseil des Etats",
+      "status": "Erledigt / Liquidé",
       "council": "SR",
       "department": "UVEK",
       "date": "2026-06-18",
+      "date_maj": "2026-12-08",
+      "statut_change_date": "2026-12-08",
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20263725",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20263725",
       "mention": "Titre uniquement",
