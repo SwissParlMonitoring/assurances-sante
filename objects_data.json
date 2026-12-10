@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-09T05:16:50",
-    "total_count": 7001,
+    "updated": "2026-12-10T02:03:00",
+    "total_count": 7002,
     "source": "Swiss Parliament API",
     "legislature": [50, 51, 52],
     "new_ids": ["26.8213", "26.8238", "26.4767", "26.8193", "26.8194", "26.8203"]
@@ -335,11 +335,14 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268213",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268213",
       "mention": "Élu",
-      "text": "<p>Selon certains calculs, un enfant coûte jusqu’à un million de francs jusqu’à l’âge de 20 ans (coûts effectifs augmentés de la perte de salaire liée à la garde). Un couple sans enfant peut s’offrir un niveau de vie bien plus élevé pendant cette période.<br>Dès lors, dans le cadre de la prochaine réforme de l'AVS, le Conseil fédéral est-il prêt à analyser un modèle de prise en compte du nombre d'enfants dans le calcul de la rente ?&nbsp;<\/p>"
+      "text": "<p>Selon certains calculs, un enfant coûte jusqu’à un million de francs jusqu’à l’âge de 20 ans (coûts effectifs augmentés de la perte de salaire liée à la garde). Un couple sans enfant peut s’offrir un niveau de vie bien plus élevé pendant cette période.<br>Dès lors, dans le cadre de la prochaine réforme de l'AVS, le Conseil fédéral est-il prêt à analyser un modèle de prise en compte du nombre d'enfants dans le calcul de la rente ?&nbsp;<\/p>",
+      "tags": "Questions sociales|Protection sociale",
+      "tags_de": "Soziale Fragen|Sozialer Schutz",
+      "tags_it": "Questioni sociali|Protezione sociale"
     },
     {
       "shortId": "26.8238",
-      "title": "Titre suit",
+      "title": "Financer la 13e rente AVS grâce à une taxe touristique pour les visiteurs étrangers ?",
       "title_de": "Finanzierung der 13. AHV Rente via Tourismusabgabe für ausländische Gäste?",
       "author": "Fehr Düsel Nina",
       "party": "UDC",
@@ -350,7 +353,11 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268238",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268238",
       "mention": "Élu",
-      "text_de": "<p>Das Loch in der AHV-Kasse ist nach wie vor da. Richtigerweise wurde die Mehrwertsteuererhöhung durch die Bevölkerung abgelehnt. Nun sind Ideen gefragt. Nebst Einsparungen bei der Entwicklungshilfe, Auslandhilfe und Verwaltung braucht es zusätzliche Vorschläge. Die Einführung einer nationalen Tourismusabgabe von bspw. 5 CHF pro Übernachtung ausländischer Gäste mit vollständiger Zweckbindung an die AHV wäre prüfenswert. Dies machen auch andere Länder.<br><br>Was hält der Bundesrat von diesem Vorschlag?<\/p>"
+      "text": "<p>Les caisses de l’AVS restent déficitaires. La population ayant, à juste titre, refusé le relèvement de la TVA, il faut maintenant trouver d’autres solutions. Outre les économies à réaliser dans l’aide au développement, l’aide à l’étranger et l’administration, de nouvelles pistes s’imposent. On pourrait ainsi étudier l’instauration d’une taxe nationale sur le tourisme, par exemple de 5&nbsp;francs par nuitée à la charge des visiteurs étrangers, dont le produit serait intégralement affecté à l’AVS. D’autres pays appliquent déjà une telle mesure.<br><br>Que pense le Conseil fédéral de cette proposition&nbsp;?<\/p>",
+      "text_de": "<p>Das Loch in der AHV-Kasse ist nach wie vor da. Richtigerweise wurde die Mehrwertsteuererhöhung durch die Bevölkerung abgelehnt. Nun sind Ideen gefragt. Nebst Einsparungen bei der Entwicklungshilfe, Auslandhilfe und Verwaltung braucht es zusätzliche Vorschläge. Die Einführung einer nationalen Tourismusabgabe von bspw. 5 CHF pro Übernachtung ausländischer Gäste mit vollständiger Zweckbindung an die AHV wäre prüfenswert. Dies machen auch andere Länder.<br><br>Was hält der Bundesrat von diesem Vorschlag?<\/p>",
+      "tags": "Économie|Fiscalité|Protection sociale",
+      "tags_de": "Wirtschaft|Steuer|Sozialer Schutz",
+      "tags_it": "Economia|Imposte|Protezione sociale"
     },
     {
       "shortId": "26.4767",
@@ -373,7 +380,7 @@
     },
     {
       "shortId": "26.8193",
-      "title": "Titre suit",
+      "title": "Financement de l’AVS. Augmenter les impôts sur le tabac",
       "title_de": "Finanzierung der AHV über angepasste Tabaksteuern",
       "author": "Durrer-Knobel Regina",
       "party": "Le Centre",
@@ -384,6 +391,7 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268193",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268193",
       "mention": "Élu",
+      "text": "<p>Le Conseil fédéral est-il disposé à changer d’avis concernant les motions 25.4298, 25.4277 et&nbsp;25.4295 et à augmenter les impôts sur l’ensemble des produits du tabac et de la nicotine (notamment les cigarettes électroniques, les recharges de liquide et les sachets de tabac) au profit de l’AVS, ou du moins à les aligner sur les impôts sur les cigarettes&nbsp;?<\/p>",
       "text_de": "<p>Ist der Bundesrat bereit, seine Meinung bezüglich der offenen Motionen 25.4298, 25.4277 und 25.4295 zu ändern, und die Tabaksteuern auf allen Tabak- und Nikotinprodukten (insbesondere E-Zigaretten bzw. E-Liquids, Tabakbeutel etc.) zugunsten der AHV zu erhöhen bzw. den Steuern auf Zigaretten anzugleichen?<\/p>",
       "tags": "Fiscalité|Protection sociale|Santé",
       "tags_de": "Steuer|Sozialer Schutz|Gesundheit",
@@ -391,7 +399,7 @@
     },
     {
       "shortId": "26.8194",
-      "title": "Titre suit",
+      "title": "Baisse historique de la natalité",
       "title_de": "Stärkste Geburtenrückgang seit über 100 Jahren",
       "author": "Thalmann-Bieri Vroni",
       "party": "UDC",
@@ -402,6 +410,7 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268194",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268194",
       "mention": "Élu",
+      "text": "<p>La natalité enregistre sa plus forte baisse depuis plus d’un siècle&nbsp;: -13,7&nbsp;% dans la ville de Zurich en 2022, par exemple.<br>- Comment l’OFSP explique-t-il ce phénomène&nbsp;?<br>- À quelles études scientifiques a-t-il donné lieu, et où peut-on les consulter&nbsp;?<br>- De nombreuses études menées sur des animaux (notamment des rats) attestent que les vaccins anti-COVID-19 à ARN messager ont fortement affecté leur fertilité. L’OFSP y voit-il un lien avec la baisse de la natalité dans la population&nbsp;?<\/p>",
       "text_de": "<p>Massiver Rückgang von Geburten, im Jahr 2022 von bis zu 13,7% zum Beispiel in der Stadt Zürich.<br>- Was ist laut BAG die Begründung für den massiven Geburtenrückgang?<br>- Welche wissenschaftlichen Untersuchungen wurden dazu angestellt, wo kann man diese Studien nachlesen?<br>- Zahlreiche Studien in Tierversuchen (z.B. bei Ratten), belegen, dass Covid-19 mRNA-Impfsubstanzen eine stark rezessive Wirkung auf die Fertilität dieser Tiere hatte. Sieht das BAG einen Zusammenhang für den Geburtenrückgang Bevölkerung?<\/p>",
       "tags": "Santé",
       "tags_de": "Gesundheit",
@@ -409,7 +418,7 @@
     },
     {
       "shortId": "26.8203",
-      "title": "Titre suit",
+      "title": "Injections amaigrissantes. Une escroquerie coûteuse ?",
       "title_de": "Abnehmspritzen: Ausser Spesen nichts gewesen?",
       "author": "Rechsteiner Thomas",
       "party": "Le Centre",
@@ -420,6 +429,7 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268203",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268203",
       "mention": "Élu",
+      "text": "<p>Selon le rapport sur les médicaments&nbsp;2026 de l’assureur Helsana, les injections amaigrissantes sont les principales responsables de la hausse des coûts des médicaments, et un patient sur deux abandonne son traitement.<br>1. Le Conseil fédéral est-il disposé à retirer les injections amaigrissantes de l’assurance de base&nbsp;?<br>2. Dans la négative&nbsp;: peut-il au moins relever les exigences en matière d’indice de masse corporelle&nbsp;?<br>3. Peut-il nous assurer que les comprimés de GLP-1, qui seront probablement autorisés prochainement, ne seront pas intégrés à l’assurance de base&nbsp;?<\/p>",
       "text_de": "<p>Gemäss dem Arzneimittel-Bericht 2026 der Krankenversicherung Helsana sind die Abnehmspritzen der grösste Kostentreiber bei den Medikamenten und jeder Zweite bricht die Behandlung ab.<br>1. Ist der Bundesrat bereit, die Abnehmspritzen wieder aus der Grundversicherung zu entfernen?<br>2. Falls nein, könnten zumindest höhere Anforderungen an den Body-Mass-Index gestellt werden?<br>3. Kann der Bundesrat versichern, dass die wohl bald zugelassenen GLP-1 Tabletten nicht in die Grundversicherung aufgenommen werden?<\/p>",
       "tags": "Santé",
       "tags_de": "Gesundheit",
@@ -441,6 +451,26 @@
       "tags": "Santé",
       "tags_de": "Gesundheit",
       "tags_it": "Salute"
+    },
+    {
+      "shortId": "26.8188",
+      "title": "Absence d’instrument pour la mise en œuvre de l’ordonnance sur les produits du tabac dans les médias suisses",
+      "title_de": "Fehlendes Instrument für die Umsetzung der Tabakprodukteverodnung bei Schweizer Medien",
+      "title_it": "Titolo segue",
+      "author": "Rechsteiner Thomas",
+      "party": "Le Centre",
+      "type": "Fra.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-03",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268188",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268188",
+      "mention": "Élu",
+      "text": "<p>- Le Conseil fédéral est-il conscient que les exigences prévues concernant le contrôle de l’âge pour les publicités en ligne et l’absence d’un système de vérification électronique de l’âge pratique et facilement accessible pourraient empêcher les médias suisses de diffuser sur Internet les publicités pour les produits du tabac pourtant encore autorisées&nbsp;?&nbsp;<br>- Comment compte-t-il remédier à cette interdiction de fait&nbsp;? Est-il prêt à autoriser des systèmes conformes au niveau de confiance&nbsp;2 de la norme ISO/IEC&nbsp;29115 comme l’a recommandé la CSSS-N le 3&nbsp;juillet&nbsp;2026&nbsp;?<\/p>",
+      "text_de": "<p>- Ist sich der BR bewusst, dass die geplanten Anforderungen an die Alterskontrolle bei Online-Werbung für Schweizer Medien mangels breit verfügbarer und praxistauglicher elektronischer Altersverifikation faktisch dazu führen könnten, dass weiterhin zulässige Tabakwerbung online nicht mehr geschaltet werden kann?&nbsp;<br>- Wie verhindert er dieses faktische Werbeverbot, und ist er bereit, gemäss Empfehlung der SGK-N vom 3. Juli 2026 Systeme nach ISO/IEC 29115 Sicherheitsstufe 2 zuzulassen?<\/p>",
+      "tags": "Économie|Questions sociales|Médias et communication|Santé",
+      "tags_de": "Wirtschaft|Soziale Fragen|Medien und Kommunikation|Gesundheit",
+      "tags_it": "Economia|Questioni sociali|Media e comunicazione|Salute"
     },
     {
       "shortId": "26.4759",
@@ -501,7 +531,7 @@
     },
     {
       "shortId": "26.8187",
-      "title": "Titre suit",
+      "title": "Alimentation 2050. Plus qu’un à deux verres de vin par mois ?",
       "title_de": "Speiseplan 2050: Nur noch ein bis zwei Gläser Wein pro Monat?",
       "title_it": "Titolo segue",
       "author": "Rechsteiner Thomas",
@@ -513,6 +543,7 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268187",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268187",
       "mention": "Élu",
+      "text": "<p>Le Conseil fédéral estime que la Suisse devrait complètement changer son alimentation d’ici à&nbsp;2050. Autrement dit, il faudra privilégier les aliments d’origine végétale plutôt qu’animale, renoncer au jus de fruits et ne presque plus boire d’alcool.<br>1. Est-ce le rôle de la Confédération de dicter ce que les citoyens responsables peuvent mettre dans leur assiette et dans leur verre&nbsp;?<br>2. Les auteurs de l’étude et le Conseil fédéral sont-ils disposés à montrer l’exemple et à limiter leur consommation de vin à un ou deux verres par mois, et non par jour ou par semaine&nbsp;!<\/p>",
       "text_de": "<p>Gemäss Vorstellungen des Bundesrates soll die Schweiz den Speiseplan bis 2050 komplett umstellen: Mehr pflanzliche, dafür weniger tierische Lebensmittel, keine Fruchtsäfte und fast keinen Alkohol mehr.<br>1. Ist es Aufgabe des Bundes, den mündigen Bürgerinnen und Bürgern vorzuschreiben, was auf den Teller und ins Glas kommt?<br>2. Sind die Studienverfasser und der Bundesrat bereit, mit dem guten Beispiel voranzugehen und nur noch ein bis zwei Gläser Wein pro Monat (nicht pro Tag oder Woche!) zu trinken?<\/p>",
       "tags": "Santé",
       "tags_de": "Gesundheit",
@@ -810,7 +841,7 @@
     },
     {
       "shortId": "26.4723",
-      "title": "Assurer la transparence du catalogue des prestations de l’AOS, qui ne cesse de s’étoffer",
+      "title": "Assurer la transparence du catalogue des prestations de l'AOS, qui ne cesse de s'étoffer",
       "title_de": "Wachsender OKP-Leistungskatalog transparent machen",
       "title_it": "Più trasparenza nello sviluppo del catalogo delle prestazioni AOMS",
       "author": "CSSS-N",
@@ -832,9 +863,9 @@
     },
     {
       "shortId": "26.4724",
-      "title": "Combler les lacunes en matière de prise en charge des enfants atteints de maladies rares – reconnaître la trisomie 18 comme infirmité congénitale",
-      "title_de": "Versorgungslücken bei Kindern mit seltenen Erkrankungen schliessen – Trisomie 18 als Geburtsgebrechen anerkennen",
-      "title_it": "Colmare le lacune nell’assistenza ai bambini affetti da malattie rare – Riconoscere la trisomia 18 come infermità congenita",
+      "title": "Combler les lacunes en matière de prise en charge des enfants atteints de maladies rares. Reconnaître la trisomie 18 comme infirmité congénitale",
+      "title_de": "Versorgungslücken bei Kindern mit seltenen Erkrankungen schliessen. Trisomie 18 als Geburtsgebrechen anerkennen",
+      "title_it": "Colmare le lacune nell'assistenza ai bambini affetti da malattie rare. Riconoscere la trisomia 18 come infermità congenita",
       "author": "CSSS-N",
       "party": "Commissions",
       "type": "Mo.",
@@ -854,9 +885,9 @@
     },
     {
       "shortId": "26.4725",
-      "title": "Poursuivre le développement des aides financières AI prévues à l’article 74 de la loi sur l’assurance-invalidité (LAI) en fonction des besoins",
+      "title": "Poursuivre le développement des aides financières AI prévues à l'article 74 de la loi sur l'assurance-invalidité (LAI) en fonction des besoins",
       "title_de": "Bedarfsgerechte Weiterentwicklung der IV-Finanzhilfen nach Artikel 74 des Bundesgesetzes über die Invalidenversicherung (IVG)",
-      "title_it": "Proseguire lo sviluppo in funzione dei bisogni degli aiuti finanziari dell’AI di cui all’articolo 74 della legge federale sull’assicurazione per l’invalidità (LAI)",
+      "title_it": "Proseguire lo sviluppo in funzione dei bisogni degli aiuti finanziari dell'AI di cui all'articolo 74 della legge federale sull'assicurazione per l'invalidità (LAI)",
       "author": "CSSS-N",
       "party": "Commissions",
       "type": "Po.",
@@ -878,7 +909,7 @@
       "shortId": "26.4722",
       "title": "Renforcement ciblé de la formation et de la formation continue dans le cadre de l'assurance-chômage",
       "title_de": "Gezielte Stärkung der Aus- und Weiterbildung im Rahmen der Arbeitslosenversicherung",
-      "title_it": "Rafforzamento mirato della formazione e della formazione continua nell’ambito dell’assicurazione contro la disoccupazione ",
+      "title_it": "Rafforzamento mirato della formazione e della formazione continua nell'ambito dell'assicurazione contro la disoccupazione ",
       "author": "CSSS-N",
       "party": "Commissions",
       "type": "Mo.",
