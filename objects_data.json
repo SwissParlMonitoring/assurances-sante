@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-12-10T02:03:00",
-    "total_count": 7002,
+    "updated": "2026-12-10T09:10:25",
+    "total_count": 7005,
     "source": "Swiss Parliament API",
     "legislature": [50, 51, 52],
-    "new_ids": ["26.8213", "26.8238", "26.4767", "26.8193", "26.8194", "26.8203"]
+    "new_ids": ["26.4783", "26.4784", "26.4785", "26.8213", "26.8238", "26.4767", "26.8193", "26.8194", "26.8203"]
   },
   "session_summary": {
     "session_id": "2026-automne",
@@ -323,6 +323,52 @@
       "tags_it": "Politica nazionale|Occupazione e lavoro"
     },
     {
+      "shortId": "26.4783",
+      "title": "Titre suit",
+      "title_de": "Behinderungsbedingte Schulkosten: Besteht eine Zuständigkeitslücke bei der steuerlichen Anerkennung?",
+      "title_it": "Titolo seque",
+      "author": "Alijaj Islam",
+      "party": "PS",
+      "type": "Ip.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-10",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264783",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264783",
+      "mention": "Élu",
+      "text_de": "<p>Eltern von Kindern mit Behinderungen oder gesundheitlich bedingtem besonderem Förderbedarf können unter bestimmten Voraussetzungen behinderungsbedingte Schulkosten steuerlich geltend machen. In der Praxis scheint die Anerkennung solcher Kosten jedoch kantonal unterschiedlich gehandhabt zu werden. Insbesondere Familien von Kindern ohne IV-Status berichten von unklaren Zuständigkeiten zwischen Steuerbehörden, Schulpsychologischen Diensten und Bildungsbehörden. Teilweise verlangen Steuerbehörden Bestätigungen einer Fachstelle, welche diese wiederum mit Verweis auf fehlende Zuständigkeit nicht ausstellt. Betroffene sehen sich dadurch gezwungen, ihre Ansprüche in langwierigen und kostspieligen Verfahren durchzusetzen.<\/p><p>&nbsp;<\/p><p>Ich bitte den Bundesrat deshalb um die Beantwortung folgender Fragen:<\/p><ol style=\"list-style-type:decimal;\"><li>Ist dem Bundesrat bekannt, dass die Voraussetzungen für die steuerliche Anerkennung behinderungsbedingter Schulkosten kantonal unterschiedlich gehandhabt werden?<\/li><li>Welche Stelle ist aus Sicht des Bundes zuständig, die medizinische oder pädagogische Notwendigkeit einer behinderungsbedingten Privatschulung zu bestätigen, wenn keine IV-Verfügung vorliegt?<\/li><li>Teilt der Bundesrat die Einschätzung, dass Menschen mit Behinderungen oder gleichgestellten gesundheitlichen Einschränkungen ohne IV-Status Gefahr laufen, zwischen den Zuständigkeiten von Steuerbehörden, Schulpsychologischen Diensten und Bildungsbehörden zu fallen?<\/li><li>Bestehen schweizweit Empfehlungen oder Vollzugshilfen zur Anwendung des Kreisschreibens Nr. 11 der Schweizerischen Steuerkonferenz betreffend den Abzug behinderungsbedingter Kosten? Falls ja, wie wird deren einheitliche Anwendung sichergestellt?<\/li><li>Hat der Bundesrat Kenntnis darüber, wie häufig Streitigkeiten über den Nachweis der behinderungsbedingten Notwendigkeit einer Privatschulung entstehen?<\/li><li>Sieht der Bundesrat Handlungsbedarf, die Zuständigkeiten sowie die Nachweisanforderungen für den steuerlichen Abzug behinderungsbedingter Schulkosten zu präzisieren, damit Familien nicht aufgrund unterschiedlicher kantonaler Praxis benachteiligt werden?<\/li><\/ol>"
+    },
+    {
+      "shortId": "26.4784",
+      "title": "Titre suit",
+      "title_de": "Einzelfallvergütung nach Art. 71a–d KVV – Ungleichbehandlung beim Zugang zu Medikamenten ",
+      "title_it": "Titolo segue",
+      "author": "Rechsteiner Thomas",
+      "party": "Le Centre",
+      "type": "Ip.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-10",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264784",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264784",
+      "mention": "Élu",
+      "text_de": "<p>Die Vergütung von Arzneimitteln über die obligatorische Krankenpflegeversicherung erfolgt regulär über die Aufnahme in die Spezialitätenliste (SL). In Ausnahmefällen ermöglicht Artikel 71a–d KVV die Vergütung im Einzelfall. Das BAG bezeichnet den Zugang&nbsp; über Art. 71a-d KVV neben der regulären SL- Listung als zweite, wichtige Säule für eine rasche und wirtschaftliche Vergütung von Arzneimitteln.&nbsp;<\/p><p>Aktuelle Medienberichterstattungen von <i>RTS<\/i> und <i>Blick<\/i> zeigen jedoch alarmierende Missstände: Da die vertrauensärztlichen Dienste der Krankenversicherer unterschiedlich entscheiden, hängt die Bewilligung lebenswichtiger Medikamente massgeblich von der gewählten Krankenversicherung ab. Diese Ungleichbehandlung ist umso gravierender, da die Einzelfallvergütung in den letzten Jahren stark zugenommen hat.&nbsp; Zudem kann die KVV-Revision vom 1. Januar 2024 in der Praxis vermehrt zu Schwierigkeiten bei der Preisfindung für Vergütungen nach Art. 71a-d KVV führen, was riskiert den Zugang zu wirksamen Therapien weiter zu erschweren.&nbsp;<\/p><p>Ich bitte den Bundesrat um die Beantwortung folgender Fragen:<\/p><ol style=\"list-style-type:decimal;\"><li>Wie haben sich Fallzahlen nach Art. 71a–d KVV in den letzten fünf bis zehn Jahren entwickelt (aufgeschlüsselt nach Jahren und Art. 71a, 71b, 71c KVV)?<\/li><li>Wie haben sich die Ablehnungsquoten bei der Einzelfallvergütung im selben Zeitraum entwickelt?<\/li><li>Welche Bilanz zieht er aus der KVV-Revision 2024 hinsichtlich des Patientenzugangs zu nachgefragten und wirksamen Arzneimitteln? Haben die detaillierten Regulierungsvorhaben die Zugangsgerechtigkeit verbessert oder sogar verschlechtert?<\/li><li>Inwiefern erachtet er die Zunahme&nbsp; der Art. 71a–d KVV Fallzahl sowie die medial aufgezeigten unterschiedlichen Bewilligungspraxen der Versicherungen als problematisch für die Rechtsgleichheit und den Zugang zu Innovationen?&nbsp;<\/li><li>Die Vergütung über Art. 71a-d KVV war als “Notfall-Klausel” angedacht. Ist der Bundesrat auch der Ansicht, dass die reguläre Vergütung über die SL wieder gestärkt werden sollte? Welche Massnahmen plant er, um den regulären und rechtsgleichen SL-Zugang zu stärken?<\/li><li>Wie schätzt er das Risiko ein, dass die US-amerikanische MFN-Preispolitik zu einem erschwerteren Zugang über Art. 71a-d KVV führt?&nbsp;<\/li><li>Wäre es sinnvoll, die detaillierten Verordnungstexte (Nutzenkategorien, fix definierte Preisabschläge etc.) zu reduzieren, damit der Zugangsentscheid patientenorientierter gefällt werden kann?&nbsp; &nbsp; &nbsp; &nbsp;<\/li><\/ol><p>&nbsp;<\/p>"
+    },
+    {
+      "shortId": "26.4785",
+      "title_de": "Öffnet das Bundesgericht die Tür für kantonale Produkteverbote?",
+      "author": "Rechsteiner Thomas",
+      "party": "Le Centre",
+      "type": "Ip.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-10",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264785",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264785",
+      "mention": "Élu",
+      "text_de": "<p>Am 1. Juli 2026 hat das Bundesgericht das Walliser Verkaufsverbot für Einweg-E-Zigaretten bestätigt (2C_264/2025). Solange der Bundesrat seine Kompetenz nach Art. 30a Bst. a des Umweltschutzgesetzes (USG) nicht nutzt, dürfen die Kantone Einwegprodukte aus Umweltgründen verbieten, auch wenn das Tabakproduktegesetz (TabPG) sie zulässt. Zuvor hatten der Regierungsrat Basel-Stadt und die Genfer Chambre constitutionnelle solche Verbote als unzulässig beurteilt. Am 12. November 2026 hat der Walliser Grosse Rat mit 62 zu 61 Stimmen ein Postulat für ein Verbot von Nikotinbeuteln überwiesen. Auch weitere Kantone prüfen Verbote von Tabakprodukten.<br>Damit droht ein Flickenteppich: Ein vom Bund zugelassenes Produkt ist in einem Kanton verboten, bleibt aber im Nachbarkanton oder online erhältlich. Einkäufe im Ausland und der illegale Handel schmälern die Erträge aus der Tabaksteuer, die der AHV und der IV zufliessen. Da Art. 30a USG für alle Einwegprodukte gilt, betrifft die Frage den gesamten Binnenmarkt.<\/p><ol style=\"list-style-type:decimal;\"><li>Wie beurteilt der Bundesrat die Folgen des Urteils 2C_264/2025 für den einheitlichen Vollzug des TabPG? Ist er der Ansicht, dass das TabPG schweizweit möglichst einheitlich angewendet werden soll?<\/li><li>Hat er Art. 30a Bst. a USG je angewendet? Welche Einwegprodukte wie Getränkedosen, PET-Flaschen, Kaffeekapseln, Batterien oder Einweggeschirr könnten die Kantone gestützt auf die Begründung des Urteils verbieten? Inwieweit schliesst die ab 2027 geltende Verpackungsverordnung solche kantonalen Regelungen aus?<\/li><li>Welche kantonalen Produkteverbote aus Umweltgründen sind in Kraft oder hängig?<\/li><li>Welche Daten haben das Bundesamt für Umwelt (BAFU) und die Kantone seit dem Walliser Verbot von Einweg-E-Zigaretten zu den Auswirkungen auf die Umwelt erhoben? Welche Folgen für die Erträge aus Tabaksteuer und Mehrwertsteuer erwartet das Bundesamt für Zoll und Grenzsicherheit (BAZG) – insbesondere hier, aber auch wenn weitere Produkte lokal verboten würden?<\/li><li>Wie wirksam sind kantonale Verbote, wenn die Produkte im Nachbarkanton oder online erhältlich bleiben?<\/li><li>Wie beurteilt der Bundesrat die Vereinbarkeit solcher Verbote mit dem Binnenmarktgesetz (BGBM)? Sieht er Bedarf, das Verhältnis zwischen kantonalem Umweltrecht und bundesrechtlicher Gesetzgebung (wie dem BGBM) gesetzlich zu klären?<\/li><\/ol>"
+    },
+    {
       "shortId": "26.8213",
       "title": "Pourquoi ne pas lier la retraite au nombre d'enfants ?",
       "title_de": "Titel folgt",
@@ -453,26 +499,6 @@
       "tags_it": "Salute"
     },
     {
-      "shortId": "26.8188",
-      "title": "Absence d’instrument pour la mise en œuvre de l’ordonnance sur les produits du tabac dans les médias suisses",
-      "title_de": "Fehlendes Instrument für die Umsetzung der Tabakprodukteverodnung bei Schweizer Medien",
-      "title_it": "Titolo segue",
-      "author": "Rechsteiner Thomas",
-      "party": "Le Centre",
-      "type": "Fra.",
-      "status": "Eingereicht / Déposé",
-      "council": "NR",
-      "date": "2026-12-03",
-      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268188",
-      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268188",
-      "mention": "Élu",
-      "text": "<p>- Le Conseil fédéral est-il conscient que les exigences prévues concernant le contrôle de l’âge pour les publicités en ligne et l’absence d’un système de vérification électronique de l’âge pratique et facilement accessible pourraient empêcher les médias suisses de diffuser sur Internet les publicités pour les produits du tabac pourtant encore autorisées&nbsp;?&nbsp;<br>- Comment compte-t-il remédier à cette interdiction de fait&nbsp;? Est-il prêt à autoriser des systèmes conformes au niveau de confiance&nbsp;2 de la norme ISO/IEC&nbsp;29115 comme l’a recommandé la CSSS-N le 3&nbsp;juillet&nbsp;2026&nbsp;?<\/p>",
-      "text_de": "<p>- Ist sich der BR bewusst, dass die geplanten Anforderungen an die Alterskontrolle bei Online-Werbung für Schweizer Medien mangels breit verfügbarer und praxistauglicher elektronischer Altersverifikation faktisch dazu führen könnten, dass weiterhin zulässige Tabakwerbung online nicht mehr geschaltet werden kann?&nbsp;<br>- Wie verhindert er dieses faktische Werbeverbot, und ist er bereit, gemäss Empfehlung der SGK-N vom 3. Juli 2026 Systeme nach ISO/IEC 29115 Sicherheitsstufe 2 zuzulassen?<\/p>",
-      "tags": "Économie|Questions sociales|Médias et communication|Santé",
-      "tags_de": "Wirtschaft|Soziale Fragen|Medien und Kommunikation|Gesundheit",
-      "tags_it": "Economia|Questioni sociali|Media e comunicazione|Salute"
-    },
-    {
       "shortId": "26.4759",
       "title": "Assurer l’égalité de traitement des patients dans l’accès aux médicaments \"off label\"",
       "title_de": "Titel folgt",
@@ -548,6 +574,26 @@
       "tags": "Santé",
       "tags_de": "Gesundheit",
       "tags_it": "Salute"
+    },
+    {
+      "shortId": "26.8188",
+      "title": "Absence d’instrument pour la mise en œuvre de l’ordonnance sur les produits du tabac dans les médias suisses",
+      "title_de": "Fehlendes Instrument für die Umsetzung der Tabakprodukteverodnung bei Schweizer Medien",
+      "title_it": "Titolo segue",
+      "author": "Rechsteiner Thomas",
+      "party": "Le Centre",
+      "type": "Fra.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-03",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268188",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268188",
+      "mention": "Élu",
+      "text": "<p>- Le Conseil fédéral est-il conscient que les exigences prévues concernant le contrôle de l’âge pour les publicités en ligne et l’absence d’un système de vérification électronique de l’âge pratique et facilement accessible pourraient empêcher les médias suisses de diffuser sur Internet les publicités pour les produits du tabac pourtant encore autorisées&nbsp;?&nbsp;<br>- Comment compte-t-il remédier à cette interdiction de fait&nbsp;? Est-il prêt à autoriser des systèmes conformes au niveau de confiance&nbsp;2 de la norme ISO/IEC&nbsp;29115 comme l’a recommandé la CSSS-N le 3&nbsp;juillet&nbsp;2026&nbsp;?<\/p>",
+      "text_de": "<p>- Ist sich der BR bewusst, dass die geplanten Anforderungen an die Alterskontrolle bei Online-Werbung für Schweizer Medien mangels breit verfügbarer und praxistauglicher elektronischer Altersverifikation faktisch dazu führen könnten, dass weiterhin zulässige Tabakwerbung online nicht mehr geschaltet werden kann?&nbsp;<br>- Wie verhindert er dieses faktische Werbeverbot, und ist er bereit, gemäss Empfehlung der SGK-N vom 3. Juli 2026 Systeme nach ISO/IEC 29115 Sicherheitsstufe 2 zuzulassen?<\/p>",
+      "tags": "Économie|Questions sociales|Médias et communication|Santé",
+      "tags_de": "Wirtschaft|Soziale Fragen|Medien und Kommunikation|Gesundheit",
+      "tags_it": "Economia|Questioni sociali|Media e comunicazione|Salute"
     },
     {
       "shortId": "26.8189",
