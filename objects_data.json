@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-12-17T01:43:54",
-    "total_count": 7045,
+    "updated": "2026-12-17T17:31:03",
+    "total_count": 7053,
     "source": "Swiss Parliament API",
     "legislature": [50, 51, 52],
-    "new_ids": ["26.1077", "26.4847", "26.4848", "26.4849", "26.4850", "26.4851", "26.4852", "26.4853", "26.4854", "26.4855", "26.4856", "26.4862", "26.4866", "26.4867", "26.4873", "26.4880", "26.4888", "26.4890", "26.4893", "26.4894", "26.4896", "26.4897", "26.4898", "26.4900", "26.4901", "26.4902", "26.4906", "26.4834", "26.4838", "26.4841", "26.4844", "26.8264", "26.8265", "26.4804", "26.4806", "26.4810", "26.4811", "26.4823"]
+    "new_ids": ["26.4913", "26.4917", "26.4925", "26.4927", "26.4934", "26.4942", "26.4948", "26.4954", "26.1077", "26.4847", "26.4848", "26.4849", "26.4850", "26.4851", "26.4852", "26.4853", "26.4854", "26.4855", "26.4856", "26.4862", "26.4866", "26.4867", "26.4873", "26.4880", "26.4888", "26.4890", "26.4893", "26.4894", "26.4896", "26.4897", "26.4898", "26.4900", "26.4901", "26.4902", "26.4906", "26.4834", "26.4838", "26.4841", "26.4844", "26.8264", "26.8265", "26.4804", "26.4806", "26.4810", "26.4811", "26.4823"]
   },
   "session_summary": {
     "session_id": "2026-automne",
@@ -839,6 +839,134 @@
       "tags_it": "Politica nazionale|Occupazione e lavoro"
     },
     {
+      "shortId": "26.4913",
+      "title": "Titre suit",
+      "title_de": "Gleich lange Spiesse: Integritäts- und Transparenzregeln für Labore analog zur Pharmaindustrie einführen",
+      "title_it": "Titolo segue",
+      "author": "Lohr Christian",
+      "party": "Le Centre",
+      "type": "Mo.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-17",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264913",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264913",
+      "mention": "Élu",
+      "text_de": "<p>Der Bundesrat wird beauftragt, medizinische Labore bei Aufträgen von Ärzten und anderen Zuweisern gesetzlich mindestens so strengen Integritäts- und Transparenzregeln zu unterstellen wie Heilmittelhersteller und -vertreiber (Art. 55/56 HMG, VITH). Fordern und Annehmen nicht gebührender geldwerter Vorteile, Sachleistungen und Vergünstigungen bei Laborzuweisung, -wahl oder -beauftragung sowie indirekte Vorteile und Umgehungsgeschäfte sind zu verbieten. Ausgenommen sind nur für sichere, zweckmässige Aufträge direkt nötige Leistungen wie Probenmaterial und -transport. Zulässige Rabatte und Rückvergütungen sind vollständig und nachvollziehbar in Rechnungen, Belegen und Geschäftsbüchern auszuweisen und den zuständigen Behörden auf Verlangen offenzulegen.<\/p>"
+    },
+    {
+      "shortId": "26.4917",
+      "title": "Les hausses de prix des médicaments en Suisse alimentent-elles les caisses de l'État américain ?",
+      "title_de": "Titel folgt",
+      "title_it": "Titolo segue",
+      "author": "Hurni Baptiste",
+      "party": "PS",
+      "type": "Ip.",
+      "status": "Eingereicht / Déposé",
+      "council": "SR",
+      "date": "2026-12-17",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264917",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264917",
+      "mention": "Élu",
+      "text": "<p>Je prie le Conseil fédéral de répondre aux questions suivantes :<\/p><ol style=\"list-style-type:decimal;\"><li>Le Conseil fédéral est-il conscient que des prix des médicaments plus élevés en Suisse pourraient constituer une contribution directe au système de santé américain ?<\/li><li>Le Conseil fédéral estime-t-il que les payeurs de primes et les contribuables suisses devraient contribuer au financement de la politique de santé américaine ? Si non, comment s'assure-t-il que cela ne se produise pas ?<\/li><li>Pourquoi ces clauses, dont le Washington Post avait lui aussi fait état il y a un certain temps déjà, ne sont-elles pas abordées dans le rapport du groupe de travail ?<\/li><li>Le Conseil fédéral a-t-il connaissance des contrats correspondants de Novartis et de Roche/Genentech ? Si non, exigera-t-il que ces contrats soient communiqués à l'OFSP, pour autant que le prix soit fixé en fonction, notamment, de la réglementation américaine ?<\/li><li>Est-il possible d'exclure, sur la base du droit en vigueur, que des recettes supplémentaires réalisées en Suisse soient reversées au gouvernement américain ? Si non, quelle modification de loi serait nécessaire ?<\/li><\/ol>"
+    },
+    {
+      "shortId": "26.4925",
+      "title": "Pour une fiscalité juste : imposer les gains en capital boursiers et rétablir l'équité face au travail",
+      "title_de": "Titel folgt",
+      "title_it": "Titolo segue",
+      "author": "Amoos Emmanuel",
+      "party": "PS",
+      "type": "Mo.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-17",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264925",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264925",
+      "mention": "Élu",
+      "text": "<p>Le Conseil fédéral est chargé de soumettre à l'Assemblée fédérale une modification de la LIFD et de la LHID visant à introduire l'imposition des gains en capital réalisés lors de l'aliénation de la fortune mobilière privée (art. 16, al. 3 LIFD et art. 7, al. 4, let. b LHID). S'inspirant des modèles éprouvés de nos voisins (Autriche, Allemagne, France), le projet veillera à :<\/p><p>&nbsp;<\/p><p>Préserver l'entrepreneuriat productif en exonérant la transmission de PME familiales si l'activité et l'emploi continuent.<\/p><p>&nbsp;<\/p><p>Fixer une franchise annuelle protégeant les petits épargnants et la classe moyenne.<\/p><p>&nbsp;<\/p><p>Garantir la non-rétroactivité : les gains passés ne seront pas imposés.<\/p><p>&nbsp;<\/p><p>Créer un fonds de compensation lissant les rentrées face aux cycles boursiers.<\/p><p>&nbsp;<\/p><p>Exonérer les gains liés à la prévoyance professionnelle et liée, donc exonération des 2ème et 3ème piliers (art. 80 LPP, 56 LIFD, 23 LHID).<\/p><p>&nbsp;<\/p><p>Examiner la compensation des pertes uniquement entre gains en capital, sans réduction des rentes ou salaires.<\/p><p>&nbsp;<\/p><p>Le taux d'imposition sera calibré pour dissuader tout montage d'optimisation abusive.<\/p>"
+    },
+    {
+      "shortId": "26.4927",
+      "title": "Titre suit",
+      "title_de": " Ordentliche berufliche Vorsorge statt besonderer Ruhegehälter für Mitglieder des Bundesgerichts",
+      "title_it": "Titolo segue",
+      "author": "Egger Mike",
+      "party": "UDC",
+      "type": "Mo.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-17",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264927",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264927",
+      "mention": "Élu",
+      "text_de": "<p>Der Bundesrat wird beauftragt, der Bundesversammlung die erforderlichen Änderungen der<br>gesetzlichen Grundlagen zu unterbreiten, damit das besondere Ruhegehalt für die ordentlichen<br>Mitglieder des Bundesgerichts abgeschafft und durch eine ordentliche berufliche Vorsorge ersetzt<br>wird.<br>Dabei gelten folgende Grundsätze:<br>1. Die ordentlichen Mitglieder des Bundesgerichts werden einer Pensionskassenlösung<br>nach den Grundsätzen des BVG angeschlossen.<br>2. Sie leisten eigene Beiträge an ihre berufliche Vorsorge. Der Bund übernimmt die üblichen<br>Arbeitgeberbeiträge.<br>3. Der besondere Anspruch auf Ruhegehalt nach dem Ausscheiden aus dem Richteramt,<br>auch bei einer Nichtwiederwahl, entfällt.<br>4. Für amtierende Mitglieder sind angemessene Übergangsbestimmungen unter Wahrung<br>bereits erworbener Ansprüche vorzusehen.<\/p>"
+    },
+    {
+      "shortId": "26.4934",
+      "title": "Titre suit",
+      "title_de": "Lehren aus der ASAL-2.0-Inbetriebnahme",
+      "title_it": "Titolo segue",
+      "author": "Marti Min Li",
+      "party": "PS",
+      "type": "Po.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-17",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264934",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264934",
+      "mention": "Élu",
+      "text_de": "<p>Der Bundesrat wird ersucht, in einem Bericht aufzuzeigen, welche Lehren aus dem Verlauf des Schlüsselprojekts ASALfutur und der Inbetriebnahme von ASAL 2.0 per 6. Januar 2026 für die Steuerung künftiger IKT-Schlüsselprojekte gezogen werden. Insbesondere ist darzulegen:<\/p><ol><li>Welche Empfehlungen der Eidgenössischen Finanzkontrolle (EFK) in den Prüfungen zum Schlüsselprojekt ASALfutur ergingen, in welchem Umfang sie umgesetzt wurden und in welchen Punkten nachträglich Handlungsbedarf erkennbar geworden ist.<\/li><li>Welche Faktoren aus Sicht des Bundesrats massgeblich zu den Auszahlungsverzögerungen beigetragen haben, welche Massnahmen zur Stabilisierung ergriffen wurden und wie sich die Bearbeitungszeiten seither entwickelt haben.<\/li><li>Welche finanziellen und operativen Konsequenzen die Verzögerungen für den Ausgleichsfonds der ALV, die Trägerkassen und für Kantone und Gemeinden im Bereich der Sozialhilfe hatten, wie viele Versicherte betroffen waren und in welchem Umfang Vorschüsse geleistet wurden. Wo dazu keine Daten vorliegen, ist aufzuzeigen, wie sie künftig erhoben werden.<\/li><li>Welche Anpassungen an Governance, Risikomanagement und Inbetriebnahme-Verfahren der Bundesrat für künftige IKT-Schlüsselprojekte vorsieht, damit Empfehlungen externer Aufsichtsinstanzen wirksamer in Projektentscheide einfliessen. Dabei ist darzulegen, wie die Lehren aus ASAL 2.0 in die Grundlagen zur Weiterentwicklung der Governance der digitalen Transformation einfliessen, die die Bundeskanzlei dem Bundesrat bis Ende 2026 vorlegt, und nach welchen Kriterien über eine Inbetriebnahme entschieden wird, wenn eine Aufsichtsinstanz zuvor erhebliche Risiken festgestellt hat.<\/li><li>Inwiefern die geltenden gesetzlichen Grundlagen für Vorschusszahlungen (Art. 19 Abs. 4 ATSG) und für die Geltendmachung von Schäden bei systembedingten Auszahlungsverzögerungen ausreichen oder ob aus Sicht des Bundesrats Anpassungsbedarf besteht.<\/li><\/ol>"
+    },
+    {
+      "shortId": "26.4942",
+      "title": "Le CICR doit pouvoir reprendre immédiatement les visites des détenus dans les prisons israéliennes !",
+      "title_de": "Titel folgt",
+      "title_it": "Titolo seque",
+      "author": "Poggia Mauro",
+      "party": "MCG",
+      "type": "Mo.",
+      "status": "Eingereicht / Déposé",
+      "council": "SR",
+      "date": "2026-12-17",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264942",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264942",
+      "mention": "Élu",
+      "text": "<p>Le Conseil fédéral est chargé de fixer à l’Etat d’Israël un ultime délai pour autoriser à nouveau le CICR à visiter les détenus palestiniens dans ses lieux de détention selon l’article 143 de la IVème Convention de Genève relative à la protection des personnes civiles en temps de guerre du 12 août 1949, et à défaut de prendre des sanctions appropriées à la gravité de cette violation du droit humanitaire.<\/p>"
+    },
+    {
+      "shortId": "26.4948",
+      "title": "TARDOC : les soins infirmiers ambulatoires à l’épreuve des ambitions de santé publique",
+      "title_de": "Titel folgt",
+      "title_it": "Titolo seque",
+      "author": "Klopfenstein Broggini Delphine",
+      "party": "VERT-E-S",
+      "type": "Ip.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-17",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264948",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264948",
+      "mention": "Élu",
+      "text": "<p>Depuis le 1er janvier 2026, le nouveau système tarifaire des prestations médicales ambulatoires remplace TARMED. Des structures de soins spécialisées, notamment dans le domaine de la santé sexuelle et de la prévention du VIH, font état de difficultés financières liées à la rémunération des prestations réalisées par le personnel infirmier.<\/p><p>&nbsp;<\/p><p>Ces structures ont développé des modèles de prise en charge interdisciplinaires qui permettent de mobiliser les compétences infirmières, de décharger les médecins et de favoriser un accès aux soins à bas seuil.<\/p><p>Une rémunération insuffisante de ces prestations risque de fragiliser ces modèles, voire d'entraîner un transfert de certaines tâches vers les médecins, avec pour conséquence une augmentation des coûts de la santé. Cette situation semble également contradictoire avec les objectifs de l'initiative sur les soins infirmiers acceptée par la population en 2021.<\/p><p>&nbsp;<\/p><p>Le Conseil fédéral est prié de répondre aux questions suivantes :<\/p><ol style=\"list-style-type:decimal;\"><li>Le Conseil fédéral a-t-il évalué les conséquences de l'introduction du TARDOC sur la rémunération des prestations réalisées par le personnel infirmier dans les structures de soins ambulatoires spécialisées ?<\/li><li>A-t-il connaissance de difficultés financières rencontrées par les centres de santé sexuelle et de prévention du VIH depuis l'introduction du nouveau système tarifaire ?<\/li><li>Comment entend-t-il éviter que ce système n'incite à transférer aux médecins des prestations pouvant être réalisées par du personnel infirmier qualifié ?<\/li><li>Comment assure-t-il la cohérence entre le nouveau système tarifaire et les objectifs de l'initiative sur les soins infirmiers ?<\/li><li>Est-il disposé à demander aux partenaires tarifaires d'évaluer et, si nécessaire, de corriger rapidement les positions tarifaires relatives aux prestations infirmières, afin de garantir la pérennité de ces modèles de soins ?<\/li><\/ol>"
+    },
+    {
+      "shortId": "26.4954",
+      "title": "Titre suit",
+      "title_de": "AHV-Gelder für die AHV",
+      "title_it": "Titolo seque",
+      "author": "Burgherr Thomas",
+      "party": "UDC",
+      "type": "Mo.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-17",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264954",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264954",
+      "mention": "Élu",
+      "text_de": "<p>Der Bundesrat wird beauftrag, Massnahmen zu ergreifen, dass die Mehreinnahmen bei den Steuern aller Staatsebenen ausgelöst durch die 13. AHV-Rente zurück in die AHV fliessen, und nicht in die allgemeinen Staatskassen.<\/p>"
+    },
+    {
       "shortId": "26.1077",
       "title": "Surdité et santé: des mesures importantes à mettre en oeuvre",
       "title_de": "Titel folgt",
@@ -868,7 +996,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264847",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264847",
       "mention": "Élu",
-      "text_de": "<p>Ich bitte den Bundesrat um Antworten auf folgende Fragen:<\/p><ol style=\"list-style-type:decimal;\"><li>Wie viele Kleinkredite werden jährlich vergeben, und wie entwickeln sich Markt, Online-Anbieter und «Buy now, pay later»?<\/li><li>Was weiss der Bund über Ausfälle, überschuldete Haushalte und Kredite, die durch neue Kredite abgelöst werden?<\/li><li>Wie wirksam ist die Kreditfähigkeitsprüfung nach Konsumkreditgesetz, und wer kontrolliert sie?<\/li><li>Gibt es Untersuchungen dazu, wann Kleinkredite Menschen mit tiefem Einkommen oder Selbständigerwerbenden helfen und wann sie schaden?<\/li><li>Sieht der Bundesrat Lücken im geltenden Recht, etwa bei Zinsen, Gebühren, Werbung oder Angeboten ausserhalb des Konsumkreditgesetzes?<\/li><li>Wie fliessen Zugang, Werbung und Information zu Konsumkrediten in die Armutsstrategie ein, und wie arbeiten BSV und BJ zusammen?<\/li><li>Hat er die Richtlinie 2023/2225 geprüft und sieht er Anpassungsbedarf, namentlich bei Zahlungsschwierigkeiten nach der Kreditvergabe?<\/li><li>Wie unterscheiden sich die Kantone bei Schuldenprävention und -beratung, und wie kann der Bund koordinieren?<\/li><li>Ist er bereit, Massnahmen zu prüfen, die fairen Kreditzugang sichern und die Verschuldungsspirale bremsen?<\/li><\/ol>"
+      "text_de": "<p>Ich bitte den Bundesrat um Antworten auf folgende Fragen:<\/p><ol style=\"list-style-type:decimal;\"><li>Wie viele Kleinkredite werden jährlich vergeben, und wie entwickeln sich Markt, Online-Anbieter und «Buy now, pay later»?<\/li><li>Was weiss der Bund über Ausfälle, überschuldete Haushalte und Kredite, die durch neue Kredite abgelöst werden?<\/li><li>Wie wirksam ist die Kreditfähigkeitsprüfung nach Konsumkreditgesetz, und wer kontrolliert sie?<\/li><li>Gibt es Untersuchungen dazu, wann Kleinkredite Menschen mit tiefem Einkommen oder Selbständigerwerbenden helfen und wann sie schaden?<\/li><li>Sieht der Bundesrat Lücken im geltenden Recht, etwa bei Zinsen, Gebühren, Werbung oder Angeboten ausserhalb des Konsumkreditgesetzes?<\/li><li>Wie fliessen Zugang, Werbung und Information zu Konsumkrediten in die Armutsstrategie ein, und wie arbeiten BSV und BJ zusammen?<\/li><li>Hat er die Richtlinie 2023/2225 geprüft und sieht er Anpassungsbedarf, namentlich bei Zahlungsschwierigkeiten nach der Kreditvergabe?<\/li><li>Wie unterscheiden sich die Kantone bei Schuldenprävention und -beratung, und wie kann der Bund koordinieren?<\/li><li>Ist er bereit, Massnahmen zu prüfen, die fairen Kreditzugang sichern und die Verschuldungsspirale bremsen?<\/li><\/ol>",
+      "tags": "Économie|Finances|Questions sociales",
+      "tags_de": "Wirtschaft|Finanzwesen|Soziale Fragen",
+      "tags_it": "Economia|Finanze|Questioni sociali"
     },
     {
       "shortId": "26.4848",
@@ -884,7 +1015,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264848",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264848",
       "mention": "Élu",
-      "text_de": "<p>Aus diesem Grund bitte ich &nbsp;den Bundesrat um die Beantwortung der folgenden &nbsp;Fragen:<\/p><ol style=\"list-style-type:decimal;\"><li>Weshalb sind Vorher-Nachher-Bilder nur bei Botulinumtoxin verboten und bei operativen Eingriffen nicht?<\/li><li>Wie viele Verfahren wegen irreführender Werbung für ästhetische Eingriffe auf Social Media haben Bund und Kantone in den letzten fünf Jahren eingeleitet, und was kam dabei heraus?<\/li><li>Muss eine Influencerin oder ein Influencer offenlegen, dass sie eine Behandlung gratis oder verbilligt erhalten hat? Falls nicht, ist der Bundesrat bereit, das zu ändern?<\/li><li>Wie weit haften Kliniken heute für die Werbung der Influencer:innen, die sie beauftragen, und sieht der Bundesrat Anpassungsbedarf?<\/li><li>Soll bei Werbung mit Behandlungsergebnissen verpflichtend auf Risiken, Komplikationen und die Bandbreite der Resultate hingewiesen werden?<\/li><li>Welche Regelungen in Deutschland und anderen Nachbarländern kennt er, und was spricht dagegen, sie zu übernehmen?<\/li><li>Wer kontrolliert diese Werbung heute tatsächlich? Reicht die Aufteilung zwischen Kantonen, SECO, Swissmedic und Lauterkeitskommission?<\/li><\/ol>"
+      "text_de": "<p>Aus diesem Grund bitte ich &nbsp;den Bundesrat um die Beantwortung der folgenden &nbsp;Fragen:<\/p><ol style=\"list-style-type:decimal;\"><li>Weshalb sind Vorher-Nachher-Bilder nur bei Botulinumtoxin verboten und bei operativen Eingriffen nicht?<\/li><li>Wie viele Verfahren wegen irreführender Werbung für ästhetische Eingriffe auf Social Media haben Bund und Kantone in den letzten fünf Jahren eingeleitet, und was kam dabei heraus?<\/li><li>Muss eine Influencerin oder ein Influencer offenlegen, dass sie eine Behandlung gratis oder verbilligt erhalten hat? Falls nicht, ist der Bundesrat bereit, das zu ändern?<\/li><li>Wie weit haften Kliniken heute für die Werbung der Influencer:innen, die sie beauftragen, und sieht der Bundesrat Anpassungsbedarf?<\/li><li>Soll bei Werbung mit Behandlungsergebnissen verpflichtend auf Risiken, Komplikationen und die Bandbreite der Resultate hingewiesen werden?<\/li><li>Welche Regelungen in Deutschland und anderen Nachbarländern kennt er, und was spricht dagegen, sie zu übernehmen?<\/li><li>Wer kontrolliert diese Werbung heute tatsächlich? Reicht die Aufteilung zwischen Kantonen, SECO, Swissmedic und Lauterkeitskommission?<\/li><\/ol>",
+      "tags": "Économie|Questions sociales|Médias et communication",
+      "tags_de": "Wirtschaft|Soziale Fragen|Medien und Kommunikation",
+      "tags_it": "Economia|Questioni sociali|Media e comunicazione"
     },
     {
       "shortId": "26.4849",
@@ -900,7 +1034,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264849",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264849",
       "mention": "Élu",
-      "text_de": "<p>Der Bundesrat wird beauftragt, das KVG nach folgenden Eckwerten zu ergänzen:<\/p><p>- Der Bundesrat stellt die Qualitätstransparenz und die Vergleichbarkeit der Qualitätsdaten der ambulanten und stationären Leistungserbringer anhand einheitlicher, anerkannter Standards und die Publikation der Qualitätsvergleiche sicher.<\/p>"
+      "text_de": "<p>Der Bundesrat wird beauftragt, das KVG nach folgenden Eckwerten zu ergänzen:<\/p><p>- Der Bundesrat stellt die Qualitätstransparenz und die Vergleichbarkeit der Qualitätsdaten der ambulanten und stationären Leistungserbringer anhand einheitlicher, anerkannter Standards und die Publikation der Qualitätsvergleiche sicher.<\/p>",
+      "tags": "Santé",
+      "tags_de": "Gesundheit",
+      "tags_it": "Salute"
     },
     {
       "shortId": "26.4850",
@@ -916,7 +1053,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264850",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264850",
       "mention": "Élu",
-      "text_de": "<p>Der Zugang zu neuen patentgeschützten Arzneimitteln gerät unter Druck. Gemäss Bericht der Arbeitsgruppe Lifesciences-Standort vom 2. November 2026 sank die volle Verfügbarkeit auf der Spezialitätenliste (SL) zwischen 2018 und 2025 von 64 auf 50 Prozent. Die US-Referenzpreispolitik (Most Favored Nation, MFN) verschärft diese Entwicklung zusätzlich.<\/p><p>Angesichts der unterschiedlichen Positionen von Industrie und BAG im Bericht besteht das Risiko, dass die empfohlenen OKP-Massnahmen nicht genügen, nicht rechtzeitig greifen oder an der Belastungsgrenze der Prämienzahlenden scheitern. Die Arbeitsgruppe hält fest, dass sich ohne wirksame OKP-Anpassungen faktisch ein Markt für Zusatzversicherungen (VVG) entwickeln könnte. Statt dies ungesteuert geschehen zu lassen, sollte der Bund rechtzeitig klären, welche regulatorischen Rahmenbedingungen ein geordneter Plan B erfordert.<\/p><p>Vor diesem Hintergrund ersuche ich den Bundesrat um die Beantwortung folgender Fragen:<\/p><p>1. Regulatorischer Anpassungsbedarf: Welche Anpassungen in KVG, VVG, VAG bzw. auf Verordnungsstufe wären nötig, um partnerschaftliche Modelle zwischen Pharmaunternehmen und Versicherten rechtzeitig auszugestalten?<\/p><p>2. Aufsichtsrechtliche Hürden (BAG/FINMA):Welche rechtlichen oder vollzugsrechnischen Hindernisse erschweren heute entsprechende VVG-Deckungen?<\/p><p>3. Schnittstelle Art. 71a-d KVV und Aufsicht: Wie lassen sich \"VVG-Brückenlösungen\" sauber von der Einzelfallvergütung nach Art. 71a-d KVV abgrenzen?<\/p><p>4. Potenzial von VVG-Brückenmodellen: Erachtet der Bundesrat zeitlich befristete \"VVG-Brückenmodelle\" als legitimen Plan B, um den Zugang zu Innovationen ohne Mehrbelastung der OKP-Prämien zu sichern? Falls nein, welche Alternativen sieht er bei einem Scheitern der OKP-Massnahmen, damit wenigstens die Schweiz teilweise weiterhin Zugang zu innovativen Therapien schaffen kann?<\/p>"
+      "text_de": "<p>Der Zugang zu neuen patentgeschützten Arzneimitteln gerät unter Druck. Gemäss Bericht der Arbeitsgruppe Lifesciences-Standort vom 2. November 2026 sank die volle Verfügbarkeit auf der Spezialitätenliste (SL) zwischen 2018 und 2025 von 64 auf 50 Prozent. Die US-Referenzpreispolitik (Most Favored Nation, MFN) verschärft diese Entwicklung zusätzlich.<\/p><p>Angesichts der unterschiedlichen Positionen von Industrie und BAG im Bericht besteht das Risiko, dass die empfohlenen OKP-Massnahmen nicht genügen, nicht rechtzeitig greifen oder an der Belastungsgrenze der Prämienzahlenden scheitern. Die Arbeitsgruppe hält fest, dass sich ohne wirksame OKP-Anpassungen faktisch ein Markt für Zusatzversicherungen (VVG) entwickeln könnte. Statt dies ungesteuert geschehen zu lassen, sollte der Bund rechtzeitig klären, welche regulatorischen Rahmenbedingungen ein geordneter Plan B erfordert.<\/p><p>Vor diesem Hintergrund ersuche ich den Bundesrat um die Beantwortung folgender Fragen:<\/p><p>1. Regulatorischer Anpassungsbedarf: Welche Anpassungen in KVG, VVG, VAG bzw. auf Verordnungsstufe wären nötig, um partnerschaftliche Modelle zwischen Pharmaunternehmen und Versicherten rechtzeitig auszugestalten?<\/p><p>2. Aufsichtsrechtliche Hürden (BAG/FINMA):Welche rechtlichen oder vollzugsrechnischen Hindernisse erschweren heute entsprechende VVG-Deckungen?<\/p><p>3. Schnittstelle Art. 71a-d KVV und Aufsicht: Wie lassen sich \"VVG-Brückenlösungen\" sauber von der Einzelfallvergütung nach Art. 71a-d KVV abgrenzen?<\/p><p>4. Potenzial von VVG-Brückenmodellen: Erachtet der Bundesrat zeitlich befristete \"VVG-Brückenmodelle\" als legitimen Plan B, um den Zugang zu Innovationen ohne Mehrbelastung der OKP-Prämien zu sichern? Falls nein, welche Alternativen sieht er bei einem Scheitern der OKP-Massnahmen, damit wenigstens die Schweiz teilweise weiterhin Zugang zu innovativen Therapien schaffen kann?<\/p>",
+      "tags": "Santé",
+      "tags_de": "Gesundheit",
+      "tags_it": "Salute"
     },
     {
       "shortId": "26.4851",
@@ -932,7 +1072,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264851",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264851",
       "mention": "Élu",
-      "text": "<p>Le Conseil fédéral est chargé d'intégrer dans la nouvelle stratégie nationale contre la violence domestique, sexuelle et de genre l'objectif d'améliorer l'accès des victimes aux soins ainsi que d'améliorer leur prise en charge au-delà de l'aide d'urgence.&nbsp;<\/p><p>&nbsp;<\/p>"
+      "text": "<p>Le Conseil fédéral est chargé d'intégrer dans la nouvelle stratégie nationale contre la violence domestique, sexuelle et de genre l'objectif d'améliorer l'accès des victimes aux soins ainsi que d'améliorer leur prise en charge au-delà de l'aide d'urgence.&nbsp;<\/p><p>&nbsp;<\/p>",
+      "tags": "Questions sociales|Santé",
+      "tags_de": "Soziale Fragen|Gesundheit",
+      "tags_it": "Questioni sociali|Salute"
     },
     {
       "shortId": "26.4852",
@@ -948,7 +1091,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264852",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264852",
       "mention": "Élu",
-      "text": "<p>Le Conseil fédéral est chargé d'intégrer dans la nouvelle stratégie nationale contre la violence domestique, sexuelle et de genre l'objectif d'améliorer l'accès des victimes aux soins ainsi que d'améliorer leur prise en charge au-delà de l'aide d'urgence.<\/p>"
+      "text": "<p>Le Conseil fédéral est chargé d'intégrer dans la nouvelle stratégie nationale contre la violence domestique, sexuelle et de genre l'objectif d'améliorer l'accès des victimes aux soins ainsi que d'améliorer leur prise en charge au-delà de l'aide d'urgence.<\/p>",
+      "tags": "Questions sociales|Santé",
+      "tags_de": "Soziale Fragen|Gesundheit",
+      "tags_it": "Questioni sociali|Salute"
     },
     {
       "shortId": "26.4853",
@@ -964,7 +1110,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264853",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264853",
       "mention": "Élu",
-      "text": "<p>Le Conseil fédéral est chargé d'intégrer dans la nouvelle stratégie nationale contre la violence<\/p><p>domestique, sexuelle et de genre l'objectif d'améliorer l'accès des victimes aux soins ainsi que<\/p><p>d'améliorer leur prise en charge au-delà de l'aide d'urgence.<\/p>"
+      "text": "<p>Le Conseil fédéral est chargé d'intégrer dans la nouvelle stratégie nationale contre la violence<\/p><p>domestique, sexuelle et de genre l'objectif d'améliorer l'accès des victimes aux soins ainsi que<\/p><p>d'améliorer leur prise en charge au-delà de l'aide d'urgence.<\/p>",
+      "tags": "Questions sociales|Santé",
+      "tags_de": "Soziale Fragen|Gesundheit",
+      "tags_it": "Questioni sociali|Salute"
     },
     {
       "shortId": "26.4854",
@@ -980,7 +1129,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264854",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264854",
       "mention": "Élu",
-      "text": "<p>Le Conseil fédéral est chargé d'intégrer dans la nouvelle stratégie nationale contre la violence domestique, sexuelle et de genre l'objectif d'améliorer l'accès des victimes aux soins ainsi que d'améliorer leur prise en charge au-delà de l'aide d'urgence.<\/p>"
+      "text": "<p>Le Conseil fédéral est chargé d'intégrer dans la nouvelle stratégie nationale contre la violence domestique, sexuelle et de genre l'objectif d'améliorer l'accès des victimes aux soins ainsi que d'améliorer leur prise en charge au-delà de l'aide d'urgence.<\/p>",
+      "tags": "Questions sociales|Santé",
+      "tags_de": "Soziale Fragen|Gesundheit",
+      "tags_it": "Questioni sociali|Salute"
     },
     {
       "shortId": "26.4855",
@@ -996,7 +1148,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264855",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264855",
       "mention": "Élu",
-      "text": "<p>Le Conseil fédéral est chargé d'intégrer dans la nouvelle stratégie nationale contre la violence domestique, sexuelle et de genre l'objectif d'améliorer l'accès des victimes aux soins ainsi que d'améliorer leur prise en charge au-delà de l'aide d'urgence.&nbsp;<\/p>"
+      "text": "<p>Le Conseil fédéral est chargé d'intégrer dans la nouvelle stratégie nationale contre la violence domestique, sexuelle et de genre l'objectif d'améliorer l'accès des victimes aux soins ainsi que d'améliorer leur prise en charge au-delà de l'aide d'urgence.&nbsp;<\/p>",
+      "tags": "Questions sociales|Santé",
+      "tags_de": "Soziale Fragen|Gesundheit",
+      "tags_it": "Questioni sociali|Salute"
     },
     {
       "shortId": "26.4856",
@@ -1012,7 +1167,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264856",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264856",
       "mention": "Élu",
-      "text": "<p>Le Conseil fédéral est chargé d'intégrer dans la nouvelle stratégie nationale contre la violence<br>domestique, sexuelle et de genre l'objectif d'améliorer l'accès des victimes aux soins ainsi que<br>d'améliorer leur prise en charge au-delà de l'aide d'urgence.<\/p>"
+      "text": "<p>Le Conseil fédéral est chargé d'intégrer dans la nouvelle stratégie nationale contre la violence<br>domestique, sexuelle et de genre l'objectif d'améliorer l'accès des victimes aux soins ainsi que<br>d'améliorer leur prise en charge au-delà de l'aide d'urgence.<\/p>",
+      "tags": "Questions sociales|Santé",
+      "tags_de": "Soziale Fragen|Gesundheit",
+      "tags_it": "Questioni sociali|Salute"
     },
     {
       "shortId": "26.4862",
@@ -1028,7 +1186,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264862",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264862",
       "mention": "Élu",
-      "text": "<p>Le Conseil fédéral est prié de répondre aux questions suivantes :<\/p><p>1. Le droit fédéral permet-il au personnel scolaire d’administrer à un élève un médicament qui lui a été personnellement prescrit ? Quelles dispositions s’appliquent respectivement à l’aide à la prise d’un traitement, à son administration et à l’administration d’un médicament d’urgence ?<br>2. Quelles conditions doivent être réunies pour permettre ces interventions ? Quelle portée faut-il reconnaître à une prescription médicale, au consentement des représentants légaux, à un protocole individuel écrit et à une formation adaptée ?<br>3. Considère-t-il que les dispositifs cantonaux autorisant de telles interventions sont compatibles avec la LPTh ? A-t-il connaissance de divergences d’interprétation du droit fédéral et estime-t-il nécessaire de les clarifier avec les cantons ?<br>4. Comment les obligations d’assistance en situation d’urgence s’articulent-elles avec les règles relatives aux médicaments ? Quel cadre de responsabilité s’applique au personnel scolaire qui intervient conformément à un protocole médical ? Quels aspects relèvent du droit fédéral, respectivement du droit cantonal ?<br>5. Estime-t-il nécessaire d’établir, avec les cantons (p. ex. la CDIP) et les professionnels concernés, un cadre commun précisant les interventions admissibles et leurs conditions ?<\/p>"
+      "text": "<p>Le Conseil fédéral est prié de répondre aux questions suivantes :<\/p><p>1. Le droit fédéral permet-il au personnel scolaire d’administrer à un élève un médicament qui lui a été personnellement prescrit ? Quelles dispositions s’appliquent respectivement à l’aide à la prise d’un traitement, à son administration et à l’administration d’un médicament d’urgence ?<br>2. Quelles conditions doivent être réunies pour permettre ces interventions ? Quelle portée faut-il reconnaître à une prescription médicale, au consentement des représentants légaux, à un protocole individuel écrit et à une formation adaptée ?<br>3. Considère-t-il que les dispositifs cantonaux autorisant de telles interventions sont compatibles avec la LPTh ? A-t-il connaissance de divergences d’interprétation du droit fédéral et estime-t-il nécessaire de les clarifier avec les cantons ?<br>4. Comment les obligations d’assistance en situation d’urgence s’articulent-elles avec les règles relatives aux médicaments ? Quel cadre de responsabilité s’applique au personnel scolaire qui intervient conformément à un protocole médical ? Quels aspects relèvent du droit fédéral, respectivement du droit cantonal ?<br>5. Estime-t-il nécessaire d’établir, avec les cantons (p. ex. la CDIP) et les professionnels concernés, un cadre commun précisant les interventions admissibles et leurs conditions ?<\/p>",
+      "tags": "Questions sociales|Éducation|Santé",
+      "tags_de": "Soziale Fragen|Bildung|Gesundheit",
+      "tags_it": "Questioni sociali|Formazione|Salute"
     },
     {
       "shortId": "26.4866",
@@ -1044,7 +1205,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264866",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264866",
       "mention": "Titre uniquement",
-      "text_it": "<p>Il Consiglio federale è incaricato di esaminare e illustrare, coinvolgendo i Cantoni e tenendo conto dei progetti già avviati nell'ambito della Strategia del servizio pubblico di collocamento 2030, come rafforzare la funzione di consulenza e di accompagnamento individuale degli Uffici regionali di collocamento (URC), al fine di favorire un reinserimento più rapido e duraturo delle persone in cerca d'impiego.<\/p><p>In particolare, il rapporto dovrebbe esaminare:<\/p><ol><li>In quale misura le risorse degli URC siano oggi destinate alle attività di controllo, agli adempimenti amministrativi e alle attività di consulenza e collocamento.<\/li><li>Come rafforzare, sin dall'inizio del periodo di disoccupazione, l'accompagnamento individuale delle persone che presentano maggiori esigenze di sostegno nella ricerca di un impiego.<\/li><li>Come valorizzare le competenze dei consulenti e rafforzare la loro conoscenza del mercato del lavoro e i contatti con i datori di lavoro.<\/li><li>In quale misura un investimento mirato nella consulenza e nell'accompagnamento individuale possa ridurre la durata della disoccupazione e generare risparmi per l'assicurazione contro la disoccupazione e per gli altri sistemi di sicurezza sociale.<\/li><li>Se siano necessari adeguamenti delle basi legali, delle direttive, degli strumenti di finanziamento o degli obiettivi di prestazione assegnati agli organi di esecuzione.<\/li><\/ol>"
+      "text_it": "<p>Il Consiglio federale è incaricato di esaminare e illustrare, coinvolgendo i Cantoni e tenendo conto dei progetti già avviati nell'ambito della Strategia del servizio pubblico di collocamento 2030, come rafforzare la funzione di consulenza e di accompagnamento individuale degli Uffici regionali di collocamento (URC), al fine di favorire un reinserimento più rapido e duraturo delle persone in cerca d'impiego.<\/p><p>In particolare, il rapporto dovrebbe esaminare:<\/p><ol><li>In quale misura le risorse degli URC siano oggi destinate alle attività di controllo, agli adempimenti amministrativi e alle attività di consulenza e collocamento.<\/li><li>Come rafforzare, sin dall'inizio del periodo di disoccupazione, l'accompagnamento individuale delle persone che presentano maggiori esigenze di sostegno nella ricerca di un impiego.<\/li><li>Come valorizzare le competenze dei consulenti e rafforzare la loro conoscenza del mercato del lavoro e i contatti con i datori di lavoro.<\/li><li>In quale misura un investimento mirato nella consulenza e nell'accompagnamento individuale possa ridurre la durata della disoccupazione e generare risparmi per l'assicurazione contro la disoccupazione e per gli altri sistemi di sicurezza sociale.<\/li><li>Se siano necessari adeguamenti delle basi legali, delle direttive, degli strumenti di finanziamento o degli obiettivi di prestazione assegnati agli organi di esecuzione.<\/li><\/ol>",
+      "tags": "Emploi et travail|Protection sociale|Santé",
+      "tags_de": "Beschäftigung und Arbeit|Sozialer Schutz|Gesundheit",
+      "tags_it": "Occupazione e lavoro|Protezione sociale|Salute"
     },
     {
       "shortId": "26.4867",
@@ -1060,7 +1224,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264867",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264867",
       "mention": "Élu",
-      "text": "<p>Le Conseil fédéral est prié de répondre aux questions suivantes :<\/p><ol><li>Le droit fédéral permet-il au personnel des crèches, des unités d'accueil pour écoliers (UAPE) et des crèches à domicile d'administrer à un enfant un médicament prescrit ? Quelles règles s'appliquent à l'aide à la prise, à l'administration, aux urgences et aux médicaments sans ordonnance ?<\/li><li>Quelles conditions doivent être réunies ? Quelle portée ont la prescription médicale, le consentement des représentants légaux, un protocole individuel écrit et une formation adaptée ?<\/li><li>Les réglementations cantonales autorisant ces interventions sont-elles compatibles avec la LPTh ? Le Conseil fédéral a-t-il connaissance de divergences d'interprétation à clarifier avec les cantons ?<\/li><li>Comment l'obligation d'assistance en cas d'urgence s'articule-t-elle avec les règles sur les médicaments ? Quelle responsabilité encourent les personnes qui interviennent selon un protocole médical et leur employeur ? Qu'est-ce qui relève du droit fédéral ou cantonal ?<\/li><li>Faut-il établir, avec les cantons (p. ex. la CDAS) et les milieux concernés, un cadre commun précisant les interventions admissibles et leurs conditions ?<\/li><\/ol>"
+      "text": "<p>Le Conseil fédéral est prié de répondre aux questions suivantes :<\/p><ol><li>Le droit fédéral permet-il au personnel des crèches, des unités d'accueil pour écoliers (UAPE) et des crèches à domicile d'administrer à un enfant un médicament prescrit ? Quelles règles s'appliquent à l'aide à la prise, à l'administration, aux urgences et aux médicaments sans ordonnance ?<\/li><li>Quelles conditions doivent être réunies ? Quelle portée ont la prescription médicale, le consentement des représentants légaux, un protocole individuel écrit et une formation adaptée ?<\/li><li>Les réglementations cantonales autorisant ces interventions sont-elles compatibles avec la LPTh ? Le Conseil fédéral a-t-il connaissance de divergences d'interprétation à clarifier avec les cantons ?<\/li><li>Comment l'obligation d'assistance en cas d'urgence s'articule-t-elle avec les règles sur les médicaments ? Quelle responsabilité encourent les personnes qui interviennent selon un protocole médical et leur employeur ? Qu'est-ce qui relève du droit fédéral ou cantonal ?<\/li><li>Faut-il établir, avec les cantons (p. ex. la CDAS) et les milieux concernés, un cadre commun précisant les interventions admissibles et leurs conditions ?<\/li><\/ol>",
+      "tags": "Droit|Questions sociales|Santé",
+      "tags_de": "Recht Allgemein|Soziale Fragen|Gesundheit",
+      "tags_it": "Diritto generale|Questioni sociali|Salute"
     },
     {
       "shortId": "26.4873",
@@ -1076,7 +1243,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264873",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264873",
       "mention": "Titre uniquement",
-      "text_it": "<p>Il Consiglio federale è incaricato di sottoporre al Parlamento una proposta di modifica costituzionale che preveda che le aliquote massime per i contributi salariali obbligatori destinati alle assicurazioni sociali federali, segnatamente AVS, AI e IPG, siano iscritte nella Costituzione federale, analogamente al tasso dell’IVA<\/p>"
+      "text_it": "<p>Il Consiglio federale è incaricato di sottoporre al Parlamento una proposta di modifica costituzionale che preveda che le aliquote massime per i contributi salariali obbligatori destinati alle assicurazioni sociali federali, segnatamente AVS, AI e IPG, siano iscritte nella Costituzione federale, analogamente al tasso dell’IVA<\/p>",
+      "tags": "Économie|Finances|Protection sociale",
+      "tags_de": "Wirtschaft|Finanzwesen|Sozialer Schutz",
+      "tags_it": "Economia|Finanze|Protezione sociale"
     },
     {
       "shortId": "26.4880",
@@ -1092,7 +1262,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264880",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264880",
       "mention": "Élu",
-      "text_de": "<p>Der Bundesrat wird gebeten, folgende Fragen zu beantworten:<\/p><p>&nbsp;<\/p><ol style=\"list-style-type:decimal;\"><li>Auf welche wissenschaftlichen Erkenntnisse stützt er sich bei der Annahme, dass die Absatzförderung lediglich den Marktanteil einheimischer Weine erhöht, nicht aber einen Anreiz zum Alkoholkonsum bildet?<\/li><li>Mit welchen Indikatoren und Evaluationsmethoden überprüft er, ob die staatliche Absatzförderung für Schweizer Wein den gesundheitspolitischen Zielen des Bundes zuwiderläuft?<\/li><li>Wurde das Bundesamt für Gesundheit bei der Erarbeitung der Massnahmen zur Absatzförderung konsultiert? Wenn ja, was waren dessen Empfehlungen?<\/li><li>Wie genau wägt er die wirtschaftlichen Interessen der Weinbranche gegenüber den gesundheitspolitischen Zielen und den volkswirtschaftlichen Folgekosten des Alkoholkonsums ab?<\/li><li>Wie vereinbart er eine Intensivierung der Weinabsatzförderung mit seiner eigenen Einschätzung vom 18. November 2026, wonach Einschränkungen bei Werbung und Verkaufsförderung entscheidend sind, um die Suchtproblematik langfristig zu reduzieren?<\/li><\/ol>"
+      "text_de": "<p>Der Bundesrat wird gebeten, folgende Fragen zu beantworten:<\/p><p>&nbsp;<\/p><ol style=\"list-style-type:decimal;\"><li>Auf welche wissenschaftlichen Erkenntnisse stützt er sich bei der Annahme, dass die Absatzförderung lediglich den Marktanteil einheimischer Weine erhöht, nicht aber einen Anreiz zum Alkoholkonsum bildet?<\/li><li>Mit welchen Indikatoren und Evaluationsmethoden überprüft er, ob die staatliche Absatzförderung für Schweizer Wein den gesundheitspolitischen Zielen des Bundes zuwiderläuft?<\/li><li>Wurde das Bundesamt für Gesundheit bei der Erarbeitung der Massnahmen zur Absatzförderung konsultiert? Wenn ja, was waren dessen Empfehlungen?<\/li><li>Wie genau wägt er die wirtschaftlichen Interessen der Weinbranche gegenüber den gesundheitspolitischen Zielen und den volkswirtschaftlichen Folgekosten des Alkoholkonsums ab?<\/li><li>Wie vereinbart er eine Intensivierung der Weinabsatzförderung mit seiner eigenen Einschätzung vom 18. November 2026, wonach Einschränkungen bei Werbung und Verkaufsförderung entscheidend sind, um die Suchtproblematik langfristig zu reduzieren?<\/li><\/ol>",
+      "tags": "Économie|Agriculture|Santé",
+      "tags_de": "Wirtschaft|Landwirtschaft|Gesundheit",
+      "tags_it": "Economia|Agricoltura|Salute"
     },
     {
       "shortId": "26.4888",
@@ -1108,7 +1281,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264888",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264888",
       "mention": "Élu",
-      "text_de": "<p>Nach Vorliegen der Stellungnahme des Bundesrates zu Ip. 26.4428 stellen sich zusätzliche Fragen im Kontext der Tätigkeit von SwissRating und der Anwendung der studienbasierten Nutzenbewertungen. Denn für Patientinnen und Patienten mit schweren, oft seltenen Krankheiten beeinflussen diese Bewertungen den Zugang zur Therapie massgeblich.<\/p><p>&nbsp;<\/p><p>Ich bitte den Bundesrat um Beantwortung folgender Fragen:<\/p><ol><li>Die Studienbewertungen von SwissRating sind eine Grundlage für den Entscheid über Gesuche nach Art. 71a-71d KVV. Laut Bundesrat soll eine breitere Publikation vermieden werden, «um Diskussionen oder Einflussnahmen durch Dritte zu verhindern». Zählt er auch die betroffenen Patientinnen und Patienten sowie ihre behandelnden Ärztinnen und Ärzte zu diesen Dritten? Ist er bereit, die Veröffentlichung der Bewertungen vorzuschreiben? Wenn nicht: Wie erhalten Betroffene die Bewertung inkl. der Studienbewertung rechtzeitig, um ihre Rechte wahrnehmen zu können?<\/li><li>Wann werden die der EAK am 15.12.26 vorgelegten Nutzenbewertungsmodelle veröffentlicht, und ab wann werden sie angewendet? Welche Kreise (Fachgesellschaften, Patientenvertretungen, Pharmaindustrie) wurden angehört oder werden vor der Anwendung konsultiert, und werden ihre Stellungnahmen publiziert? Wie stellt der Bundesrat sicher, dass sich der Zugang zu wirksamen Therapien dadurch nicht verschlechtert?<\/li><li>In seiner Stellungnahme zu Ip. 26.4428 führt der Bundesrat aus, dass Ablehnungen von Gesuchen aus Gründen der Wirtschaftlichkeit häufiger sind. Das BAG schreibt in seinen Antworten auf häufig gestellte Fragen zur Vergütung im Einzelfall, FAQ 61 zur Ablehnung aus wirtschaftlichen Gründen: «Aus diesem Grund ist eine Ablehnung durch die Versicherer aufgrund der Wirtschaftlichkeit, wenn die Preisabschläge gemäss Nutzenkategorie eingehalten werden, nicht erlaubt und würde einer gerichtlichen Kontrolle nicht standhalten.» Wie erklärt er diese Ablehnungen, und was unternimmt er, damit Patientinnen und Patienten deswegen nicht ohne Therapie bleiben?<\/li><li>Am 11.12.26 hat der Bundesrat den Bericht der Arbeitsgruppe Life Sciences-Standort vorgestellt. Dieser empfiehlt, die Auswirkungen auf die Einzelfallvergütung vertieft zu prüfen. Wie stellt der Bundesrat sicher, dass der künftige Beirat Lifesciences den Arzneimittelzugang, die Einzelfallvergütung und die in Frage 3 angesprochene Ablehnungspraxis berücksichtigt?<\/li><\/ol>"
+      "text_de": "<p>Nach Vorliegen der Stellungnahme des Bundesrates zu Ip. 26.4428 stellen sich zusätzliche Fragen im Kontext der Tätigkeit von SwissRating und der Anwendung der studienbasierten Nutzenbewertungen. Denn für Patientinnen und Patienten mit schweren, oft seltenen Krankheiten beeinflussen diese Bewertungen den Zugang zur Therapie massgeblich.<\/p><p>&nbsp;<\/p><p>Ich bitte den Bundesrat um Beantwortung folgender Fragen:<\/p><ol><li>Die Studienbewertungen von SwissRating sind eine Grundlage für den Entscheid über Gesuche nach Art. 71a-71d KVV. Laut Bundesrat soll eine breitere Publikation vermieden werden, «um Diskussionen oder Einflussnahmen durch Dritte zu verhindern». Zählt er auch die betroffenen Patientinnen und Patienten sowie ihre behandelnden Ärztinnen und Ärzte zu diesen Dritten? Ist er bereit, die Veröffentlichung der Bewertungen vorzuschreiben? Wenn nicht: Wie erhalten Betroffene die Bewertung inkl. der Studienbewertung rechtzeitig, um ihre Rechte wahrnehmen zu können?<\/li><li>Wann werden die der EAK am 15.12.26 vorgelegten Nutzenbewertungsmodelle veröffentlicht, und ab wann werden sie angewendet? Welche Kreise (Fachgesellschaften, Patientenvertretungen, Pharmaindustrie) wurden angehört oder werden vor der Anwendung konsultiert, und werden ihre Stellungnahmen publiziert? Wie stellt der Bundesrat sicher, dass sich der Zugang zu wirksamen Therapien dadurch nicht verschlechtert?<\/li><li>In seiner Stellungnahme zu Ip. 26.4428 führt der Bundesrat aus, dass Ablehnungen von Gesuchen aus Gründen der Wirtschaftlichkeit häufiger sind. Das BAG schreibt in seinen Antworten auf häufig gestellte Fragen zur Vergütung im Einzelfall, FAQ 61 zur Ablehnung aus wirtschaftlichen Gründen: «Aus diesem Grund ist eine Ablehnung durch die Versicherer aufgrund der Wirtschaftlichkeit, wenn die Preisabschläge gemäss Nutzenkategorie eingehalten werden, nicht erlaubt und würde einer gerichtlichen Kontrolle nicht standhalten.» Wie erklärt er diese Ablehnungen, und was unternimmt er, damit Patientinnen und Patienten deswegen nicht ohne Therapie bleiben?<\/li><li>Am 11.12.26 hat der Bundesrat den Bericht der Arbeitsgruppe Life Sciences-Standort vorgestellt. Dieser empfiehlt, die Auswirkungen auf die Einzelfallvergütung vertieft zu prüfen. Wie stellt der Bundesrat sicher, dass der künftige Beirat Lifesciences den Arzneimittelzugang, die Einzelfallvergütung und die in Frage 3 angesprochene Ablehnungspraxis berücksichtigt?<\/li><\/ol>",
+      "tags": "Santé",
+      "tags_de": "Gesundheit",
+      "tags_it": "Salute"
     },
     {
       "shortId": "26.4890",
@@ -1124,7 +1300,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264890",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264890",
       "mention": "Élu",
-      "text": "<p>Le Conseil fédéral est chargé d’étudier l'opportunité de modifier la LAMal, respectivement les ordonnances qui lui sont liées, afin:&nbsp;<\/p><ul><li>de prolonger à un an après l’accouchement le délai d’exonération de la participation aux coûts des prestations lorsque qu’il est rendu vraisemblable que les symptômes traités sont liés à la grossesse<\/li><li>d’étendre le catalogue des prestations remboursées aux actes prophylactiques liés à la grossesse et dispensés par des fournisseurs de prestations pour autant que leur efficacité fasse l’objet d’un consensus scientifique, notamment les cours de rééducation du plancher pelvien et le suivi systématique des mères à risque de dépression post-partum.<\/li><\/ul>"
+      "text": "<p>Le Conseil fédéral est chargé d’étudier l'opportunité de modifier la LAMal, respectivement les ordonnances qui lui sont liées, afin:&nbsp;<\/p><ul><li>de prolonger à un an après l’accouchement le délai d’exonération de la participation aux coûts des prestations lorsque qu’il est rendu vraisemblable que les symptômes traités sont liés à la grossesse<\/li><li>d’étendre le catalogue des prestations remboursées aux actes prophylactiques liés à la grossesse et dispensés par des fournisseurs de prestations pour autant que leur efficacité fasse l’objet d’un consensus scientifique, notamment les cours de rééducation du plancher pelvien et le suivi systématique des mères à risque de dépression post-partum.<\/li><\/ul>",
+      "tags": "Santé",
+      "tags_de": "Gesundheit",
+      "tags_it": "Salute"
     },
     {
       "shortId": "26.4893",
@@ -1140,7 +1319,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264893",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264893",
       "mention": "Élu",
-      "text": "<p>Le Conseil fédéral est chargé de prendre les mesures nécessaires, le cas échéant en proposant les adaptations légales requises, afin :<\/p><p>&nbsp;<\/p><p>1. de garantir que l'allégement des charges des assureurs-maladie résultant du financement uniforme des prestations de santé (EFAS) soit intégralement pris en compte dans le calcul des primes de l'assurance obligatoire des soins&nbsp;;<\/p><p>&nbsp;<\/p><p>2. de veiller à ce que l'Office fédéral de la santé publique (OFSP) vérifie cette prise en compte intégrale lors de l'approbation annuelle des primes ;<\/p><p>&nbsp;<\/p><p>3. de charger l'OFSP de publier chaque année, pour chaque canton, les effets financiers d'EFAS sur les primes selon une méthodologie uniforme et transparente, en s'appuyant dans toute la mesure du possible sur les données, les instruments et les procédures de surveillance existants, sans engendrer de charges administratives disproportionnées.<\/p>"
+      "text": "<p>Le Conseil fédéral est chargé de prendre les mesures nécessaires, le cas échéant en proposant les adaptations légales requises, afin :<\/p><p>&nbsp;<\/p><p>1. de garantir que l'allégement des charges des assureurs-maladie résultant du financement uniforme des prestations de santé (EFAS) soit intégralement pris en compte dans le calcul des primes de l'assurance obligatoire des soins&nbsp;;<\/p><p>&nbsp;<\/p><p>2. de veiller à ce que l'Office fédéral de la santé publique (OFSP) vérifie cette prise en compte intégrale lors de l'approbation annuelle des primes ;<\/p><p>&nbsp;<\/p><p>3. de charger l'OFSP de publier chaque année, pour chaque canton, les effets financiers d'EFAS sur les primes selon une méthodologie uniforme et transparente, en s'appuyant dans toute la mesure du possible sur les données, les instruments et les procédures de surveillance existants, sans engendrer de charges administratives disproportionnées.<\/p>",
+      "tags": "Santé",
+      "tags_de": "Gesundheit",
+      "tags_it": "Salute"
     },
     {
       "shortId": "26.4894",
@@ -1156,7 +1338,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264894",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264894",
       "mention": "Élu",
-      "text": "<p>Le Conseil fédéral est chargé de modifier les bases légales et réglementaires afin de rendre obligatoire la prise en compte des revenus des capitaux des assureurs-maladie dans le calcul des primes de l'assurance obligatoire des soins, selon les principes suivants :<\/p><p>&nbsp;<\/p><p>1. Le montant à prendre en compte correspond à la moyenne des revenus des capitaux réalisés par chaque assureur durant les dix dernières années.<\/p><p>&nbsp;<\/p><p>2. Ce montant est obligatoirement et intégralement pris en compte dans le calcul des primes. D’éventuelles dérogations ne sont admises que dans la mesure où elles sont nécessaires pour garantir la solvabilité et la stabilité financière de l'assureur, selon des critères uniformes et transparents.<\/p><p>&nbsp;<\/p><p>3. L'OFSP contrôle le respect de cette obligation lors de l'approbation annuelle des primes et publie, pour chaque assureur, le montant des revenus des capitaux, le montant pris en compte dans le calcul des primes ainsi que les éventuelles dérogations admises et leur justification.<\/p>"
+      "text": "<p>Le Conseil fédéral est chargé de modifier les bases légales et réglementaires afin de rendre obligatoire la prise en compte des revenus des capitaux des assureurs-maladie dans le calcul des primes de l'assurance obligatoire des soins, selon les principes suivants :<\/p><p>&nbsp;<\/p><p>1. Le montant à prendre en compte correspond à la moyenne des revenus des capitaux réalisés par chaque assureur durant les dix dernières années.<\/p><p>&nbsp;<\/p><p>2. Ce montant est obligatoirement et intégralement pris en compte dans le calcul des primes. D’éventuelles dérogations ne sont admises que dans la mesure où elles sont nécessaires pour garantir la solvabilité et la stabilité financière de l'assureur, selon des critères uniformes et transparents.<\/p><p>&nbsp;<\/p><p>3. L'OFSP contrôle le respect de cette obligation lors de l'approbation annuelle des primes et publie, pour chaque assureur, le montant des revenus des capitaux, le montant pris en compte dans le calcul des primes ainsi que les éventuelles dérogations admises et leur justification.<\/p>",
+      "tags": "Finances|Santé",
+      "tags_de": "Finanzwesen|Gesundheit",
+      "tags_it": "Finanze|Salute"
     },
     {
       "shortId": "26.4896",
@@ -1172,7 +1357,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264896",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264896",
       "mention": "Élu",
-      "text": "<p>Le Conseil fédéral est chargé de prendre les mesures nécessaires, le cas échéant en proposant les adaptations légales requises, afin :<\/p><p>&nbsp;<\/p><p>1. de garantir que l'allégement des charges des assureurs-maladie résultant du financement uniforme des prestations de santé (EFAS) soit intégralement pris en compte dans le calcul des primes de l'assurance obligatoire des soins&nbsp;;<\/p><p>&nbsp;<\/p><p>2. de veiller à ce que l'Office fédéral de la santé publique (OFSP) vérifie cette prise en compte intégrale lors de l'approbation annuelle des primes ;<\/p><p>&nbsp;<\/p><p>3. de charger l'OFSP de publier chaque année, pour chaque canton, les effets financiers d'EFAS sur les primes selon une méthodologie uniforme et transparente, en s'appuyant dans toute la mesure du possible sur les données, les instruments et les procédures de surveillance existants, sans engendrer de charges administratives disproportionnées.<\/p>"
+      "text": "<p>Le Conseil fédéral est chargé de prendre les mesures nécessaires, le cas échéant en proposant les adaptations légales requises, afin :<\/p><p>&nbsp;<\/p><p>1. de garantir que l'allégement des charges des assureurs-maladie résultant du financement uniforme des prestations de santé (EFAS) soit intégralement pris en compte dans le calcul des primes de l'assurance obligatoire des soins&nbsp;;<\/p><p>&nbsp;<\/p><p>2. de veiller à ce que l'Office fédéral de la santé publique (OFSP) vérifie cette prise en compte intégrale lors de l'approbation annuelle des primes ;<\/p><p>&nbsp;<\/p><p>3. de charger l'OFSP de publier chaque année, pour chaque canton, les effets financiers d'EFAS sur les primes selon une méthodologie uniforme et transparente, en s'appuyant dans toute la mesure du possible sur les données, les instruments et les procédures de surveillance existants, sans engendrer de charges administratives disproportionnées.<\/p>",
+      "tags": "Santé",
+      "tags_de": "Gesundheit",
+      "tags_it": "Salute"
     },
     {
       "shortId": "26.4897",
@@ -1188,7 +1376,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264897",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264897",
       "mention": "Élu",
-      "text": "<p>Le Conseil fédéral est chargé de modifier les bases légales et réglementaires afin de rendre obligatoire la prise en compte des revenus des capitaux des assureurs-maladie dans le calcul des primes de l'assurance obligatoire des soins, selon les principes suivants :<\/p><p>&nbsp;<\/p><p>1. Le montant à prendre en compte correspond à la moyenne des revenus des capitaux réalisés par chaque assureur durant les dix dernières années.<\/p><p>&nbsp;<\/p><p>2. Ce montant est obligatoirement et intégralement pris en compte dans le calcul des primes. D’éventuelles dérogations ne sont admises que dans la mesure où elles sont nécessaires pour garantir la solvabilité et la stabilité financière de l'assureur, selon des critères uniformes et transparents.<\/p><p>&nbsp;<\/p><p>3. L'OFSP contrôle le respect de cette obligation lors de l'approbation annuelle des primes et publie, pour chaque assureur, le montant des revenus des capitaux, le montant pris en compte dans le calcul des primes ainsi que les éventuelles dérogations admises et leur justification.<\/p>"
+      "text": "<p>Le Conseil fédéral est chargé de modifier les bases légales et réglementaires afin de rendre obligatoire la prise en compte des revenus des capitaux des assureurs-maladie dans le calcul des primes de l'assurance obligatoire des soins, selon les principes suivants :<\/p><p>&nbsp;<\/p><p>1. Le montant à prendre en compte correspond à la moyenne des revenus des capitaux réalisés par chaque assureur durant les dix dernières années.<\/p><p>&nbsp;<\/p><p>2. Ce montant est obligatoirement et intégralement pris en compte dans le calcul des primes. D’éventuelles dérogations ne sont admises que dans la mesure où elles sont nécessaires pour garantir la solvabilité et la stabilité financière de l'assureur, selon des critères uniformes et transparents.<\/p><p>&nbsp;<\/p><p>3. L'OFSP contrôle le respect de cette obligation lors de l'approbation annuelle des primes et publie, pour chaque assureur, le montant des revenus des capitaux, le montant pris en compte dans le calcul des primes ainsi que les éventuelles dérogations admises et leur justification.<\/p>",
+      "tags": "Finances|Santé",
+      "tags_de": "Finanzwesen|Gesundheit",
+      "tags_it": "Finanze|Salute"
     },
     {
       "shortId": "26.4898",
@@ -1204,7 +1395,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264898",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264898",
       "mention": "Élu",
-      "text_de": "<p>Der jüngst publizierte Bericht der Arbeitsgruppe Lifesciences Standort hält fest, dass die Schweiz im internationalen Wettbewerb um klinische Studien an Boden verliert. Die Forschung in der Schweiz solle durch rasche, effiziente und planbare Prozesse gestärkt werden. Konkret wird vorgeschlagen, Bewilligungsverfahren durch gezielte Anpassungen in der Revision des Humanforschungsgesetzes (HFG) zu optimieren und eine einheitliche Beurteilungspraxis zu etablieren. Gemäss dem BAG soll die Revision des HFG bereits im Q2 2027 eröffnet werden, deshalb müssten entsprechende Empfehlungen möglichst schon jetzt in die Vorlage aufgenommen werden.&nbsp;<\/p><p>&nbsp;<\/p><p>Klinische Studien können in der EU bereits heute in einem gemeinsamen Verfahren für mehrere Mitgliedstaaten bewilligt werden. Der geplante EU Biotech Act soll die Bewilligungsverfahren weiter vereinheitlichen, vereinfachen und beschleunigen, insbesondere durch eine EU-weit einheitliche Beurteilung durch die Ethikkommissionen. Dagegen wird in der Schweiz die Diskussion um eine nationale Ethikkommission weiterhin verweigert. Zudem sieht der EU Biotech Act regulatorische «Sandboxes» vor, in denen neue Studienansätze und digitale Forschungsmethoden unter Aufsicht erprobt werden können.<\/p><p><br>Vor diesem Hintergrund wird der Bundesrat gebeten, folgende Fragen zu beantworten:<\/p><ol><li>Teilt der Bundesrat die Auffassung, dass die Revision des HFG ein zentraler Baustein für die Wettbewerbsfähigkeit des Forschungs- und Innovationsstandorts Schweiz ist?&nbsp;<\/li><li>Wie werden die Empfehlungen der Arbeitsgruppe Lifesciences Standort bei der Revision des HFG berücksichtigt?<\/li><li>In der EU sollen die Verfahren für die ethische Beurteilung klinischer Studien weiter vereinheitlicht werden. Wie beurteilt der Bundesrat vor diesem Hintergrund die heutige Organisation mit mehreren kantonalen Ethikkommissionen, und welche Vor- und Nachteile sieht er in einer nationalen Ethikkommission?&nbsp;<\/li><li>Der Bericht der Arbeitsgruppe Lifesciences Standort misst der klinischen Forschung eine strategisch zentrale Bedeutung für die Schweiz bei. Müsste das übergeordnete Interesse nicht über regionale Interessen gestellt werden?<\/li><li>Wurden die Vorschläge des EU Biotech Act und eine mögliche Einführung von regulatorischen «Sandboxes» für die Integration ins HFG geprüft?<\/li><\/ol>"
+      "text_de": "<p>Der jüngst publizierte Bericht der Arbeitsgruppe Lifesciences Standort hält fest, dass die Schweiz im internationalen Wettbewerb um klinische Studien an Boden verliert. Die Forschung in der Schweiz solle durch rasche, effiziente und planbare Prozesse gestärkt werden. Konkret wird vorgeschlagen, Bewilligungsverfahren durch gezielte Anpassungen in der Revision des Humanforschungsgesetzes (HFG) zu optimieren und eine einheitliche Beurteilungspraxis zu etablieren. Gemäss dem BAG soll die Revision des HFG bereits im Q2 2027 eröffnet werden, deshalb müssten entsprechende Empfehlungen möglichst schon jetzt in die Vorlage aufgenommen werden.&nbsp;<\/p><p>&nbsp;<\/p><p>Klinische Studien können in der EU bereits heute in einem gemeinsamen Verfahren für mehrere Mitgliedstaaten bewilligt werden. Der geplante EU Biotech Act soll die Bewilligungsverfahren weiter vereinheitlichen, vereinfachen und beschleunigen, insbesondere durch eine EU-weit einheitliche Beurteilung durch die Ethikkommissionen. Dagegen wird in der Schweiz die Diskussion um eine nationale Ethikkommission weiterhin verweigert. Zudem sieht der EU Biotech Act regulatorische «Sandboxes» vor, in denen neue Studienansätze und digitale Forschungsmethoden unter Aufsicht erprobt werden können.<\/p><p><br>Vor diesem Hintergrund wird der Bundesrat gebeten, folgende Fragen zu beantworten:<\/p><ol><li>Teilt der Bundesrat die Auffassung, dass die Revision des HFG ein zentraler Baustein für die Wettbewerbsfähigkeit des Forschungs- und Innovationsstandorts Schweiz ist?&nbsp;<\/li><li>Wie werden die Empfehlungen der Arbeitsgruppe Lifesciences Standort bei der Revision des HFG berücksichtigt?<\/li><li>In der EU sollen die Verfahren für die ethische Beurteilung klinischer Studien weiter vereinheitlicht werden. Wie beurteilt der Bundesrat vor diesem Hintergrund die heutige Organisation mit mehreren kantonalen Ethikkommissionen, und welche Vor- und Nachteile sieht er in einer nationalen Ethikkommission?&nbsp;<\/li><li>Der Bericht der Arbeitsgruppe Lifesciences Standort misst der klinischen Forschung eine strategisch zentrale Bedeutung für die Schweiz bei. Müsste das übergeordnete Interesse nicht über regionale Interessen gestellt werden?<\/li><li>Wurden die Vorschläge des EU Biotech Act und eine mögliche Einführung von regulatorischen «Sandboxes» für die Integration ins HFG geprüft?<\/li><\/ol>",
+      "tags": "Politique européenne|Science et recherche|Santé",
+      "tags_de": "Europapolitik|Wissenschaft und Forschung|Gesundheit",
+      "tags_it": "Politica europea|Scienza e ricerca|Salute"
     },
     {
       "shortId": "26.4900",
@@ -1220,7 +1414,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264900",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264900",
       "mention": "Titre uniquement",
-      "text_it": "<p>Il Consiglio federale è incaricato di elaborare e presentare all'Assemblea federale un progetto di legge volto a istituire un sistema nazionale di certificazione antimafia. Tale sistema dovrà permettere alle autorità committenti, a livello federale e cantonale, di verificare in modo sistematico, rapido e non discriminatorio l'assenza di legami con la criminalità organizzata di qualsiasi provenienza per tutte le imprese (incluse le subappaltatrici) che partecipano ad appalti pubblici, indipendentemente dalla loro sede legale. Il sistema dovrà prevedere la creazione di un registro o di una banca dati coordinata che integri le informazioni di sicurezza e i precedenti penali rilevanti, superando l'attuale affidamento prevalente sulle autodichiarazioni.<\/p>"
+      "text_it": "<p>Il Consiglio federale è incaricato di elaborare e presentare all'Assemblea federale un progetto di legge volto a istituire un sistema nazionale di certificazione antimafia. Tale sistema dovrà permettere alle autorità committenti, a livello federale e cantonale, di verificare in modo sistematico, rapido e non discriminatorio l'assenza di legami con la criminalità organizzata di qualsiasi provenienza per tutte le imprese (incluse le subappaltatrici) che partecipano ad appalti pubblici, indipendentemente dalla loro sede legale. Il sistema dovrà prevedere la creazione di un registro o di una banca dati coordinata che integri le informazioni di sicurezza e i precedenti penali rilevanti, superando l'attuale affidamento prevalente sulle autodichiarazioni.<\/p>",
+      "tags": "Politique d'Etat|Politique de sécurité|Finances",
+      "tags_de": "Staatspolitik|Sicherheitspolitik|Finanzwesen",
+      "tags_it": "Politica nazionale|Politica di sicurezza|Finanze"
     },
     {
       "shortId": "26.4901",
@@ -1236,7 +1433,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264901",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264901",
       "mention": "Élu",
-      "text_de": "<p>Ich bitte den Bundesrat, folgende Fragen zu beantworten:<\/p><p>&nbsp;<\/p><ol><li><strong>Finanzierung über Art. 71c KVV:<\/strong> Wie lassen sich Vergütungen hochpreisiger, im Ausland zugelassener Arzneimittel nach Art. 71c KVV finanzieren, bis zur Umsetzung der Massnahmen des Lifescience-Berichts?<\/li><li><strong>Pattsituation bei Preisverhandlungen:<\/strong> Was bedeutet es für Betroffene, wenn sich Versicherer und Pharmaunternehmen nach Art. 71c KVV nicht auf einen Preis einigen? Wie gedenkt der Bundesrat, Transparenz darüber herzustellen, wie viele Kostengutsprachegesuche nach Art. 71c im Verlauf des letzten Jahres gestellt und abgelehnt wurden?&nbsp;<\/li><li><strong>Übergang zu Art. 71b KVV:<\/strong> Was gilt vergütungs- und verfahrenstechnisch, wenn ein nach Art. 71c KVV importiertes Arzneimittel von Swissmedic zugelassen wird und zu einem Fall nach Art. 71b KVV wird? Wie viele Patientinnen und Patienten erhalten wegen restriktiver Kriterien der Einzelfallvergütung oder langwieriger Preisverhandlungen keinen Zugang zu innovativen Therapien?&nbsp;<\/li><li><strong>Anpassungsbedarf bei Art. 71a und 71b KVV:<\/strong> Gibt es folglich Handlungsbedarf auf Gesetzes- oder Verordnungsstufe, um bei Art. 71a und Art. 71b KVV mehr Spielraum zu schaffen? Falls ja, warum? Falls nein, warum nicht?<\/li><\/ol>"
+      "text_de": "<p>Ich bitte den Bundesrat, folgende Fragen zu beantworten:<\/p><p>&nbsp;<\/p><ol><li><strong>Finanzierung über Art. 71c KVV:<\/strong> Wie lassen sich Vergütungen hochpreisiger, im Ausland zugelassener Arzneimittel nach Art. 71c KVV finanzieren, bis zur Umsetzung der Massnahmen des Lifescience-Berichts?<\/li><li><strong>Pattsituation bei Preisverhandlungen:<\/strong> Was bedeutet es für Betroffene, wenn sich Versicherer und Pharmaunternehmen nach Art. 71c KVV nicht auf einen Preis einigen? Wie gedenkt der Bundesrat, Transparenz darüber herzustellen, wie viele Kostengutsprachegesuche nach Art. 71c im Verlauf des letzten Jahres gestellt und abgelehnt wurden?&nbsp;<\/li><li><strong>Übergang zu Art. 71b KVV:<\/strong> Was gilt vergütungs- und verfahrenstechnisch, wenn ein nach Art. 71c KVV importiertes Arzneimittel von Swissmedic zugelassen wird und zu einem Fall nach Art. 71b KVV wird? Wie viele Patientinnen und Patienten erhalten wegen restriktiver Kriterien der Einzelfallvergütung oder langwieriger Preisverhandlungen keinen Zugang zu innovativen Therapien?&nbsp;<\/li><li><strong>Anpassungsbedarf bei Art. 71a und 71b KVV:<\/strong> Gibt es folglich Handlungsbedarf auf Gesetzes- oder Verordnungsstufe, um bei Art. 71a und Art. 71b KVV mehr Spielraum zu schaffen? Falls ja, warum? Falls nein, warum nicht?<\/li><\/ol>",
+      "tags": "Santé",
+      "tags_de": "Gesundheit",
+      "tags_it": "Salute"
     },
     {
       "shortId": "26.4902",
@@ -1252,7 +1452,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264902",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264902",
       "mention": "Élu",
-      "text_de": "<ul><li>Wie werden Themen der Fruchtbarkeit, deren Einflussfaktoren sowie Prävention (vor Infertilität) – im Rahmenlehrplan für den allgemeinbildenden Unterricht (ABU) auf der Berufsschulstufe berücksichtigt, und wo sieht der Bundesrat Handlungsbedarf?<\/li><li>Welche Möglichkeiten sieht der Bundesrat im Rahmen seiner Zuständigkeiten im Hochschulbereich (insbesondere über die Koordination mit den Kantonen in der SHK sowie in der Ausbildung von Medizinal- und Gesundheitsberufen), um die Gesundheitskompetenz junger Erwachsener im Bereich Fruchtbarkeit zu stärken?<\/li><li>Wie ist die Fruchtbarkeit aktuell in den bestehenden nationalen Gesundheits- und Präventionsstrategien des Bundes (BAG, Gesundheitsförderung Schweiz) verankert? Wo sieht der Bundesrat Bedarf für koordinierte, evidenzbasierte Informationsmassnahmen in Zusammenarbeit mit den Kantonen?<\/li><li>Wie beurteilt der Bundesrat die frühzeitige Aufklärung und die psychosoziale Begleitung bei unerfülltem Kinderwunsch in der medizinischen Grundversorgung, und sieht er hier Massnahmen auf Bundesebene zur Stärkung der Versorgung?<\/li><\/ul>"
+      "text_de": "<ul><li>Wie werden Themen der Fruchtbarkeit, deren Einflussfaktoren sowie Prävention (vor Infertilität) – im Rahmenlehrplan für den allgemeinbildenden Unterricht (ABU) auf der Berufsschulstufe berücksichtigt, und wo sieht der Bundesrat Handlungsbedarf?<\/li><li>Welche Möglichkeiten sieht der Bundesrat im Rahmen seiner Zuständigkeiten im Hochschulbereich (insbesondere über die Koordination mit den Kantonen in der SHK sowie in der Ausbildung von Medizinal- und Gesundheitsberufen), um die Gesundheitskompetenz junger Erwachsener im Bereich Fruchtbarkeit zu stärken?<\/li><li>Wie ist die Fruchtbarkeit aktuell in den bestehenden nationalen Gesundheits- und Präventionsstrategien des Bundes (BAG, Gesundheitsförderung Schweiz) verankert? Wo sieht der Bundesrat Bedarf für koordinierte, evidenzbasierte Informationsmassnahmen in Zusammenarbeit mit den Kantonen?<\/li><li>Wie beurteilt der Bundesrat die frühzeitige Aufklärung und die psychosoziale Begleitung bei unerfülltem Kinderwunsch in der medizinischen Grundversorgung, und sieht er hier Massnahmen auf Bundesebene zur Stärkung der Versorgung?<\/li><\/ul>",
+      "tags": "Questions sociales|Éducation|Santé",
+      "tags_de": "Soziale Fragen|Bildung|Gesundheit",
+      "tags_it": "Questioni sociali|Formazione|Salute"
     },
     {
       "shortId": "26.4906",
@@ -1268,7 +1471,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264906",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264906",
       "mention": "Élu",
-      "text_de": "<p>Ich bitte den Bundesrat um Beantwortung folgender Fragen:<\/p><p>1. Über welche Datengrundlagen verfügt der Bund zu Folgekosten schwerer Krankheiten mit hoher Pflegebedürftigkeit (etwa Parkinson, Alzheimer oder Schlaganfall)? Wie hoch sind diese Kosten und wie verteilen sich diese Kosten auf die Kostenträger? Besteht eine Datenlücke? Falls ja, welche und wie will der Bund diese schliessen?<\/p><p>2. Teilt er die Auffassung, dass wirksame Therapien, die bei Erkrankten weitere Krankheitsereignisse und schwere Verläufe verhindern, zu den Zielen der NCD-Strategie beitragen, namentlich den Zielen \"Folgen vermindern, Pflegebedürftigkeit verringern\"? Welchen Stellenwert erhält diese Vorbeugung in der Nachfolgestrategie?<\/p><p>3. Wie und mit welchem Gewicht würdigt er bei der Zweckmässigkeit neuer Therapien volkswirtschaftliche Kosten, etwa Produktionsverluste und unbezahlte Betreuung durch Angehörige?<\/p><p>4. Führt die einheitliche Finanzierung, die ab 2032 auch die Pflegeleistungen umfasst, zu einer besseren Gesamtkostenschau? Wie berücksichtigt er bei der Beurteilung neuer Therapien, dass vermiedene Pflege dann stärker die Prämien entlastet?<\/p><p>5. Wie kann bei der Beurteilung und Preisfestsetzung neuer Therapien eine langfristige Gesamtkostenschau ihrer Wichtigkeit entsprechend einbezogen werden, so dass neben dem Nutzen für die Betroffenen auch die zu vermeidenden Folgekoster besser abgebildet sind?<\/p>"
+      "text_de": "<p>Ich bitte den Bundesrat um Beantwortung folgender Fragen:<\/p><p>1. Über welche Datengrundlagen verfügt der Bund zu Folgekosten schwerer Krankheiten mit hoher Pflegebedürftigkeit (etwa Parkinson, Alzheimer oder Schlaganfall)? Wie hoch sind diese Kosten und wie verteilen sich diese Kosten auf die Kostenträger? Besteht eine Datenlücke? Falls ja, welche und wie will der Bund diese schliessen?<\/p><p>2. Teilt er die Auffassung, dass wirksame Therapien, die bei Erkrankten weitere Krankheitsereignisse und schwere Verläufe verhindern, zu den Zielen der NCD-Strategie beitragen, namentlich den Zielen \"Folgen vermindern, Pflegebedürftigkeit verringern\"? Welchen Stellenwert erhält diese Vorbeugung in der Nachfolgestrategie?<\/p><p>3. Wie und mit welchem Gewicht würdigt er bei der Zweckmässigkeit neuer Therapien volkswirtschaftliche Kosten, etwa Produktionsverluste und unbezahlte Betreuung durch Angehörige?<\/p><p>4. Führt die einheitliche Finanzierung, die ab 2032 auch die Pflegeleistungen umfasst, zu einer besseren Gesamtkostenschau? Wie berücksichtigt er bei der Beurteilung neuer Therapien, dass vermiedene Pflege dann stärker die Prämien entlastet?<\/p><p>5. Wie kann bei der Beurteilung und Preisfestsetzung neuer Therapien eine langfristige Gesamtkostenschau ihrer Wichtigkeit entsprechend einbezogen werden, so dass neben dem Nutzen für die Betroffenen auch die zu vermeidenden Folgekoster besser abgebildet sind?<\/p>",
+      "tags": "Santé",
+      "tags_de": "Gesundheit",
+      "tags_it": "Salute"
     },
     {
       "shortId": "26.4834",
@@ -1611,7 +1817,7 @@
     {
       "shortId": "26.4759",
       "title": "Assurer l'égalité de traitement des patients dans l'accès aux médicaments \"off label\"",
-      "title_de": "Titel folgt",
+      "title_de": "Zugang zu Off-Label-Medikamenten: Gleichbehandlung der Patientinnen und Patienten gewährleisten",
       "title_it": "Titolo segue",
       "author": "Hurni Baptiste",
       "party": "PS",
@@ -1623,6 +1829,7 @@
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264759",
       "mention": "Élu",
       "text": "<p>Le Conseil fédéral est chargé de modifier les bases légales ou de préciser la pratique afin que les médicaments «&nbsp;off label&nbsp;» (art. 71a à 71d, en particulier 71c OAMAL) soient remboursés de manière uniforme par les différents assureurs actifs dans le domaine de l’AOS.&nbsp;<\/p><p>&nbsp;<\/p><p>Le remboursement des médicaments «&nbsp;off label&nbsp;» doit être similaire pour des patients avec des situations médicales similaires.<\/p>",
+      "text_de": "<p>Der Bundesrat wird beauftragt, die rechtlichen Grundlagen anzupassen oder die Praxis zu präzisieren, damit Off-Label-Medikamente (Art.&nbsp;71a–71d der Verordnung über die Krankenversicherung, insbesondere Art.&nbsp;71c) von allen Versicherern der obligatorischen Krankenpflegeversicherung einheitlich vergütet werden.&nbsp;<\/p><p>&nbsp;<\/p><p>Die Kostenvergütung für Off-Label-Medikamente muss für alle Patientinnen und Patienten gleich erfolgen, wenn es sich um medizinisch gleich gelagerte Fälle handelt.<\/p>",
       "tags": "Santé",
       "tags_de": "Gesundheit",
       "tags_it": "Salute"
@@ -4397,10 +4604,12 @@
       "author": "Müller Damian",
       "party": "PLR",
       "type": "Mo.",
-      "status": "In Ständerat geplant / Planifié au Conseil des Etats",
+      "status": "In Kommission des Nationalrats / En commission du Conseil national",
       "council": "SR",
       "department": "EJPD",
       "date": "2026-09-24",
+      "date_maj": "2026-12-17",
+      "statut_change_date": "2026-12-17",
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264256",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264256",
       "mention": "Élu",
@@ -7613,10 +7822,12 @@
       "author": "Würth Benedikt",
       "party": "Le Centre",
       "type": "Mo.",
-      "status": "Zugewiesen an die behandelnde Kommission / Attribué à la commission compétente",
+      "status": "In Kommission des Nationalrats / En commission du Conseil national",
       "council": "SR",
       "department": "WBF",
       "date": "2026-06-18",
+      "date_maj": "2026-12-17",
+      "statut_change_date": "2026-12-17",
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20263741",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20263741",
       "mention": "Élu",
@@ -21343,7 +21554,7 @@
       "title_it": "Esenzione completa dalle imposte delle rendite AI e AVS",
       "author": "Cornelia Braun",
       "type": "Pet.",
-      "status": "Beratung in Kommission des Ständerates abgeschlossen / Fin des discussions en commission du Conseil des Etats",
+      "status": "In Kommission des Nationalrats / En commission du Conseil national",
       "department": "EFD",
       "date": "2025-08-13",
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20252013",
