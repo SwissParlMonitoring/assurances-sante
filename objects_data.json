@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-12-19T23:42:09",
+    "updated": "2026-12-20T16:37:08",
     "total_count": 7104,
     "source": "Swiss Parliament API",
     "legislature": [50, 51, 52],
-    "new_ids": ["26.486", "26.489", "26.491", "26.1081", "26.4971", "26.4972", "26.4979", "26.4985", "26.4987", "26.4992", "26.5000", "26.5008", "26.5009", "26.5014", "26.5020", "26.5023", "26.5034", "26.5039", "26.5040", "26.5041", "26.5042", "26.5043", "26.5044", "26.5050", "26.5055", "26.5059", "26.5072", "26.5074", "26.5080", "26.5086", "26.5092", "26.5098", "26.5100", "26.5101", "26.5105", "26.5107", "26.5110", "26.5114", "26.5116", "26.5118", "26.5119", "26.5122", "26.5128", "26.5135", "26.5137", "26.5145", "26.5147", "26.5148", "26.5153", "26.4913", "26.4917", "26.4925", "26.4927", "26.4934", "26.4942", "26.4948", "26.4954", "26.1077", "26.4847", "26.4848", "26.4849", "26.4850", "26.4851", "26.4852", "26.4853", "26.4854", "26.4855", "26.4856", "26.4862", "26.4866", "26.4867", "26.4873", "26.4880", "26.4888", "26.4890", "26.4893", "26.4894", "26.4896", "26.4897", "26.4898", "26.4900", "26.4901", "26.4902", "26.4906", "26.4834", "26.4838", "26.4841", "26.4844", "26.8264", "26.8265"]
+    "new_ids": ["26.486", "26.489", "26.491", "26.1081", "26.4971", "26.4972", "26.4979", "26.4985", "26.4987", "26.4992", "26.5000", "26.5008", "26.5009", "26.5014", "26.5020", "26.5023", "26.5034", "26.5039", "26.5040", "26.5041", "26.5042", "26.5043", "26.5044", "26.5050", "26.5055", "26.5059", "26.5072", "26.5074", "26.5080", "26.5086", "26.5092", "26.5098", "26.5100", "26.5101", "26.5105", "26.5107", "26.5110", "26.5114", "26.5116", "26.5118", "26.5119", "26.5122", "26.5128", "26.5135", "26.5137", "26.5145", "26.5147", "26.5148", "26.5153", "26.4913", "26.4917", "26.4925", "26.4927", "26.4934", "26.4942", "26.4948", "26.4954", "26.1077", "26.4847", "26.4848", "26.4849", "26.4850", "26.4851", "26.4852", "26.4853", "26.4854", "26.4855", "26.4856", "26.4862", "26.4866", "26.4867", "26.4873", "26.4880", "26.4888", "26.4890", "26.4893", "26.4894", "26.4896", "26.4897", "26.4898", "26.4900", "26.4901", "26.4902", "26.4906"]
   },
   "session_summary": {
     "session_id": "2026-hiver",
@@ -9766,25 +9766,6 @@
       "tags_it": "Ambiente|Salute"
     },
     {
-      "shortId": "26.3700",
-      "title": "Titre suit",
-      "title_de": "Aktueller Stand der Beantwortung des Postulat 24.3512 (Branchenfrührenten)?",
-      "title_it": "Titolo segue",
-      "author": "Rechsteiner Thomas",
-      "party": "Le Centre",
-      "type": "Po.",
-      "status": "Erledigt / Liquidé",
-      "council": "NR",
-      "date": "2026-06-17",
-      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20263700",
-      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20263700",
-      "mention": "Élu",
-      "text_de": "<p>Der Bundesrat wird beauftragt, Bericht zu erstatten:<\/p><ul style=\"list-style-type:disc;\"><li>Was ist der aktuelle Stand des Berichts zum Postulat 24.3512?<\/li><li>Warum wurde die Antwort zum Postulat, entgegen der Ankündigung des BSV, nicht in die Vernehmlassungsunterlagen zur AHV Reform 2030 aufgenommen?<\/li><li>Garantiert der Bundesrat die Beantwortung bzw. den Bericht zum Postulat spätestens bis zum Ende der Herbstsession 2026?<\/li><\/ul>",
-      "tags": "Économie|Finances|Emploi et travail|Protection sociale",
-      "tags_de": "Wirtschaft|Finanzwesen|Beschäftigung und Arbeit|Sozialer Schutz",
-      "tags_it": "Economia|Finanze|Occupazione e lavoro|Protezione sociale"
-    },
-    {
       "shortId": "26.3702",
       "title": "Limiter le regroupement familial aux personnes capables de subvenir aux besoins de leurs proches",
       "title_de": "Beschränkung des Familiennachzugs auf Personen, die ihre Familienangehörigen versorgen können",
@@ -9914,6 +9895,25 @@
       "tags": "Politique de sécurité|Finances",
       "tags_de": "Sicherheitspolitik|Finanzwesen",
       "tags_it": "Politica di sicurezza|Finanze"
+    },
+    {
+      "shortId": "26.3700",
+      "title": "Titre suit",
+      "title_de": "Aktueller Stand der Beantwortung des Postulat 24.3512 (Branchenfrührenten)?",
+      "title_it": "Titolo segue",
+      "author": "Rechsteiner Thomas",
+      "party": "Le Centre",
+      "type": "Po.",
+      "status": "Erledigt / Liquidé",
+      "council": "NR",
+      "date": "2026-06-17",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20263700",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20263700",
+      "mention": "Élu",
+      "text_de": "<p>Der Bundesrat wird beauftragt, Bericht zu erstatten:<\/p><ul style=\"list-style-type:disc;\"><li>Was ist der aktuelle Stand des Berichts zum Postulat 24.3512?<\/li><li>Warum wurde die Antwort zum Postulat, entgegen der Ankündigung des BSV, nicht in die Vernehmlassungsunterlagen zur AHV Reform 2030 aufgenommen?<\/li><li>Garantiert der Bundesrat die Beantwortung bzw. den Bericht zum Postulat spätestens bis zum Ende der Herbstsession 2026?<\/li><\/ul>",
+      "tags": "Économie|Finances|Emploi et travail|Protection sociale",
+      "tags_de": "Wirtschaft|Finanzwesen|Beschäftigung und Arbeit|Sozialer Schutz",
+      "tags_it": "Economia|Finanze|Occupazione e lavoro|Protezione sociale"
     },
     {
       "shortId": "26.1028",
@@ -10070,20 +10070,6 @@
       "tags_it": "Questioni sociali"
     },
     {
-      "shortId": "26.2028",
-      "title": "Respecter la volonté populaire : financer la 13e rente AVS exclusivement par des économies",
-      "title_de": "Respektvolle Umsetzung des Volkswillens bei der Finanzierung der 13. AHV-Rente - Finanzierung ausschliesslich durch Einsparungen",
-      "title_it": "Attuazione rispettosa della volontà del Popolo nel finanziamento della 13ª rendita AVS - finanziamento esclusivamente tramite misure di risparmio nel bilancio federale",
-      "author": "Bernhard Courvoisier",
-      "type": "Pet.",
-      "status": "Zugewiesen an die behandelnde Kommission / Attribué à la commission compétente",
-      "department": "Parl",
-      "date": "2026-06-11",
-      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20262028",
-      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20262028",
-      "mention": "Titre uniquement"
-    },
-    {
       "shortId": "26.3618",
       "title": " Renforcer la transparence des coûts de la santé et des données de l'Office fédéral de la santé publique",
       "title_de": " Mehr Transparenz bei den Gesundheitskosten und den Daten des BAG",
@@ -10148,6 +10134,20 @@
       "tags": "Politique européenne|Politique migratoire|Protection sociale",
       "tags_de": "Europapolitik|Migration|Sozialer Schutz",
       "tags_it": "Politica europea|Migrazione|Protezione sociale"
+    },
+    {
+      "shortId": "26.2028",
+      "title": "Respecter la volonté populaire : financer la 13e rente AVS exclusivement par des économies",
+      "title_de": "Respektvolle Umsetzung des Volkswillens bei der Finanzierung der 13. AHV-Rente - Finanzierung ausschliesslich durch Einsparungen",
+      "title_it": "Attuazione rispettosa della volontà del Popolo nel finanziamento della 13ª rendita AVS - finanziamento esclusivamente tramite misure di risparmio nel bilancio federale",
+      "author": "Bernhard Courvoisier",
+      "type": "Pet.",
+      "status": "Zugewiesen an die behandelnde Kommission / Attribué à la commission compétente",
+      "department": "Parl",
+      "date": "2026-06-11",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20262028",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20262028",
+      "mention": "Titre uniquement"
     },
     {
       "shortId": "26.1026",
