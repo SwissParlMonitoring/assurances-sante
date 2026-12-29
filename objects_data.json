@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-28T20:18:46",
+    "updated": "2026-12-29T13:18:07",
     "total_count": 7106,
     "source": "Swiss Parliament API",
     "legislature": [50, 51, 52],
@@ -2059,7 +2059,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20265034",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20265034",
       "mention": "Élu",
-      "text": "<p>Le Conseil fédéral est chargé de proposer des mesures pour assurer l’existence d’un bloc&nbsp;suffisant de logements en main de bailleurs sans but lucratif (public ou privé), garantissant des loyers abordables dans tout le pays, notamment en prévoyant une priorité à la construction de logements abordables dans des secteurs stratégiques du développement des agglomérations.<\/p><p>&nbsp;<\/p><p>Ces mesures pourraient être inscrites dans le corpus normatif lié à l’aménagement du territoire, en adaptant des instruments comme le plan directeur ou les typologies de zonage.<\/p><p>&nbsp;<\/p><p>La Confédération favoriserait le développement de logements abordables, en mettant à disposition de bailleurs sans but lucratif des terrains et des immeubles dont elle est propriétaire ainsi que ses entreprise (CFF, Swisscom, La Poste, etc.).<\/p>"
+      "text": "<p>Le Conseil fédéral est chargé de proposer des mesures pour assurer l’existence d’un bloc&nbsp;suffisant de logements en main de bailleurs sans but lucratif (public ou privé), garantissant des loyers abordables dans tout le pays, notamment en prévoyant une priorité à la construction de logements abordables dans des secteurs stratégiques du développement des agglomérations.<\/p><p>&nbsp;<\/p><p>Ces mesures pourraient être inscrites dans le corpus normatif lié à l’aménagement du territoire, en adaptant des instruments comme le plan directeur ou les typologies de zonage.<\/p><p>&nbsp;<\/p><p>La Confédération favoriserait le développement de logements abordables, en mettant à disposition de bailleurs sans but lucratif des terrains et des immeubles dont elle est propriétaire ainsi que ses entreprise (CFF, Swisscom, La Poste, etc.).<\/p>",
+      "tags": "Aménagement du territoire et logement|Économie",
+      "tags_de": "Raumplanung und Wohnungswesen|Wirtschaft",
+      "tags_it": "Pianificazione territoriale e alloggi|Economia"
     },
     {
       "shortId": "26.5023",
